@@ -1,2 +1,0 @@
-Warning: Environment variable SUMO_HOME is not set properly, disabling XML validation. Set 'auto' or 'always' for web lookups.
-Warning: Vehicle 'p1_162' performs emergency braking on lane 'N_out_0' with decel=9.00, wished=4.50, severity=1.00, time=115.90.

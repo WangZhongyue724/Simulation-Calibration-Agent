@@ -1,2 +1,0 @@
-Warning: Vehicle 'p2_913'; side collision with vehicle 'p2_900', lane=':C23_BAY_0_0', gap=-1.00, time=592.60, stage=laneChange.
-Warning: Vehicle 'p2_913' performs emergency braking on lane ':C23_BAY_0_0' with decel=9.00, wished=4.50, severity=1.00, time=592.70.

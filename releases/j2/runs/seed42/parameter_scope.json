@@ -1,0 +1,44 @@
+{
+  "scene_source": "C:\\Users\\wzy\\Desktop\\input\\input\\outputs\\evaluation_validation\\j2_gar00_keepclear_20261127\\candidate\\seed42\\simulation",
+  "seed": 42,
+  "explicit_defaults": {
+    "tau": "1",
+    "accel": "2.6",
+    "decel": "4.5",
+    "sigma": "0.5"
+  },
+  "calibrated_parameters": {
+    "accel": 2.0,
+    "tau": 1.0,
+    "lcSpeedGain_N_to_S": 0.1,
+    "lcSpeedGain_N_to_E": 0.0
+  },
+  "parameter_vehicle_counts": {
+    "accel": 302,
+    "tau": 302,
+    "lcSpeedGain_N_to_E": 61,
+    "lcSpeedGain_N_to_S": 100
+  },
+  "removed_per_type_behavior_overrides": {
+    "jmDriveAfterYellowTime": 175,
+    "lcSpeedGain": 62
+  },
+  "runtime_local_speed_gain_mask": false,
+  "preserved_min_gap_m_counts": {
+    "2.5": 304,
+    "1.0": 3,
+    "0.5": 3
+  },
+  "source_file_sha256": {
+    "complete_cohort.csv": "9ca6d4e1cd52f29bacf3b13735c29c4fe3ebc0fa9ca203430e13b9e5c718b417",
+    "observed_trajectories.csv": "c14fced37c9977880a24c169325d122e212a4f770c611ae9eda9598171a2e51d",
+    "diagnostic.net.xml": "f110dfcc66f44a76e1471293511c7d758861a478c8c5603507accd6c7dc4feae",
+    "candidate_tls_timeline.csv": "f1d1be81f967870eec4bddc9ed3fc82dfe9a3be817861485d5cfa561934ef159",
+    "comparison.sumocfg": "6c04588a6b13f8f4a98adfdcf432be67a19ab0f61b0b53e5fa7b5526496e0609",
+    "post_entry_observed_trajectories.csv": "dd195a549fabe4cade5030cc5e0a1a3ab2617e118960141b5ea5ddeb0f37354c",
+    "restored_arrival_lanes.json": "0684b922dd42761f9c49f094c44438419a43093d07460de5cfdf01ba8d8909ab",
+    "complete_cohort.rou.xml": "493d57feacbe14f5ce4bafd1c792142549b6c8b483364a00a6893a9cdefd646e"
+  },
+  "route_sha256": "8bd0e5e2f7d078a51909c45456c9fd6cc645ca18a6d6d6e6636b7b10cc60ede2",
+  "profile_sha256": "23d1a3e1d54a2d13281586e32bfd41e8f411e58e30bacebc2b999aa97dde1c9d"
+}

@@ -1,0 +1,79 @@
+{
+  "name": "r14_glob_dec35_nortor_native",
+  "settings": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 8.5,
+    "j2_left_open_delay_s": 0.5,
+    "lane_guard": {
+      "edge": "J3_S_in",
+      "guard_edge": "J3_S_guard",
+      "length_m": 6.5,
+      "from_lane": 2,
+      "attribute": "changeRight"
+    },
+    "right_on_red_by_junction": {
+      "J2": [
+        "SE"
+      ]
+    },
+    "right_on_red_lanes_by_junction": {
+      "J2": [
+        "S_in_0"
+      ]
+    },
+    "restrict_internal_lanes": [
+      ":J2_9_1"
+    ],
+    "passenger_behavior": {
+      "tau": 0.95,
+      "accel": 2.65,
+      "decel": 3.5,
+      "sigma": 0.5,
+      "minGap": 3.5,
+      "lcKeepRight": 2.0,
+      "speedFactor": "normc(1.055,0.04,0.93,1.18)"
+    }
+  },
+  "seed": 43,
+  "period": 2
+}

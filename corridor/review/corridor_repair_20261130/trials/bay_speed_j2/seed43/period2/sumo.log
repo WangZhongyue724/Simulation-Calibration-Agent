@@ -1,3 +1,0 @@
-Warning: Vehicle 'p2_445' performs emergency braking on lane ':J4_4_0' with decel=9.00, wished=4.50, severity=1.00, time=353.90.
-Warning: Vehicle 'p2_622'; side collision with vehicle 'p2_630', lane=':C23_BAY_0_0', gap=-1.00, time=398.70, stage=laneChange.
-Warning: Vehicle 'p2_622' performs emergency braking on lane ':C23_BAY_0_0' with decel=9.00, wished=4.50, severity=1.00, time=398.80.

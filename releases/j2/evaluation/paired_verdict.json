@@ -1,0 +1,148 @@
+{
+  "protocol_sha256": "4c346e8b3a23979276d24a43ce938e628911e5c6ecc25c1b1a7fc196a46448bf",
+  "decision": "pending",
+  "reasons": [],
+  "pending": [
+    "Independent holdout not evaluated"
+  ],
+  "per_seed": [
+    {
+      "seed": 42,
+      "baseline_score": 0.5374841125032948,
+      "candidate_score": 0.36837571033107525,
+      "score_improvement": 0.1691084021722195,
+      "objective_deltas": {
+        "travel_time_mae_s": -2.848879970740027,
+        "queue_length_mae_veh": -0.11838440111420623,
+        "cumulative_discharge_mae_veh": -0.4331476323119777
+      },
+      "exit_mae_delta_s": -1.728871727911744,
+      "coverage_delta": -0.0014908373669291208,
+      "protected_group_exit_mae_delta_s": {
+        "N_to_E": -7.313152194846667,
+        "N_to_S": -0.6289577718867836,
+        "W_to_N": -0.2643643858294862
+      }
+    },
+    {
+      "seed": 43,
+      "baseline_score": 0.538238294075911,
+      "candidate_score": 0.37598369490362826,
+      "score_improvement": 0.1622545991722827,
+      "objective_deltas": {
+        "travel_time_mae_s": -2.667089213290354,
+        "queue_length_mae_veh": -0.12116991643454034,
+        "cumulative_discharge_mae_veh": -0.43454038997214484
+      },
+      "exit_mae_delta_s": -1.5446034016346761,
+      "coverage_delta": -0.0016217905926962928,
+      "protected_group_exit_mae_delta_s": {
+        "N_to_E": -7.306109093246557,
+        "N_to_S": -0.07879914416208855,
+        "W_to_N": -0.27239419541253973
+      }
+    },
+    {
+      "seed": 44,
+      "baseline_score": 0.5378777578071983,
+      "candidate_score": 0.37512661943403053,
+      "score_improvement": 0.16275113837316774,
+      "objective_deltas": {
+        "travel_time_mae_s": -2.682984587462898,
+        "queue_length_mae_veh": -0.11838440111420612,
+        "cumulative_discharge_mae_veh": -0.43593314763231195
+      },
+      "exit_mae_delta_s": -1.5604612071472665,
+      "coverage_delta": -0.001511548187330014,
+      "protected_group_exit_mae_delta_s": {
+        "N_to_E": -7.3375703316032075,
+        "N_to_S": -0.12007615678507655,
+        "W_to_N": -0.25515151154465165
+      }
+    }
+  ],
+  "independent_validation": {
+    "status": "pending",
+    "per_seed": []
+  },
+  "mean_score_improvement": 0.1647047132392233,
+  "score_improvement_sample_sd": 0.003821779030562701,
+  "paired_diagnostic_deltas": {
+    "exit_mae_s": {
+      "n": 3,
+      "mean": -1.6113121122312288,
+      "sample_sd": 0.10211789719795253,
+      "range": [
+        -1.728871727911744,
+        -1.5446034016346761
+      ]
+    },
+    "coverage": {
+      "n": 3,
+      "mean": -0.0015413920489851425,
+      "sample_sd": 7.039303156971444e-05,
+      "range": [
+        -0.0016217905926962928,
+        -0.0014908373669291208
+      ]
+    },
+    "objectives": {
+      "travel_time_mae_s": {
+        "n": 3,
+        "mean": -2.7329845904977597,
+        "sample_sd": 0.10068252132890843,
+        "range": [
+          -2.848879970740027,
+          -2.667089213290354
+        ]
+      },
+      "queue_length_mae_veh": {
+        "n": 3,
+        "mean": -0.11931290622098423,
+        "sample_sd": 0.0016082180200267563,
+        "range": [
+          -0.12116991643454034,
+          -0.11838440111420612
+        ]
+      },
+      "cumulative_discharge_mae_veh": {
+        "n": 3,
+        "mean": -0.43454038997214484,
+        "sample_sd": 0.0013927576601671099,
+        "range": [
+          -0.43593314763231195,
+          -0.4331476323119777
+        ]
+      }
+    },
+    "protected_movements": {
+      "N_to_E": {
+        "n": 3,
+        "mean": -7.318943873232144,
+        "sample_sd": 0.01651090650521913,
+        "range": [
+          -7.3375703316032075,
+          -7.306109093246557
+        ]
+      },
+      "N_to_S": {
+        "n": 3,
+        "mean": -0.27594435761131625,
+        "sample_sd": 0.306414426776199,
+        "range": [
+          -0.6289577718867836,
+          -0.07879914416208855
+        ]
+      },
+      "W_to_N": {
+        "n": 3,
+        "mean": -0.26397003092889254,
+        "sample_sd": 0.008628103707228987,
+        "range": [
+          -0.27239419541253973,
+          -0.25515151154465165
+        ]
+      }
+    }
+  }
+}

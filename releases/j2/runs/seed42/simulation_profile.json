@@ -1,0 +1,16 @@
+{
+  "signal_mode": "absolute_timeline",
+  "simulation_end_s": 900,
+  "require_complete": false,
+  "queue_checked_north": true,
+  "queue_checked_west": true,
+  "initial_lane_anchors": {
+    "S1-174": "S_in_4",
+    "S1-172": "E_in_2"
+  },
+  "connector_entries": [
+    "S1-292",
+    "S1-564"
+  ],
+  "arrival_lane_map": "restored_arrival_lanes.json"
+}

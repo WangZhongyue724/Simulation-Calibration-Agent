@@ -1,0 +1,45 @@
+{
+  "selected_structure_baseline": "j2_se_s0_rtor_no_s1_native",
+  "selected_calibrated_candidate": "r14_glob_dec35_nortor_native",
+  "previous_calibrated_candidate": "r9_sdv04_sf106_native",
+  "round3_calibrated_candidate": "cal_r3_06_native",
+  "runner_up_calibrated_candidate": "cal_r3_02_native",
+  "round1_anchor_preserved": "cal_j2se_01_native",
+  "historical_baseline_preserved": "bay_speed_j2_half",
+  "parameters": {
+    "r14_glob_dec35_nortor": {
+      "speedFactor": "normc(1.055,0.04,0.93,1.18)",
+      "tau": 0.95,
+      "accel": 2.65,
+      "decel": 3.5,
+      "sigma": 0.5,
+      "minGap": 3.5,
+      "lcKeepRight": 2.0
+    },
+    "r9_sdv04_sf106": {
+      "speedFactor": "normc(1.06,0.04,0.94,1.18)",
+      "tau": 0.95,
+      "accel": 2.7,
+      "decel": 3.7,
+      "sigma": 0.5,
+      "minGap": 3.5,
+      "lcKeepRight": 2.0
+    },
+    "cal_r3_06": {
+      "speedFactor": "normc(1.07,0.1,0.2,2)",
+      "tau": 0.95,
+      "accel": 2.7,
+      "decel": 3.7,
+      "sigma": 0.5,
+      "minGap": 3.5,
+      "lcKeepRight": 2.0
+    }
+  },
+  "safety_verified": {
+    "j2_se_s0_rtor_no_s1": "12/12 passed (native+stress, periods 1-2, seeds 42-44, 0 collisions, 0 teleports, 100% inserted)",
+    "cal_r3_06": "12/12 passed (native+stress, periods 1-2, seeds 42-44, 0 collisions, 0 teleports, 100% inserted)",
+    "r9_sdv04_sf106": "12/12 passed (native+stress, periods 1-2, seeds 42-44, 0 collisions, 0 teleports, 100% inserted)",
+    "r14_glob_dec35_nortor": "12/12 passed (native+stress, periods 1-2, seeds 42-44, 0 collisions, 0 teleports, 100% inserted)"
+  },
+  "comparison_video_seed42": "corridor/review/corridor_repair_20261130/trials/r14_glob_dec35_nortor_native/seed42/full_corridor/full_corridor_observed_vs_sumo.mp4"
+}

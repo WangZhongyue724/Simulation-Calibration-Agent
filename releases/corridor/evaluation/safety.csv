@@ -1,0 +1,13 @@
+trial,period,seed,inserted,demand,completed,collisions,teleports,sumo_errors,safe
+r14_glob_dec35_nortor_native,1,42,1211,1211,1172,0,0,0,True
+r14_glob_dec35_nortor_native,2,42,1230,1230,1200,0,0,0,True
+r14_glob_dec35_nortor_native,1,43,1211,1211,1174,0,0,0,True
+r14_glob_dec35_nortor_native,2,43,1230,1230,1199,0,0,0,True
+r14_glob_dec35_nortor_native,1,44,1211,1211,1174,0,0,0,True
+r14_glob_dec35_nortor_native,2,44,1230,1230,1196,0,0,0,True
+r14_glob_dec35_nortor_stress,1,42,1211,1211,1172,0,0,0,True
+r14_glob_dec35_nortor_stress,2,42,1230,1230,1200,0,0,0,True
+r14_glob_dec35_nortor_stress,1,43,1211,1211,1174,0,0,0,True
+r14_glob_dec35_nortor_stress,2,43,1230,1230,1199,0,0,0,True
+r14_glob_dec35_nortor_stress,1,44,1211,1211,1174,0,0,0,True
+r14_glob_dec35_nortor_stress,2,44,1230,1230,1193,0,0,0,True

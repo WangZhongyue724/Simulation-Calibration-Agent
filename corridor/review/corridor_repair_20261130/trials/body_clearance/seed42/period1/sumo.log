@@ -1,6 +1,0 @@
-Warning: Vehicle 'p1_361' performs emergency braking on lane ':GAR_3_0' with decel=9.00, wished=4.50, severity=1.00, time=271.40.
-Warning: Vehicle 'p1_363'; junction collision with vehicle 'p1_361', lane=':GAR_4_0', gap=-1.00, time=272.00, stage=move.
-Warning: Vehicle 'p1_397'; junction collision with vehicle 'p1_361', lane=':GAR_4_0', gap=-1.00, time=274.50, stage=move.
-Warning: Vehicle 'p1_868'; junction collision with vehicle 'p1_865', lane=':GAR_4_0', gap=-1.00, time=615.00, stage=move.
-Warning: Vehicle 'p1_883'; junction collision with vehicle 'p1_865', lane=':GAR_4_0', gap=-1.00, time=623.80, stage=move.
-Warning: Vehicle 'p1_1136'; junction collision with vehicle 'p1_1134', lane=':J1_0_4', gap=-1.00, time=804.80, stage=insertion.

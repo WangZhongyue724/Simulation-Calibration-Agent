@@ -1,0 +1,28 @@
+{
+  "video": "outputs/videos/26_j2_jL0_before_after.mp4",
+  "sha256": "c91db869f357380d18fa6768506438d41cfcc0db91614c8b160aad56b257d4a7",
+  "seed": 42,
+  "protocol_sha256": "4c346e8b3a23979276d24a43ce938e628911e5c6ecc25c1b1a7fc196a46448bf",
+  "width": 1920,
+  "height": 1268,
+  "fps": 10.0,
+  "frames": 958,
+  "video_seconds": 95.8,
+  "speedup": 4,
+  "panels": [
+    {
+      "role": "observed",
+      "source": "outputs/evaluation_validation/j2_default_behavior_comparison_20261128/seed42/simulation/observed_trajectories.csv"
+    },
+    {
+      "role": "before_default",
+      "source": "outputs/evaluation_validation/j2_default_behavior_comparison_20261128/seed42/simulation/simulation.fcd.xml",
+      "score": 0.5374841125032948
+    },
+    {
+      "role": "after_jL0",
+      "source": "outputs/evaluation_validation/j2_following_lane_calibration_20261128/trials/jL0/seed42/simulation/simulation.fcd.xml",
+      "score": 0.36837571033107525
+    }
+  ]
+}

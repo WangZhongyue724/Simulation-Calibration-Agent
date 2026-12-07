@@ -1,0 +1,108 @@
+{
+  "candidate_id": "jL0",
+  "selected_at": "2026-11-28",
+  "scene_source": "outputs/evaluation_validation/j2_gar00_keepclear_20261127/candidate",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "parameters": {
+    "accel": 2.0,
+    "tau": 1.0,
+    "lcSpeedGain_N_to_S": 0.1,
+    "lcSpeedGain_N_to_E": 0.0
+  },
+  "active_parameter_vehicle_counts": {
+    "accel": 302,
+    "tau": 302,
+    "lcSpeedGain_N_to_S": 100,
+    "lcSpeedGain_N_to_E": 61
+  },
+  "removed_per_type_behavior_overrides": {
+    "jmDriveAfterYellowTime": 175,
+    "lcSpeedGain": 62
+  },
+  "per_seed_score": {
+    "42": 0.36837571033107525,
+    "43": 0.37598369490362826,
+    "44": 0.37512661943403053
+  },
+  "mean_score": 0.37316200822291135,
+  "default_mean_score": 0.5378666627982228,
+  "mean_score_improvement_vs_default": 0.1647047132392233,
+  "selection_rule": "Among the three-seed confirmed candidates, the lowest mean frozen score is jS25 (0.372969), but its 0.000193 advantage over jL0 is far below the seed-to-seed sample SD (about 0.0047). jL0 has lower travel-time MAE and lower protected N_to_S MAE in all three seeds. l051 is numerically identical to jL0, showing that N_to_E is insensitive between 0.0 and 0.1; 0.0 is kept as the more conservative canonical value. j110 is unstable across seeds (0.369, 0.483, 0.460) and is rejected.",
+  "alternatives": {
+    "jS25": {
+      "parameters": {
+        "accel": 2.0,
+        "tau": 1.0,
+        "lcSpeedGain_N_to_S": 0.25,
+        "lcSpeedGain_N_to_E": 0.1
+      },
+      "mean_score": 0.3729694492072042,
+      "mean_score_improvement_vs_default": 0.16489727225493045,
+      "note": "Nominal lowest mean score, but N_to_S MAE 5.69 s vs jL0 5.56 s and travel-time MAE 6.076 s vs 6.035 s; the score difference is within seed noise."
+    },
+    "l051": {
+      "parameters": {
+        "accel": 2.0,
+        "tau": 1.0,
+        "lcSpeedGain_N_to_S": 0.1,
+        "lcSpeedGain_N_to_E": 0.1
+      },
+      "mean_score": 0.37316200822291135,
+      "mean_score_improvement_vs_default": 0.1647047132392233,
+      "note": "Identical per-seed metrics to jL0; N_to_E=0.1 versus 0.0 does not change the evaluation, so the conservative 0.0 value is kept."
+    },
+    "j110": {
+      "parameters": {
+        "accel": 2.0,
+        "tau": 1.1,
+        "lcSpeedGain_N_to_S": 0.1,
+        "lcSpeedGain_N_to_E": 0.1
+      },
+      "mean_score": 0.4375939139770733,
+      "mean_score_improvement_vs_default": 0.10027280748506134,
+      "note": "Seed 43 and 44 scores are 0.483 and 0.460; tau=1.1 is not stable."
+    },
+    "f200": {
+      "parameters": {
+        "accel": 2.0,
+        "tau": 1.0
+      },
+      "mean_score": 0.40289454258170804,
+      "mean_score_improvement_vs_default": 0.1349721788804266,
+      "note": "Stable but clearly worse than the lane-gain candidates."
+    }
+  },
+  "verification": {
+    "decision": "pending",
+    "reasons": [],
+    "pending": [
+      "Independent holdout not evaluated"
+    ],
+    "mean_score_improvement": 0.1647047132392233,
+    "score_improvement_sample_sd": 0.003821779030562701,
+    "per_seed_improvement": {
+      "42": 0.1691084021722195,
+      "43": 0.1622545991722827,
+      "44": 0.16275113837316774
+    }
+  },
+  "artifacts": {
+    "comparison": "comparison_jL0",
+    "paired_verdict": "comparison_jL0/paired_verdict.json",
+    "before_after_by_seed": "comparison_jL0/before_after_by_seed.csv",
+    "matched_sample_metrics": "comparison_jL0/matched_sample_metrics.csv",
+    "report": "following_lane_calibration_report.md"
+  },
+  "conditional_signal_shift_candidate": {
+    "candidate_id": "jL0_plus_signal_shift_p100",
+    "mean_score": 0.343487467498667,
+    "mean_score_improvement_vs_default": 0.1943792539634677,
+    "status": "conditional_development_candidate_pending_signal_evidence",
+    "reason": "Signal-only +1.0 s shift moves startup bias from -1.115 s to about 0; jL0 + +1.0 s reaches 0.343487 across seeds 42-44, close to the per-vehicle baseline 0.3317607. The shift is not yet confirmed by direct lamp/clock evidence, so jL0 with the unchanged signal remains the selected behaviour-layer candidate.",
+    "report": "outputs/evaluation_validation/j2_signal_shift_sensitivity_20261128/signal_shift_sensitivity_report.md"
+  }
+}
