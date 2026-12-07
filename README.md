@@ -7,6 +7,8 @@
 | J2 单路口 | `jL0`，开发期跟驰和换道标定候选 | [实测、默认参数、标定后](releases/j2/comparison.mp4) | [逐种子结果](releases/j2/evaluation/before_after_by_seed.csv) |
 | J1–J4 干线 | `R14`，当前选定的干线标定版 | [实测与标定后](releases/corridor/comparison.mp4) | [分路口、分转向结果](releases/corridor/evaluation/movements.csv) |
 
+[单路口发布说明](releases/j2/README.md) · [四路口发布说明](releases/corridor/README.md) · [阶段核验证据](docs/README.md)
+
 ## 运行
 
 安装 SUMO 和 Git LFS。克隆后用 `git lfs pull` 获取两支视频和原始轨迹。以下命令从仓库根目录启动已整理的种子 42 配置。

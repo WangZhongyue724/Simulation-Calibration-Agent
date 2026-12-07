@@ -1,0 +1,1499 @@
+{
+  "meta": {
+    "seed": 42,
+    "protocol_sha256": "4c346e8b3a23979276d24a43ce938e628911e5c6ecc25c1b1a7fc196a46448bf"
+  },
+  "stage": "1_network_reconstruction",
+  "metrics": {
+    "route_coverage": 1.0,
+    "disconnected_pairs": [],
+    "stopline_offsets": {
+      "N": {
+        "evidence": "model_geometry_proxy",
+        "max_offset_m": 0.0048502991003169975
+      },
+      "S": {
+        "evidence": "model_geometry_proxy",
+        "max_offset_m": 0.008304547985377378
+      },
+      "W": {
+        "evidence": "registered_historical_aerial",
+        "max_offset_m": 0.0036633750652380857
+      },
+      "E": {
+        "evidence": "model_geometry_proxy",
+        "max_offset_m": 1.4432899320127035e-15
+      }
+    },
+    "extended_metrics": {
+      "reference": {
+        "status": "loaded",
+        "sha256": "cc2b618fe82afe54a66a8aeffd7a958439960bc162828351f43dcb443d90f950"
+      },
+      "approach_lane_count_match": {
+        "match_rate": 1.0,
+        "sections": {
+          "N_in": {
+            "obs_lanes": 6,
+            "sim_lanes": 6,
+            "observed_lane_clusters": 6,
+            "evidence_source": "historical_lane_numbering_and_trajectory_audit",
+            "matched": true
+          },
+          "N_out": {
+            "obs_lanes": 3,
+            "sim_lanes": 3,
+            "observed_lane_clusters": 3,
+            "evidence_source": "historical_lane_numbering_and_trajectory_audit",
+            "matched": true
+          },
+          "S_in": {
+            "obs_lanes": 5,
+            "sim_lanes": 5,
+            "observed_lane_clusters": 5,
+            "evidence_source": "historical_lane_numbering_and_trajectory_audit",
+            "matched": true
+          },
+          "S_out": {
+            "obs_lanes": 3,
+            "sim_lanes": 3,
+            "observed_lane_clusters": 3,
+            "evidence_source": "historical_lane_numbering_and_trajectory_audit",
+            "matched": true
+          },
+          "E_in": {
+            "obs_lanes": 3,
+            "sim_lanes": 3,
+            "observed_lane_clusters": null,
+            "evidence_source": "historical_lane_numbering_and_trajectory_audit",
+            "matched": true
+          },
+          "E_out": {
+            "obs_lanes": 3,
+            "sim_lanes": 3,
+            "observed_lane_clusters": 3,
+            "evidence_source": "historical_lane_numbering_and_trajectory_audit",
+            "matched": true
+          },
+          "W_in": {
+            "obs_lanes": 3,
+            "sim_lanes": 3,
+            "observed_lane_clusters": null,
+            "evidence_source": "historical_lane_numbering_and_trajectory_audit",
+            "matched": true
+          },
+          "W_out": {
+            "obs_lanes": 3,
+            "sim_lanes": 3,
+            "observed_lane_clusters": 2,
+            "evidence_source": "historical_lane_numbering_and_trajectory_audit",
+            "matched": true
+          }
+        },
+        "checked_sections": 8,
+        "total_sections": 8,
+        "mismatches": [],
+        "evidence_source": "per_section"
+      },
+      "lane_level_static_reachability": {
+        "route_coverage": 1.0,
+        "disconnected_pairs": [],
+        "lane_reachability_rate": 1.0,
+        "split_direct_reachability": {
+          "north_dual_left": {
+            "rate": 1.0,
+            "chains": [
+              {
+                "lanes": [
+                  "N_top_2",
+                  "N_left_entry_3",
+                  "N_mid_3",
+                  "N_in_4",
+                  "J2_E_out_1"
+                ],
+                "reachable": true
+              },
+              {
+                "lanes": [
+                  "N_top_2",
+                  "N_left_entry_4",
+                  "N_mid_4",
+                  "N_in_5",
+                  "J2_E_out_2"
+                ],
+                "reachable": true
+              }
+            ]
+          }
+        },
+        "checked": 310,
+        "unreachable": [],
+        "evidence_source": "network_connections_and_route_requirements"
+      },
+      "lane_centerline_lateral_offset": {
+        "overall": {
+          "n": 108393,
+          "mae_m": 0.2750885216198153,
+          "p95_m": 0.8046733327365814,
+          "max_m": 2.3713863859701076,
+          "exceed_half_lane_rate": 0.00025831926415912466
+        },
+        "by_approach": {
+          "E": {
+            "n": 80,
+            "mae_m": 1.5102146861249932,
+            "p95_m": 1.6267799895000024,
+            "max_m": 1.6798363099999847,
+            "exceed_half_lane_rate": 0.0
+          },
+          "N": {
+            "n": 80734,
+            "mae_m": 0.2915922354145263,
+            "p95_m": 0.8061699975130487,
+            "max_m": 2.3713863859701076,
+            "exceed_half_lane_rate": 0.0003468179453514009
+          },
+          "S": {
+            "n": 26637,
+            "mae_m": 0.20517363692721674,
+            "p95_m": 0.5729016122311131,
+            "max_m": 1.7169676124590274,
+            "exceed_half_lane_rate": 0.0
+          },
+          "W": {
+            "n": 942,
+            "mae_m": 0.7327338091932059,
+            "p95_m": 0.9872919499999995,
+            "max_m": 1.3097663599999976,
+            "exceed_half_lane_rate": 0.0
+          }
+        },
+        "outside_scope_samples": 65080,
+        "half_lane_width_m": 1.75,
+        "evidence_source": "configured_approach_centerline"
+      },
+      "stopline_and_section_offset": {
+        "approaches": {
+          "N": {
+            "offset_m": 0.004850299100316997,
+            "evaluation_section_offset_m": 0.010000000000019327,
+            "evidence_source": "model_geometry_proxy",
+            "queue_head_samples": 0,
+            "inferred_shift_m": null
+          },
+          "S": {
+            "offset_m": 0.008304547985377383,
+            "evaluation_section_offset_m": 0.5600000000000023,
+            "evidence_source": "model_geometry_proxy",
+            "queue_head_samples": 0,
+            "inferred_shift_m": null
+          },
+          "E": {
+            "offset_m": 1.4114984296341488e-15,
+            "evaluation_section_offset_m": 0.33999999999999986,
+            "evidence_source": "model_geometry_proxy",
+            "queue_head_samples": 0,
+            "inferred_shift_m": null
+          },
+          "W": {
+            "offset_m": 0.0036633750652381126,
+            "evaluation_section_offset_m": 0.75,
+            "evidence_source": "registered_historical_aerial",
+            "queue_head_samples": 0,
+            "inferred_shift_m": null
+          }
+        },
+        "evidence_source": "per_approach"
+      },
+      "turn_bay_length_error": {
+        "bays": {
+          "north_left_added_lane": {
+            "sim_length_m": 127.43,
+            "ref_length_m": null,
+            "error_m": null,
+            "evidence_source": "unverified_missing_reference",
+            "status": "missing_reference"
+          },
+          "south_left": {
+            "sim_length_m": 40.92,
+            "ref_length_m": null,
+            "error_m": null,
+            "evidence_source": "unverified_missing_reference",
+            "status": "missing_reference"
+          },
+          "north_right": {
+            "sim_length_m": 26.1,
+            "ref_length_m": null,
+            "error_m": null,
+            "evidence_source": "unverified_missing_reference",
+            "status": "missing_reference"
+          }
+        },
+        "evidence_source": "per_bay"
+      },
+      "adjacent_intersection_spacing_error": {
+        "applicable": false
+      },
+      "internal_connection_continuity": {
+        "connections": {
+          ":J2_6_0": {
+            "via_id": ":J2_6_0",
+            "from_lane": "E_in_0",
+            "to_lane": "J2_N_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 176
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": 3.095929321024175
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": 31.73629965700336
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_7_0": {
+            "via_id": ":J2_7_0",
+            "from_lane": "E_in_1",
+            "to_lane": "J2_W_out_1",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 4,
+              "simulated": 20
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 10.148196640450823,
+              "simulated": 11.331766167916083
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 10.907113571962274,
+              "simulated": 15.066780827819674
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_8_0": {
+            "via_id": ":J2_8_0",
+            "from_lane": "E_in_2",
+            "to_lane": "J2_S_out_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 0
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_6_0": {
+            "via_id": ":GAR_6_0",
+            "from_lane": "G_in_0",
+            "to_lane": "N_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 0
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_7_0": {
+            "via_id": ":GAR_7_0",
+            "from_lane": "G_in_0",
+            "to_lane": "N_mid_4",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 0
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_8_0": {
+            "via_id": ":GAR_8_0",
+            "from_lane": "J2_N_out_0",
+            "to_lane": "G_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 32
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": 13.922037373976895
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": 23.01556934132225
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_9_0": {
+            "via_id": ":GAR_9_0",
+            "from_lane": "J2_N_out_0",
+            "to_lane": "N_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 408,
+              "simulated": 341
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 7.771574771677993,
+              "simulated": 15.098646419448048
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 49.51058681624596,
+              "simulated": 48.51810230034049
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_9_1": {
+            "via_id": ":GAR_9_1",
+            "from_lane": "J2_N_out_1",
+            "to_lane": "N_out_1",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 213,
+              "simulated": 280
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 6.416747101861511,
+              "simulated": 14.967186364634454
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 48.85936997032053,
+              "simulated": 19.41966454820933
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_9_2": {
+            "via_id": ":GAR_9_2",
+            "from_lane": "J2_N_out_2",
+            "to_lane": "N_out_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 94,
+              "simulated": 304
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 5.604824494889242,
+              "simulated": 14.957951740112538
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 49.329074277522764,
+              "simulated": 39.04442780359621
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_0_0": {
+            "via_id": ":J2_0_0",
+            "from_lane": "N_in_0",
+            "to_lane": "J2_W_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 14,
+              "simulated": 38
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 10.34640063414643,
+              "simulated": 5.700257766922803
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 14.705950401285214,
+              "simulated": 31.843753542292713
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_1_0": {
+            "via_id": ":J2_1_0",
+            "from_lane": "N_in_1",
+            "to_lane": "J2_S_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 493,
+              "simulated": 393
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 5.87759043988425,
+              "simulated": 7.764077757207525
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 32.90103754641491,
+              "simulated": 30.86259560930944
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_1_1": {
+            "via_id": ":J2_1_1",
+            "from_lane": "N_in_2",
+            "to_lane": "J2_S_out_1",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 377,
+              "simulated": 497
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 4.085279031929052,
+              "simulated": 7.885378754055931
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 48.37380276656974,
+              "simulated": 49.7496241710469
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_1_2": {
+            "via_id": ":J2_1_2",
+            "from_lane": "N_in_3",
+            "to_lane": "J2_S_out_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 358,
+              "simulated": 291
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 7.711047274853715,
+              "simulated": 8.198375150010111
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 46.3429459951984,
+              "simulated": 47.61967855701052
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_4_0": {
+            "via_id": ":J2_4_0",
+            "from_lane": "N_in_4",
+            "to_lane": "J2_E_out_1",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 603,
+              "simulated": 513
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 2.6335071946931476,
+              "simulated": 7.862221324822252
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 32.294390440423086,
+              "simulated": 42.62958902678035
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_4_1": {
+            "via_id": ":J2_4_1",
+            "from_lane": "N_in_5",
+            "to_lane": "J2_E_out_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 428,
+              "simulated": 337
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 3.2340365317664945,
+              "simulated": 5.5108373976117475
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 33.78539302878985,
+              "simulated": 16.229994218651758
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_0_0": {
+            "via_id": ":GAR_0_0",
+            "from_lane": "N_left_entry_0",
+            "to_lane": "N_mid_0",
+            "matched_queue_samples": 102,
+            "physical_pairs": {
+              "observed": 896,
+              "simulated": 825
+            },
+            "longest_gap_excess_s": 10.200000000000001,
+            "peak_paired_gap": {
+              "t": 169.6,
+              "follower": "S1-414",
+              "leader": "S1-407",
+              "gap_obs": 3.1161282000545425,
+              "gap_sim": 18.94376601476802,
+              "excess_m": 15.827637814713476
+            },
+            "max_gap_m": 19.584591001590987,
+            "min_physical_bumper_gap_m": {
+              "observed": 1.5923406297001774,
+              "simulated": 5.604391455455489
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 47.744000811678845,
+              "simulated": 46.4571858046231
+            },
+            "evidence_source": "paired_trajectory_queue"
+          },
+          ":GAR_0_1": {
+            "via_id": ":GAR_0_1",
+            "from_lane": "N_left_entry_1",
+            "to_lane": "N_mid_1",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 422,
+              "simulated": 460
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 3.194968314147661,
+              "simulated": 14.144620819232308
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 49.01045097345464,
+              "simulated": 49.76661830998154
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_0_2": {
+            "via_id": ":GAR_0_2",
+            "from_lane": "N_left_entry_2",
+            "to_lane": "N_mid_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 444,
+              "simulated": 195
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 7.278100533891386,
+              "simulated": 13.992082563936929
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 44.23401510567442,
+              "simulated": 48.43355372242012
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_3_0": {
+            "via_id": ":GAR_3_0",
+            "from_lane": "N_left_entry_2",
+            "to_lane": "G_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 0
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_12_0": {
+            "via_id": ":GAR_12_0",
+            "from_lane": "N_left_entry_2",
+            "to_lane": "G_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 0
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":GAR_4_0": {
+            "via_id": ":GAR_4_0",
+            "from_lane": "N_left_entry_3",
+            "to_lane": "N_mid_3",
+            "matched_queue_samples": 5,
+            "physical_pairs": {
+              "observed": 1912,
+              "simulated": 1751
+            },
+            "longest_gap_excess_s": 0.0,
+            "peak_paired_gap": {
+              "t": 103.6,
+              "follower": "S1-314",
+              "leader": "S1-1425",
+              "gap_obs": 1.1879357108139343,
+              "gap_sim": 2.947548778372467,
+              "excess_m": 1.7596130675585329
+            },
+            "max_gap_m": 2.973029893216805,
+            "min_physical_bumper_gap_m": {
+              "observed": 1.11649642025107,
+              "simulated": 2.491246138676268
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 47.72311268684937,
+              "simulated": 30.83793061671155
+            },
+            "evidence_source": "paired_trajectory_queue"
+          },
+          ":GAR_4_1": {
+            "via_id": ":GAR_4_1",
+            "from_lane": "N_left_entry_4",
+            "to_lane": "N_mid_4",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 156,
+              "simulated": 170
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 5.025660479874378,
+              "simulated": 11.09867694768117
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 50.063748381391036,
+              "simulated": 45.33862171099696
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":N_BAY_0_0": {
+            "via_id": ":N_BAY_0_0",
+            "from_lane": "N_mid_0",
+            "to_lane": "N_in_1",
+            "matched_queue_samples": 268,
+            "physical_pairs": {
+              "observed": 1160,
+              "simulated": 927
+            },
+            "longest_gap_excess_s": 0.0,
+            "peak_paired_gap": {
+              "t": 149.3,
+              "follower": "S1-372",
+              "leader": "S1-355",
+              "gap_obs": 2.816618763085792,
+              "gap_sim": 9.543072571771198,
+              "excess_m": 6.726453808685406
+            },
+            "max_gap_m": 9.543072571771198,
+            "min_physical_bumper_gap_m": {
+              "observed": 1.4595314030982935,
+              "simulated": 2.4348695523474904
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 47.843810527188495,
+              "simulated": 47.80722589495713
+            },
+            "evidence_source": "paired_trajectory_queue"
+          },
+          ":N_BAY_0_1": {
+            "via_id": ":N_BAY_0_1",
+            "from_lane": "N_mid_1",
+            "to_lane": "N_in_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 822,
+              "simulated": 931
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": 2.922355251026697,
+            "min_physical_bumper_gap_m": {
+              "observed": 2.6391217742797677,
+              "simulated": 2.4638266310731067
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 45.5915800432635,
+              "simulated": 48.38530942488964
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":N_BAY_0_2": {
+            "via_id": ":N_BAY_0_2",
+            "from_lane": "N_mid_2",
+            "to_lane": "N_in_3",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 1066,
+              "simulated": 719
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": 4.246646311022846,
+            "min_physical_bumper_gap_m": {
+              "observed": 1.330972056926643,
+              "simulated": 2.503728587020521
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 49.4723116916658,
+              "simulated": 48.086754040368625
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":N_BAY_0_3": {
+            "via_id": ":N_BAY_0_3",
+            "from_lane": "N_mid_3",
+            "to_lane": "N_in_4",
+            "matched_queue_samples": 927,
+            "physical_pairs": {
+              "observed": 2980,
+              "simulated": 2901
+            },
+            "longest_gap_excess_s": 0.0,
+            "peak_paired_gap": {
+              "t": 246.5,
+              "follower": "S1-432",
+              "leader": "S1-329",
+              "gap_obs": 0.5454299372408302,
+              "gap_sim": 2.713073037157341,
+              "excess_m": 2.1676430999165106
+            },
+            "max_gap_m": 3.0165161863225363,
+            "min_physical_bumper_gap_m": {
+              "observed": -0.18277355815062002,
+              "simulated": -0.021127530357572866
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 35.365979618734535,
+              "simulated": 46.71293173183121
+            },
+            "evidence_source": "paired_trajectory_queue"
+          },
+          ":N_BAY_0_4": {
+            "via_id": ":N_BAY_0_4",
+            "from_lane": "N_mid_4",
+            "to_lane": "N_in_5",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 897,
+              "simulated": 1351
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": 3.032764532861836,
+            "min_physical_bumper_gap_m": {
+              "observed": 0.6902404498153363,
+              "simulated": 2.5682040035150946
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 50.184139407329674,
+              "simulated": 48.37343841203413
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":N_LEFT_ENTRY_0_0": {
+            "via_id": ":N_LEFT_ENTRY_0_0",
+            "from_lane": "N_top_0",
+            "to_lane": "N_left_entry_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 620,
+              "simulated": 496
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 1.3969625582033922,
+              "simulated": 8.741561583794507
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 50.217797673255056,
+              "simulated": 50.21522651030523
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":N_LEFT_ENTRY_0_1": {
+            "via_id": ":N_LEFT_ENTRY_0_1",
+            "from_lane": "N_top_1",
+            "to_lane": "N_left_entry_1",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 384,
+              "simulated": 472
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 6.232305310033795,
+              "simulated": 9.180601821170402
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 45.62815392710276,
+              "simulated": 48.33212922310001
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":N_LEFT_ENTRY_0_2": {
+            "via_id": ":N_LEFT_ENTRY_0_2",
+            "from_lane": "N_top_2",
+            "to_lane": "N_left_entry_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 1372,
+              "simulated": 398
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 2.122007846166535,
+              "simulated": 2.6653803537913374
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 46.201761600547485,
+              "simulated": 45.60607206119435
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":N_LEFT_ENTRY_0_3": {
+            "via_id": ":N_LEFT_ENTRY_0_3",
+            "from_lane": "N_top_2",
+            "to_lane": "N_left_entry_3",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 1142,
+              "simulated": 732
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 3.9021124050255844,
+              "simulated": 5.546125661133114
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 49.98282496620075,
+              "simulated": 48.70301978031703
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":N_LEFT_ENTRY_0_4": {
+            "via_id": ":N_LEFT_ENTRY_0_4",
+            "from_lane": "N_top_2",
+            "to_lane": "N_left_entry_4",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 60,
+              "simulated": 339
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 18.177592714370036,
+              "simulated": 11.132332510823606
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 45.00339607466939,
+              "simulated": 48.64792968340723
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_9_0": {
+            "via_id": ":J2_9_0",
+            "from_lane": "S_in_0",
+            "to_lane": "J2_E_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 115,
+              "simulated": 234
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 4.464479024232776,
+              "simulated": 5.224001590481825
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 24.679768682142182,
+              "simulated": 41.09664545260074
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_9_1": {
+            "via_id": ":J2_9_1",
+            "from_lane": "S_in_1",
+            "to_lane": "J2_E_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 0
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_11_0": {
+            "via_id": ":J2_11_0",
+            "from_lane": "S_in_1",
+            "to_lane": "J2_N_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 540,
+              "simulated": 254
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 8.871967956687268,
+              "simulated": 8.19406130644092
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 43.24830304213471,
+              "simulated": 51.2220689741605
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_11_1": {
+            "via_id": ":J2_11_1",
+            "from_lane": "S_in_2",
+            "to_lane": "J2_N_out_1",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 386,
+              "simulated": 284
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 5.803161876569882,
+              "simulated": 7.98621870442938
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 37.717545320626336,
+              "simulated": 29.287579685491647
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_11_2": {
+            "via_id": ":J2_11_2",
+            "from_lane": "S_in_3",
+            "to_lane": "J2_N_out_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 171,
+              "simulated": 284
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 7.0483802854207225,
+              "simulated": 8.078630463071063
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 42.67791662771584,
+              "simulated": 13.359144661857183
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_14_0": {
+            "via_id": ":J2_14_0",
+            "from_lane": "S_in_4",
+            "to_lane": "J2_W_out_1",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 0
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_14_1": {
+            "via_id": ":J2_14_1",
+            "from_lane": "S_in_4",
+            "to_lane": "J2_W_out_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 0
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":S_BAY_0_0": {
+            "via_id": ":S_BAY_0_0",
+            "from_lane": "S_up_0",
+            "to_lane": "S_in_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 215,
+              "simulated": 91
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 9.293741670993523,
+              "simulated": 14.97688233279397
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 51.85133120832428,
+              "simulated": 46.69323551949851
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":S_BAY_0_1": {
+            "via_id": ":S_BAY_0_1",
+            "from_lane": "S_up_1",
+            "to_lane": "S_in_1",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 1707,
+              "simulated": 693
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 1.6009779955108838,
+              "simulated": 6.410581234024593
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 48.99340422689098,
+              "simulated": 50.40927462929417
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":S_BAY_0_2": {
+            "via_id": ":S_BAY_0_2",
+            "from_lane": "S_up_2",
+            "to_lane": "S_in_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 582,
+              "simulated": 520
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": 2.9316039786583437,
+            "min_physical_bumper_gap_m": {
+              "observed": 1.6589349488362268,
+              "simulated": 2.5706080376121205
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 46.6293515318964,
+              "simulated": 50.293859309084475
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":S_BAY_0_3": {
+            "via_id": ":S_BAY_0_3",
+            "from_lane": "S_up_3",
+            "to_lane": "S_in_3",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 212,
+              "simulated": 548
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": 2.999183241050436,
+            "min_physical_bumper_gap_m": {
+              "observed": 14.313894890866798,
+              "simulated": 2.5663286471453555
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 50.06252510383906,
+              "simulated": 49.26373768256292
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_16_0": {
+            "via_id": ":J2_16_0",
+            "from_lane": "W_in_0",
+            "to_lane": "J2_S_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 0,
+              "simulated": 0
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": null,
+              "simulated": null
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_17_0": {
+            "via_id": ":J2_17_0",
+            "from_lane": "W_in_0",
+            "to_lane": "J2_E_out_0",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 30,
+              "simulated": 80
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 10.301694559560875,
+              "simulated": 8.957859708557923
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 30.147433686636635,
+              "simulated": 42.204890010871146
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_17_1": {
+            "via_id": ":J2_17_1",
+            "from_lane": "W_in_1",
+            "to_lane": "J2_E_out_1",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 84,
+              "simulated": 37
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 7.456000071850727,
+              "simulated": 12.027536200606423
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 37.654802022342224,
+              "simulated": 19.63357217759057
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          },
+          ":J2_19_0": {
+            "via_id": ":J2_19_0",
+            "from_lane": "W_in_2",
+            "to_lane": "J2_N_out_2",
+            "matched_queue_samples": 0,
+            "physical_pairs": {
+              "observed": 72,
+              "simulated": 29
+            },
+            "longest_gap_excess_s": null,
+            "peak_paired_gap": null,
+            "max_gap_m": null,
+            "min_physical_bumper_gap_m": {
+              "observed": 6.708047615412457,
+              "simulated": 30.6181854400421
+            },
+            "max_physical_bumper_gap_m": {
+              "observed": 34.09264414381212,
+              "simulated": 36.382265419386904
+            },
+            "evidence_source": "unverified_missing_paired_queue"
+          }
+        },
+        "checked_connections": 4,
+        "total_connections": 47,
+        "longest_gap_excess_s": 10.200000000000001,
+        "max_gap_m": 19.584591001590987,
+        "exceeded_via_ids": [
+          ":GAR_0_0"
+        ],
+        "gap_excess_threshold_s": 2.0,
+        "gap_excess_threshold_m": 14.0,
+        "min_physical_bumper_gap_m": {
+          "observed": -0.18277355815062002,
+          "simulated": -0.021127530357572866
+        },
+        "max_physical_bumper_gap_m": {
+          "observed": 51.85133120832428,
+          "simulated": 51.2220689741605
+        },
+        "evidence_source": "paired_trajectory_queue"
+      },
+      "parallel_queue_columns_consistency": {
+        "movements": {
+          "E_to_N": {
+            "obs_columns": null,
+            "sim_columns": null,
+            "matched": null,
+            "saturated_ticks": 0,
+            "eligible_lanes": [
+              "E_in_0"
+            ],
+            "evidence_source": "unverified_missing_red_queue"
+          },
+          "E_to_S": {
+            "obs_columns": null,
+            "sim_columns": null,
+            "matched": null,
+            "saturated_ticks": 0,
+            "eligible_lanes": [
+              "E_in_2"
+            ],
+            "evidence_source": "unverified_missing_red_queue"
+          },
+          "E_to_W": {
+            "obs_columns": null,
+            "sim_columns": null,
+            "matched": null,
+            "saturated_ticks": 0,
+            "eligible_lanes": [
+              "E_in_1"
+            ],
+            "evidence_source": "unverified_missing_red_queue"
+          },
+          "N_to_E": {
+            "obs_columns": 2,
+            "sim_columns": 2,
+            "matched": true,
+            "saturated_ticks": 2196,
+            "eligible_lanes": [
+              "N_in_4",
+              "N_in_5"
+            ],
+            "evidence_source": "observed_and_simulated_trajectories_during_candidate_red",
+            "matched_tick_rate": 0.9216757741347905
+          },
+          "N_to_S": {
+            "obs_columns": 3,
+            "sim_columns": 3,
+            "matched": true,
+            "saturated_ticks": 1135,
+            "eligible_lanes": [
+              "N_in_1",
+              "N_in_2",
+              "N_in_3"
+            ],
+            "evidence_source": "observed_and_simulated_trajectories_during_candidate_red",
+            "matched_tick_rate": 0.8475770925110132
+          },
+          "N_to_W": {
+            "obs_columns": null,
+            "sim_columns": null,
+            "matched": null,
+            "saturated_ticks": 0,
+            "eligible_lanes": [
+              "N_in_0"
+            ],
+            "evidence_source": "unverified_missing_red_queue"
+          },
+          "S_to_E": {
+            "obs_columns": 1,
+            "sim_columns": 1,
+            "matched": true,
+            "saturated_ticks": 186,
+            "eligible_lanes": [
+              "S_in_0",
+              "S_in_1"
+            ],
+            "evidence_source": "observed_and_simulated_trajectories_during_candidate_red",
+            "matched_tick_rate": 1.0
+          },
+          "S_to_N": {
+            "obs_columns": 3,
+            "sim_columns": 3,
+            "matched": true,
+            "saturated_ticks": 2079,
+            "eligible_lanes": [
+              "S_in_1",
+              "S_in_2",
+              "S_in_3"
+            ],
+            "evidence_source": "observed_and_simulated_trajectories_during_candidate_red",
+            "matched_tick_rate": 0.5887445887445888
+          },
+          "S_to_W": {
+            "obs_columns": null,
+            "sim_columns": null,
+            "matched": null,
+            "saturated_ticks": 0,
+            "eligible_lanes": [
+              "S_in_4"
+            ],
+            "evidence_source": "unverified_missing_red_queue"
+          },
+          "W_to_E": {
+            "obs_columns": null,
+            "sim_columns": null,
+            "matched": null,
+            "saturated_ticks": 0,
+            "eligible_lanes": [
+              "W_in_0",
+              "W_in_1"
+            ],
+            "evidence_source": "unverified_missing_red_queue"
+          },
+          "W_to_N": {
+            "obs_columns": null,
+            "sim_columns": null,
+            "matched": null,
+            "saturated_ticks": 0,
+            "eligible_lanes": [
+              "W_in_2"
+            ],
+            "evidence_source": "unverified_missing_red_queue"
+          },
+          "W_to_S": {
+            "obs_columns": null,
+            "sim_columns": null,
+            "matched": null,
+            "saturated_ticks": 0,
+            "eligible_lanes": [
+              "W_in_0"
+            ],
+            "evidence_source": "unverified_missing_red_queue"
+          }
+        },
+        "evidence_source": "per_movement"
+      },
+      "strict_gates_enabled": false
+    },
+    "lane_residual_rows": 141,
+    "parallel_queue_columns": {
+      "observed": 2,
+      "simulated": 2
+    },
+    "gar_paired_samples": 355,
+    "max_internal_queue_gap_m": {
+      "observed": 1.306910100000013,
+      "simulated": 2.9416080199999923
+    },
+    "max_gar_gap_excess_m": 1.7986794599999882,
+    "longest_gar_gap_excess_s": 0.0,
+    "garage_evidence_time_s": 108.8,
+    "garage_evidence_cross_connection_spacing_m": {
+      "obs": 6.176498430000009,
+      "sim": 7.453911739999995
+    },
+    "gar_connections": [
+      {
+        "from": "N_left_entry",
+        "to": "N_mid",
+        "fromLane": "3",
+        "toLane": "3",
+        "via": ":GAR_4_0",
+        "dir": "s",
+        "state": "M",
+        "keepClear": "false"
+      },
+      {
+        "from": "N_left_entry",
+        "to": "N_mid",
+        "fromLane": "4",
+        "toLane": "4",
+        "via": ":GAR_4_1",
+        "dir": "s",
+        "state": "M"
+      }
+    ],
+    "hard_gate_passed": true
+  }
+}

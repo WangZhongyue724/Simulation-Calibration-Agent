@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <configuration>
   <input>
-    <net-file value="corridor.net.xml" />
-    <route-files value="traffic.rou.xml" />
-    <additional-files value="period1.add.xml" />
+    <net-file value="../../../inputs/corridor.net.xml" />
+    <route-files value="../../../inputs/period1/traffic.rou.xml" />
+    <additional-files value="../../../inputs/period1/period1.add.xml" />
   </input>
   <time>
     <step-length value="0.1" />

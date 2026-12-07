@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <configuration>
   <input>
-    <net-file value="diagnostic.net.xml" />
-    <route-files value="complete_cohort.rou.xml" />
+    <net-file value="../../inputs/diagnostic.net.xml" />
+    <route-files value="../../inputs/complete_cohort.rou.xml" />
   </input>
   <time>
     <begin value="0" />
     <end value="900" />
     <step-length value="0.1" />
   </time>
-</configuration>
+<random_number><seed value="44" /></random_number></configuration>

@@ -1,0 +1,88 @@
+{
+  "1": {
+    "sumo_load_exit_code": 0,
+    "junctions": {
+      "J1": {
+        "observed_replay_s": 1020,
+        "post_recording_guard_s": 6.4,
+        "exported_program_s": 1026.4,
+        "phases": 60,
+        "protected_conflict_s": 0.0,
+        "green_yellow_conflict_s": 0.0
+      },
+      "J2": {
+        "observed_replay_s": 1020,
+        "post_recording_guard_s": 6.4,
+        "exported_program_s": 1026.4,
+        "phases": 149,
+        "protected_conflict_s": 0.0,
+        "green_yellow_conflict_s": 0.0
+      },
+      "J3": {
+        "observed_replay_s": 1020,
+        "post_recording_guard_s": 6.4,
+        "exported_program_s": 1026.4,
+        "phases": 63,
+        "protected_conflict_s": 0.0,
+        "green_yellow_conflict_s": 0.0
+      },
+      "J4": {
+        "observed_replay_s": 1020,
+        "post_recording_guard_s": 6.4,
+        "exported_program_s": 1026.4,
+        "phases": 86,
+        "protected_conflict_s": 0.0,
+        "green_yellow_conflict_s": 0.0
+      }
+    },
+    "active_programs": {
+      "J1": "inferred_period_1",
+      "J2": "inferred_period_1",
+      "J3": "inferred_period_1",
+      "J4": "inferred_period_1"
+    }
+  },
+  "2": {
+    "sumo_load_exit_code": 0,
+    "junctions": {
+      "J1": {
+        "observed_replay_s": 900,
+        "post_recording_guard_s": 6.4,
+        "exported_program_s": 906.4,
+        "phases": 57,
+        "protected_conflict_s": 0.0,
+        "green_yellow_conflict_s": 0.0
+      },
+      "J2": {
+        "observed_replay_s": 900,
+        "post_recording_guard_s": 6.4,
+        "exported_program_s": 906.4,
+        "phases": 130,
+        "protected_conflict_s": 0.0,
+        "green_yellow_conflict_s": 0.0
+      },
+      "J3": {
+        "observed_replay_s": 900,
+        "post_recording_guard_s": 6.4,
+        "exported_program_s": 906.4,
+        "phases": 49,
+        "protected_conflict_s": 0.0,
+        "green_yellow_conflict_s": 0.0
+      },
+      "J4": {
+        "observed_replay_s": 900,
+        "post_recording_guard_s": 6.4,
+        "exported_program_s": 906.4,
+        "phases": 90,
+        "protected_conflict_s": 0.0,
+        "green_yellow_conflict_s": 0.0
+      }
+    },
+    "active_programs": {
+      "J1": "inferred_period_2",
+      "J2": "inferred_period_2",
+      "J3": "inferred_period_2",
+      "J4": "inferred_period_2"
+    }
+  }
+}
