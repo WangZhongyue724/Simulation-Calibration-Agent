@@ -1,0 +1,82 @@
+{
+  "name": "bounded_interior_speed",
+  "settings": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 8.5,
+    "j2_left_open_delay_s": 0.5,
+    "observed_terminal_lanes": [
+      "J2_E_out"
+    ],
+    "terminal_incoming_edges": {
+      "J2_E_out": "N_in"
+    },
+    "terminal_lane_remap": {
+      "J2_E_out_0": "J2_E_out_1"
+    },
+    "network_input": "corridor/review/fanout_followup_20261201/j2_reference_taper.net.xml",
+    "lane_guard": {
+      "edge": "J3_S_in",
+      "guard_edge": "J3_S_guard",
+      "length_m": 6.5,
+      "attribute": "changeRight"
+    },
+    "green_phase_transfer": {
+      "J4": {
+        "movement": "SN",
+        "seconds": 1.2,
+        "min_donor_green_s": 7.0
+      },
+      "J2": {
+        "movement": "SN",
+        "seconds": 1.2,
+        "min_donor_green_s": 7
+      }
+    },
+    "cap_observed_entry_speed": true,
+    "entry_speed_sources": [
+      "interior_observation_start"
+    ]
+  },
+  "seed": 42,
+  "period": 1
+}

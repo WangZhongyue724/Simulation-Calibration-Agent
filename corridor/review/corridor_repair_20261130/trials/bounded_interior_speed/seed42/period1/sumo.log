@@ -1,0 +1,6 @@
+Warning: Environment variable SUMO_HOME is not set properly, disabling XML validation. Set 'auto' or 'always' for web lookups.
+Warning: Vehicle 'p1_95' performs emergency braking on lane ':C23_BAY_0_0' with decel=9.00, wished=4.50, severity=1.00, time=107.80.
+Warning: Vehicle 'p1_144' performs emergency braking on lane ':C23_BAY_0_0' with decel=9.00, wished=4.50, severity=1.00, time=109.50.
+Warning: Vehicle 'p1_542' performs emergency braking on lane ':C23_BAY_0_0' with decel=9.00, wished=4.50, severity=1.00, time=406.30.
+Warning: Vehicle 'p1_1003' performs emergency braking on lane 'C23_NB_0' with decel=9.00, wished=4.50, severity=1.00, time=803.40.
+Warning: Vehicle 'p1_1192' performs emergency braking on lane 'J4_S_in_0' with decel=9.00, wished=4.50, severity=1.00, time=919.30.

@@ -1,0 +1,3 @@
+Warning: Vehicle 'p1_151' performs emergency braking on lane 'C23_NB_0' with decel=9.00, wished=4.50, severity=1.00, time=75.90.
+Warning: Vehicle 'p1_95' performs emergency braking on lane ':C23_BAY_0_0' with decel=9.00, wished=4.50, severity=1.00, time=109.00.
+Warning: Vehicle 'p1_1272' performs emergency braking on lane ':J4_4_0' with decel=9.00, wished=4.50, severity=1.00, time=984.40.
