@@ -1,0 +1,146 @@
+{
+  "id": "j2-behavior-diagnostics-v1",
+  "scope_window_s": [
+    0,
+    420
+  ],
+  "common_checkpoints": {
+    "N": {
+      "section": [
+        "y",
+        308,
+        -1,
+        -30,
+        -5
+      ],
+      "interpretation": "Inside the original north boundary and upstream of the signal"
+    },
+    "S": {
+      "section": [
+        "y",
+        37,
+        1,
+        4,
+        25
+      ],
+      "interpretation": "Inside the original south boundary and upstream of the signal"
+    },
+    "W": {
+      "section": [
+        "x",
+        -15,
+        1,
+        111,
+        130
+      ],
+      "interpretation": "Visible after the original west boundary and stopline; compare passage, not entry demand"
+    },
+    "E": {
+      "section": [
+        "x",
+        13,
+        -1,
+        128,
+        145
+      ],
+      "interpretation": "Visible after the original east boundary and stopline; compare passage, not entry demand"
+    }
+  },
+  "stoplines": {
+    "N": {
+      "line": [
+        [
+          -18.48,
+          147.39
+        ],
+        [
+          9.91,
+          147.4
+        ]
+      ],
+      "travel_direction": [
+        0,
+        -1
+      ]
+    },
+    "S": {
+      "line": [
+        [
+          2.22,
+          106.76
+        ],
+        [
+          15.06,
+          105.69
+        ]
+      ],
+      "travel_direction": [
+        0,
+        1
+      ]
+    },
+    "W": {
+      "line": [
+        [
+          -21.1,
+          115.4
+        ],
+        [
+          -23.2,
+          125.0
+        ]
+      ],
+      "travel_direction": [
+        1,
+        0
+      ]
+    },
+    "E": {
+      "line": [
+        [
+          19.64,
+          132.4
+        ],
+        [
+          20.32,
+          139.2
+        ]
+      ],
+      "travel_direction": [
+        -1,
+        0
+      ]
+    }
+  },
+  "position_edges": {
+    "N": [
+      "N_top",
+      "N_left_entry",
+      "N_mid",
+      "N_in"
+    ],
+    "S": [
+      "S_up",
+      "S_in"
+    ],
+    "E": [
+      "E_in"
+    ],
+    "W": [
+      "W_in"
+    ]
+  },
+  "position_match": {
+    "max_lateral_distance_m": 1.5,
+    "min_runner_up_margin_m": 0.35,
+    "endpoint_guard_m": 0.35
+  },
+  "startup": {
+    "upstream_distance_m": 20,
+    "stationary_speed_mps": 0.5,
+    "min_stopped_s": 1,
+    "moving_speed_mps": 1,
+    "min_moving_s": 0.3,
+    "post_start_s": 3
+  }
+}

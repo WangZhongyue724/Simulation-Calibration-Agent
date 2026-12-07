@@ -1,0 +1,75 @@
+{
+  "inputs": {
+    "protocol": "e70184c2e6244c6c88d0b5c4e2289e0c02967d3a5d4c1eb2fe01cd5a5424cbc3",
+    "cohort": "5d780ad68001d009b044f95e22a375c66b1fa208fcfb9c8ee199e45bf99eeda5",
+    "baseline_passages": "d25789eba81c11e07fe978070ee9ac66698950bee65600b70dd78956af24a019",
+    "baseline_queues": "f935d460ed91add3604f72a575f25a1fcabc9437293eab66434f54acf6b28684",
+    "passage_engine": "0323bcf408da32be6966e457935dff3a5f37fe88e3d8085dd4809f3b73614e21",
+    "scoring_engine": "4a5c58d8eebcad9f6484754747bdfd2dc5aac5d3312cf11c5a59910f0ec98521",
+    "near_line_evidence_engine": "dc31d589c1859607b5439225c1144267b14836c000f46478c0deb1498043b6d2"
+  },
+  "run_assets": {
+    "freeze_guard65_native:1:42": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "d6273b4a7ce67834dd0817ee9c63bf55973e73298e266215110b3ebf25d6df61",
+      "demand": "264d3933fdd5201a24821616fdf60eeabb0cf62a426a3a61ef1d68762f7cda33"
+    },
+    "freeze_guard65_native:1:43": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "d6273b4a7ce67834dd0817ee9c63bf55973e73298e266215110b3ebf25d6df61",
+      "demand": "264d3933fdd5201a24821616fdf60eeabb0cf62a426a3a61ef1d68762f7cda33"
+    },
+    "freeze_guard65_native:1:44": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "d6273b4a7ce67834dd0817ee9c63bf55973e73298e266215110b3ebf25d6df61",
+      "demand": "264d3933fdd5201a24821616fdf60eeabb0cf62a426a3a61ef1d68762f7cda33"
+    },
+    "freeze_guard65_native:2:42": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "b8684a9f922a2fc7675b5e0bbd550aed122d0479f81c6dc63f73aec98b61aa39",
+      "demand": "07e1cca6fccbd9453caf8faa5771108116ac7de9697ed60993712d112fb2f8c1"
+    },
+    "freeze_guard65_native:2:43": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "b8684a9f922a2fc7675b5e0bbd550aed122d0479f81c6dc63f73aec98b61aa39",
+      "demand": "07e1cca6fccbd9453caf8faa5771108116ac7de9697ed60993712d112fb2f8c1"
+    },
+    "freeze_guard65_native:2:44": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "b8684a9f922a2fc7675b5e0bbd550aed122d0479f81c6dc63f73aec98b61aa39",
+      "demand": "07e1cca6fccbd9453caf8faa5771108116ac7de9697ed60993712d112fb2f8c1"
+    },
+    "freeze_guard65_stress:1:42": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "d6273b4a7ce67834dd0817ee9c63bf55973e73298e266215110b3ebf25d6df61",
+      "demand": "264d3933fdd5201a24821616fdf60eeabb0cf62a426a3a61ef1d68762f7cda33"
+    },
+    "freeze_guard65_stress:1:43": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "d6273b4a7ce67834dd0817ee9c63bf55973e73298e266215110b3ebf25d6df61",
+      "demand": "264d3933fdd5201a24821616fdf60eeabb0cf62a426a3a61ef1d68762f7cda33"
+    },
+    "freeze_guard65_stress:1:44": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "d6273b4a7ce67834dd0817ee9c63bf55973e73298e266215110b3ebf25d6df61",
+      "demand": "264d3933fdd5201a24821616fdf60eeabb0cf62a426a3a61ef1d68762f7cda33"
+    },
+    "freeze_guard65_stress:2:42": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "b8684a9f922a2fc7675b5e0bbd550aed122d0479f81c6dc63f73aec98b61aa39",
+      "demand": "07e1cca6fccbd9453caf8faa5771108116ac7de9697ed60993712d112fb2f8c1"
+    },
+    "freeze_guard65_stress:2:43": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "b8684a9f922a2fc7675b5e0bbd550aed122d0479f81c6dc63f73aec98b61aa39",
+      "demand": "07e1cca6fccbd9453caf8faa5771108116ac7de9697ed60993712d112fb2f8c1"
+    },
+    "freeze_guard65_stress:2:44": {
+      "network": "03253773af8e3a4dd9f0e835e4e0a7606bb5513234f9c503be78ed107e624d06",
+      "signal": "b8684a9f922a2fc7675b5e0bbd550aed122d0479f81c6dc63f73aec98b61aa39",
+      "demand": "07e1cca6fccbd9453caf8faa5771108116ac7de9697ed60993712d112fb2f8c1"
+    }
+  },
+  "launch_gate": "hold_j2_se_signal_and_queue_not_separated",
+  "external_independent_holdout": "not_registered"
+}

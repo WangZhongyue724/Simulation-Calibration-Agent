@@ -1,0 +1,425 @@
+{
+  "ports": {
+    "J1": {
+      "S": [
+        "J1_S_in",
+        "J1_S_out"
+      ],
+      "N": [
+        "C21_SB",
+        "C12_NB"
+      ],
+      "E": [
+        "J1_E_in",
+        null
+      ]
+    },
+    "J3": {
+      "S": [
+        "J3_S_in",
+        "N_top"
+      ],
+      "N": [
+        "J3_N_in",
+        "C34_NB_S"
+      ],
+      "E": [
+        "J3_E_in",
+        "J3_E_out"
+      ],
+      "W": [
+        "J3_W_in",
+        "J3_W_out"
+      ]
+    },
+    "J4": {
+      "S": [
+        "J4_S_in",
+        "C43_SB_N"
+      ],
+      "N": [
+        "J4_N_in",
+        "J4_N_out"
+      ],
+      "E": [
+        "J4_E_in",
+        "J4_E_out"
+      ],
+      "W": [
+        "J4_W_in",
+        "J4_W_out"
+      ]
+    }
+  },
+  "edges": {
+    "C23_SB_TAPER": {
+      "from": "N_LEFT_ENTRY",
+      "to": "C23_SB_SPLIT",
+      "lanes": 4,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "C12_NB": {
+      "from": "J1",
+      "to": "S",
+      "lanes": 4,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "C21_SB": {
+      "from": "S",
+      "to": "J1",
+      "lanes": 3,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J1_S_in": {
+      "from": "X1_S",
+      "to": "J1",
+      "lanes": 2,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J1_S_out": {
+      "from": "J1",
+      "to": "X1_S",
+      "lanes": 3,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J1_E_in": {
+      "from": "X1_E",
+      "to": "J1",
+      "lanes": 3,
+      "evidence": "historical schematic and visible trajectories; outer tails estimated"
+    },
+    "C23_NB": {
+      "from": "N",
+      "to": "C23_BAY",
+      "lanes": 3,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J3_S_in": {
+      "from": "C23_BAY",
+      "to": "J3",
+      "lanes": 5,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J3_W_in": {
+      "from": "X3_W",
+      "to": "J3",
+      "lanes": 2,
+      "evidence": "historical schematic and visible trajectories; outer tails estimated"
+    },
+    "J3_W_out": {
+      "from": "J3",
+      "to": "X3_W",
+      "lanes": 2,
+      "evidence": "historical schematic and visible trajectories; outer tails estimated"
+    },
+    "J3_E_in": {
+      "from": "X3_E",
+      "to": "J3",
+      "lanes": 2,
+      "evidence": "historical schematic and visible trajectories; outer tails estimated"
+    },
+    "J3_E_out": {
+      "from": "J3",
+      "to": "X3_E",
+      "lanes": 2,
+      "evidence": "historical schematic and visible trajectories; outer tails estimated"
+    },
+    "C34_NB_S": {
+      "from": "J3",
+      "to": "C34_S",
+      "lanes": 4,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "C43_SB_N": {
+      "from": "J4",
+      "to": "C34_N",
+      "lanes": 4,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "C34_NB_M": {
+      "from": "C34_S",
+      "to": "C34_N",
+      "lanes": 4,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "C43_SB_M": {
+      "from": "C34_N",
+      "to": "C34_S",
+      "lanes": 4,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J4_S_in": {
+      "from": "C34_N",
+      "to": "J4",
+      "lanes": 5,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J3_N_in": {
+      "from": "C34_S",
+      "to": "J3",
+      "lanes": 5,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J4_N_out": {
+      "from": "J4",
+      "to": "X4_N",
+      "lanes": 4,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J4_N_feeder": {
+      "from": "X4_N",
+      "to": "C4_N_BAY",
+      "lanes": 4,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J4_N_in": {
+      "from": "C4_N_BAY",
+      "to": "J4",
+      "lanes": 5,
+      "evidence": "alignment fitted to trajectories"
+    },
+    "J4_W_in": {
+      "from": "X4_W",
+      "to": "J4",
+      "lanes": 2,
+      "evidence": "historical schematic and visible trajectories; outer tails estimated"
+    },
+    "J4_W_out": {
+      "from": "J4",
+      "to": "X4_W",
+      "lanes": 2,
+      "evidence": "historical schematic and visible trajectories; outer tails estimated"
+    },
+    "J4_E_in": {
+      "from": "X4_E",
+      "to": "J4",
+      "lanes": 3,
+      "evidence": "historical schematic and visible trajectories; outer tails estimated"
+    },
+    "J4_E_out": {
+      "from": "J4",
+      "to": "X4_E",
+      "lanes": 3,
+      "evidence": "historical schematic and visible trajectories; outer tails estimated"
+    }
+  },
+  "observed_supported_movements": {
+    "J1": [
+      [
+        "J1_S_in",
+        "C12_NB"
+      ],
+      [
+        "C21_SB",
+        "J1_S_out"
+      ],
+      [
+        "J1_E_in",
+        "C12_NB"
+      ],
+      [
+        "J1_E_in",
+        "J1_S_out"
+      ]
+    ],
+    "J3": [
+      [
+        "J3_S_in",
+        "C34_NB_S"
+      ],
+      [
+        "J3_S_in",
+        "J3_W_out"
+      ],
+      [
+        "J3_S_in",
+        "J3_E_out"
+      ],
+      [
+        "J3_N_in",
+        "N_top"
+      ],
+      [
+        "J3_N_in",
+        "J3_E_out"
+      ],
+      [
+        "J3_N_in",
+        "J3_W_out"
+      ],
+      [
+        "J3_W_in",
+        "J3_E_out"
+      ],
+      [
+        "J3_W_in",
+        "C34_NB_S"
+      ],
+      [
+        "J3_W_in",
+        "N_top"
+      ],
+      [
+        "J3_E_in",
+        "J3_W_out"
+      ],
+      [
+        "J3_E_in",
+        "N_top"
+      ],
+      [
+        "J3_E_in",
+        "C34_NB_S"
+      ]
+    ],
+    "J4": [
+      [
+        "J4_S_in",
+        "J4_N_out"
+      ],
+      [
+        "J4_S_in",
+        "J4_W_out"
+      ],
+      [
+        "J4_S_in",
+        "J4_E_out"
+      ],
+      [
+        "J4_N_in",
+        "C43_SB_N"
+      ],
+      [
+        "J4_N_in",
+        "J4_E_out"
+      ],
+      [
+        "J4_N_in",
+        "J4_W_out"
+      ],
+      [
+        "J4_W_in",
+        "J4_E_out"
+      ],
+      [
+        "J4_W_in",
+        "C43_SB_N"
+      ],
+      [
+        "J4_W_in",
+        "J4_N_out"
+      ],
+      [
+        "J4_E_in",
+        "J4_W_out"
+      ],
+      [
+        "J4_E_in",
+        "J4_N_out"
+      ],
+      [
+        "J4_E_in",
+        "C43_SB_N"
+      ]
+    ]
+  },
+  "trajectory_lane_coding": {
+    "C23_SB_TAPER": null,
+    "C12_NB": null,
+    "C21_SB": null,
+    "J1_S_in": null,
+    "J1_S_out": null,
+    "J1_E_in": null,
+    "C23_NB": [
+      2,
+      [
+        3,
+        2,
+        1
+      ]
+    ],
+    "J3_S_in": [
+      2,
+      [
+        31,
+        3,
+        2,
+        1,
+        11
+      ]
+    ],
+    "J3_W_in": null,
+    "J3_W_out": null,
+    "J3_E_in": null,
+    "J3_E_out": null,
+    "C34_NB_S": [
+      2,
+      [
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "C43_SB_N": [
+      4,
+      [
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "C34_NB_M": [
+      2,
+      [
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "C43_SB_M": [
+      4,
+      [
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "J4_S_in": [
+      2,
+      [
+        4,
+        3,
+        2,
+        1,
+        11
+      ]
+    ],
+    "J3_N_in": [
+      4,
+      [
+        4,
+        3,
+        2,
+        1,
+        11
+      ]
+    ],
+    "J4_N_out": null,
+    "J4_N_feeder": null,
+    "J4_N_in": null,
+    "J4_W_in": null,
+    "J4_W_out": null,
+    "J4_E_in": null,
+    "J4_E_out": null
+  },
+  "junction_names": {
+    "J1": "US 101 Lankershim off-ramp",
+    "J2": "Campo de Cahuenga Way / Universal Hollywood Dr.",
+    "J3": "MTA Driveway / Main Street",
+    "J4": "Valley Heart Drive / James Stewart Avenue"
+  }
+}

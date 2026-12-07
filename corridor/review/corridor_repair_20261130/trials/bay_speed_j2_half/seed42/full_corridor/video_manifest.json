@@ -1,0 +1,29 @@
+{
+  "resolution": [
+    1192,
+    1624
+  ],
+  "fps": 20,
+  "playback_speed": 4.0,
+  "layout": "two synchronized full-corridor views",
+  "video": "full_corridor_observed_vs_sumo.mp4",
+  "windows": [
+    {
+      "period": 1,
+      "video_start_s": 0.0,
+      "video_end_s": 255.0,
+      "scenario_s": 1020
+    },
+    {
+      "period": 2,
+      "video_start_s": 255.0,
+      "video_end_s": 480.0,
+      "scenario_s": 900
+    }
+  ],
+  "observed_headings": "reliable movement or local lane tangent at low speed",
+  "observed_positions": "original observation coordinates",
+  "simulated_outside_observed_lifetime_gray": true,
+  "frames": 9600,
+  "duration_s": 480.0
+}

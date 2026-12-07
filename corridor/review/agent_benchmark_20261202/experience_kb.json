@@ -1,0 +1,178 @@
+{
+  "kb_version": "1.1",
+  "updated_date": "2026-12-02",
+  "memory_schema": "phase_separated_tripartite_memory (pre_calibration_issues, post_calibration_issues, diagnostic_rules, verified_positive_priors, verified_negative_anti_patterns)",
+  "diagnostic_workflow_order": [
+    "Step 1 (Safety & Insertion First): Verify 100% insertion, 0 collisions, 0 teleports, 0 SUMO errors on native and stress suites before interpreting any accuracy metric.",
+    "Step 2 (Pre-Calibration Structural & Rule Audit): Resolve lane deadlocks, missing right-on-red rules, junction guards, and hidden upstream queue edges before tuning driving behavior.",
+    "Step 3 (Post-Calibration Behavioral & Visual-Proxy Tuning): Optimize 7D behavior (speedFactor, tau, accel, decel, sigma, minGap, lcKeepRight) using multi-objective score including presence error, gray vehicles, J2_S_out queue, and signed median bias.",
+    "Step 4 (Multi-Seed, Cross-Period & Rollback Gate): Promote a candidate ONLY if it beats the incumbent on BOTH periods across 3+ seeds and stress suite with zero safety violations; otherwise rollback and log anti-pattern."
+  ],
+  "pre_calibration_structural_issues": [
+    {
+      "id": "PRE-01",
+      "location": "J2 Southbound-to-East (J2 SE, S_in_0 & S_in_1)",
+      "symptom": "J2 SE MAE = 13.83s (P1) / 22.13s (P2), late_60 = 3.67/seed; S_in stop_count_mae = 2.19 (P1) / 3.70 (P2); severe visual backlog on J2 S_in_0",
+      "root_cause": "Missing right-turn-on-red (RTOR) rule on dedicated right-turn lane S_in_0 during stable red windows, combined with minor-priority yield deadlock on internal lane :J2_9_1 from shared lane S_in_1",
+      "verified_solution": "Enable right_on_red_lanes_by_junction={'J2': ['S_in_0']} + restrict_internal_lanes=[':J2_9_1']",
+      "quantified_gain": "J2 SE MAE 13.83->8.22s (P1) & 22.13->14.00s (P2); J2 SE L60 -> 0.00 in both periods; P2 total MAE 8.09->7.81s, P2 L60 85.33->79.67; S_in Q_MAE 3.70->2.85; 12/12 safety pass"
+    },
+    {
+      "id": "PRE-02",
+      "location": "J3 South Approach (J3_S_in & :C23_BAY_0)",
+      "symptom": "Late lane-change conflicts at J3 south approach and early-arrival propagation into J3 SN",
+      "root_cause": "Short bay transition upstream of J3_S_in",
+      "verified_solution": "Retain 6.5m J3_S_guard + keep bay_connector_speed_mps=8.5 on :C23_BAY_0",
+      "quantified_gain": "Maintains 0 collisions across native + stress; Round 6A proved raising :C23_BAY_0 speed to 11.5/13.89 m/s worsens P2 J3 SN early bias (-2.6 -> -3.9s) and P2 total MAE (7.93 -> 8.39s)"
+    },
+    {
+      "id": "PRE-03",
+      "location": "J1 North Approach Evaluation Blind Spot (C21_SB vs J2_S_out)",
+      "symptom": "Video shows 14-16 observed stopped cars south of J2 while simulation looks empty, yet queues.csv reports C21_SB MAE ~0.23-0.29",
+      "root_cause": "C21_SB is only 5.98m long (holds 1 car/lane), so real queues spill onto upstream 73.27m edge J2_S_out which was omitted from queues.csv",
+      "verified_solution": "Add J2_S_out slow-vehicle queue MAE (10% weight) to the evaluator alongside C21_SB",
+      "quantified_gain": "Prevents optimizers from artificially draining J2_S_out to chase crossing MAE"
+    },
+    {
+      "id": "PRE-04",
+      "location": "J1 Southbound Unmodeled Real-World Incident (C21_SB_2)",
+      "symptom": "P1 t=135.9s observed 14 queued cars on J2_S_out+C21_SB while model had 0; J1 NS accounts for 16.22% of total abs error",
+      "root_cause": "Observed vehicle #96 stopped motionless for 19.9s (t=88.6-108.5s) during J1 GREEN on C21_SB_2, blocking 6 following vehicles into the t=115.5s red phase. J1 signal timing itself is accurate.",
+      "verified_solution": "Do NOT alter J1 signal timing to chase stochastic real-world incidents; treat as irreducible noise floor",
+      "quantified_gain": "Avoids cross-period signal overfitting (confirmed by Round 5 J1 offset rejections)"
+    }
+  ],
+  "post_calibration_behavioral_issues": [
+    {
+      "id": "POST-01",
+      "location": "J2 N_in & Corridor Mid-Section Platoon Texture",
+      "symptom": "Visual playback shows rigid blue platoons clearing J2 N_in too fast, shrinking the orange slow-moving band (0.5-3.0 m/s) by ~20%",
+      "root_cause": "Round 2 lowered Krauss sigma to 0.24-0.34 (cal_r2_05) while chasing pure 70/30 MAE",
+      "verified_solution": "Anchor sigma in [0.46, 0.50] (cal_r3_06 sigma=0.50) and include presence error + gray vehicles in objective",
+      "quantified_gain": "Restores realistic slow-wave texture and improves P1/P2 presence MAE to 4.62 / 5.75"
+    },
+    {
+      "id": "POST-02",
+      "location": "J4 South Approach (J4_S_in) Queue Density & Lane Share",
+      "symptom": "Simulated vehicles pack too tightly at J4_S_in stop line, spread evenly across 4 lanes (right-2 share 49.4% vs observed 57.9%), and leave 4 gray post-lifetime vehicles stuck at green tail",
+      "root_cause": "Default Krauss minGap=2.5m too tight; missing lcKeepRight parameter; uncalibrated cruising speed",
+      "verified_solution": "Expand 5D -> 7D behavior space with minGap=3.5m, lcKeepRight=2.0, speedFactor=normc(1.07,0.1,0.2,2)",
+      "quantified_gain": "J4_S_in Q_MAE drops 1.20->0.88 (P1) & 1.57->1.03 (P2); corridor gray vehicles drop ~28% (9.99->7.20 & 12.72->9.18)"
+    },
+    {
+      "id": "POST-03",
+      "location": "J2 Northbound Left-Turn (J2 NE, 31.71% of >=60s Large Errors)",
+      "symptom": "J2 NE MAE=17.01s, 130/410 large-error events across 3 seeds x 2 periods; observed uses N_left_entry_4 (40 cars in P2) while sim uses 0 on that 16.5m entry segment (though N_in_4/5 splits 94/75 vs obs 106/80)",
+      "root_cause": "Single-lane funnel at C23_SB_TAPER_3 upstream of N_left_entry_3/4",
+      "verified_solution": "Keep natural propagation (cal_r3_06 cuts P2 J2 NE from 17.47s to 16.87s); do NOT force hash-based fixed lane splits (Round 5 proved 20-30% forced splits trigger spillback blocking 58 insertions at J4_N_in)",
+      "quantified_gain": "Preserves 100% insertion and avoids P2 MAE explosion (7.92 -> 10.63s)"
+    }
+  ],
+  "verified_negative_anti_patterns": [
+    {
+      "id": "NEG-01",
+      "round": "R2 (6 configs)",
+      "change": "Lower Krauss sigma to 0.24-0.34",
+      "failure": "Rigid blue platoons, P1 MAE +0.18s, P2 J2 SE rebound (+3.9s)",
+      "rule": "Keep sigma >= 0.44"
+    },
+    {
+      "id": "NEG-02",
+      "round": "R4 (15 configs)",
+      "change": "Isotropic local Krauss tweaks around cal_r3_06",
+      "failure": "cal_r4_04 2 collisions at :GAR_4_0; cal_r4_01 regressed P2 J2 SE (+1.79s)",
+      "rule": "Do not grind local Krauss grid once Pareto frontier is reached"
+    },
+    {
+      "id": "NEG-03",
+      "round": "R5 (14 configs)",
+      "change": "Forced 20-30% J2 NE lane split; +-1s J1/J3 signal shifts; J2 NE startup wait",
+      "failure": "58 uninserted vehicles via spillback; P2 MAE 7.92->10.63s; cross-period signal regression",
+      "rule": "Never force splits upstream of single-lane funnels or tweak signals +-1s"
+    },
+    {
+      "id": "NEG-04",
+      "round": "R6A (4 configs)",
+      "change": "Raise :C23_BAY_0 speed cap 8.5 -> 11.5/13.89 m/s",
+      "failure": "P2 J3 SN early bias -2.6 -> -3.9s; P2 MAE 7.93 -> 8.39s",
+      "rule": "Check downstream signed bias before lifting bay speed caps"
+    },
+    {
+      "id": "NEG-05",
+      "round": "R6B (5 configs)",
+      "change": "Standard IDM car-following model; global startupDelay 0.4-0.7s",
+      "failure": "IDM capacity collapse (P2 MAE 12.6-29.6s, P1 collisions); sd04 collision at :GAR_0_2; sd07 P2 L60 81->100",
+      "rule": "Exclude standard IDM on dense urban arterials; test EIDM/W99 only with safety gates"
+    },
+    {
+      "id": "NEG-06",
+      "round": "R6C-D (8 configs)",
+      "change": "Empirical P85 edge-level speed limits slowing S_up/S_in/J2_E_out",
+      "failure": "Improved P1 (0.9761) & P2 J2 SE (15.09->11.39s), but degraded P2 J2 NE (16.77->18.50s) & P2 L60 (81->97)",
+      "rule": "Never lower speed on shared exit edges (J2_E_out) used by congested turning movements"
+    },
+    {
+      "id": "NEG-07",
+      "round": "R7 (r7_south_no_eout, 12-run verify)",
+      "change": "Non-shared south edge speed calibration (S_up=11.2, C12_NB=10.8, J2_S_out=12.6, C21_SB=12.2)",
+      "failure": "Passed seed 42 on both periods (0.9937/0.9895) and improved P2 3-seed mean (8.12->7.92s), but FAILED hard safety gate in seed 44 P1 (junction collision at :J4_14_1 t=315.40s in both native & stress) and regressed P1 3-seed ALL MAE (6.34->6.41s) & J4_SN (11.28->11.84s)",
+      "rule": "Never promote a candidate on single-seed screening alone; enforce 3-seed native+stress 0-collision gate before accepting any speed-limit edit"
+    },
+    {
+      "id": "NEG-08",
+      "round": "R7 (8 other orthogonal configs)",
+      "change": "W99, EIDM, actionStepLength (0.4/0.6s), J2 internal left-turn speed cap, speedDev=0.14 + LC2013 tuning, 3-class heterogeneous drivers",
+      "failure": "W99/EIDM/actionStepLength caused severe capacity collapse (P2 MAE 11.2-22.9s), insertion loss, and collisions; J2 turn speed cap degraded P2 (1.0732); hetero drivers & LC2013/speedDev=0.14 degraded both periods",
+      "rule": "Lock Krauss 7D (cal_r3_06) as Human Expert Upper Bound after 55 isolated trials across 7 rounds"
+    },
+    {
+      "id": "NEG-09",
+      "round": "R8 (10 orthogonal configs, 20 runs)",
+      "change": "Decomposed south speed limits (NB-only, SB-only, mild-both), jm* junction params (jmDriveAfterYellowTime=0, jmStoplineGap=2.5, impatience=0.3), truck vType alignment, lcKeepRight pruning",
+      "failure": "0/10 beat cal_r3_06 on both periods (all 10 failed P2 70/30 gate or triggered key-movement regression: e.g., r8_jm_impatience J2_SE 15.09->19.42s, r8_south_mild_both J4_SN 13.25->14.48s); pruning lcKeepRight degraded both periods (1.0105/1.0265), confirming all 7 dimensions of cal_r3_06 are necessary",
+      "rule": "Keep all 7 dimensions of Krauss+LC2013 intact"
+    },
+    {
+      "id": "POS-03",
+      "round": "R9 (r9_sdv04_sf106, 12/12 verified)",
+      "change": "Narrow speedFactor distribution from normc(1.07,0.1,0.2,2) to normc(1.06,0.04,0.94,1.18) while keeping all other 6 dimensions and structural rules unchanged",
+      "gain": "Passed 12/12 hard safety gate (0 collisions, 0 teleports, 100% inserted); cut clean-verified 3-seed MAE 5.98->5.72s (P1) and 8.02->7.91s (P2), L60 45.33->43.33 / 87.33->86.33, Q_N_in 1.53->1.42 / 1.84->1.59, gray vehicles 7.20->6.13 / 9.18->8.15",
+      "rule": "Under paired-vehicle crossing evaluation, wide random speedDev (0.10) injects uncorrelated slow-tail moving bottlenecks (<0.94) and fast-tail jumpers (>1.18); narrowing speedDev to 0.04 while lowering mean slightly improves both periods robustly; note that cutting slow tails raises effective harmonic platoon speed so mean must be co-tuned to avoid early-discharge bias"
+    },
+    {
+      "id": "NEG-10",
+      "round": "R10 (8 visual-balance configs on top of r9_sdv04_sf106)",
+      "change": "Lower speedFactor mean to 1.035-1.05, lower accel to 2.2-2.4, raise tau/sigma, or cap J2_S_out/C21_SB speeds to fix visual screenshots (J4_S_in red count, N_in orange crawl band, J2_S_out queue MAE)",
+      "failure": "0/8 beat r9_sdv04_sf106 on both periods: all 5 configs with accel<=2.4 lost 1 insertion in P1 (1210/1211) and spiked P2 gray vehicles (8.10->10.01-10.18) & N_in queue MAE (1.83->2.18-2.30), even though they restored P2 N_in orange band (0.58->0.66) and cut J2_S_out queue MAE (1.33->1.14). r10_sf1035 improved P2 (sc_comp 0.9948) but regressed P1 (1.0156). J4_S_in stopped count stayed 3.40-3.62 across all configs, confirming it is not solvable by global Krauss accel/speedFactor tuning without cross-period regression",
+      "rule": "Do not lower accel below 2.5 under narrow speedDev=0.04 (triggers P1 insertion loss and P2 queue rebound)"
+    },
+    {
+      "id": "NEG-11",
+      "round": "R11-R13 (26 configs + 36-run 12/12 verification)",
+      "change": "Enable J4_S_in_0 (J4 SE) & N_in_0 (J2 NW) RTOR, tune decel (2.4-3.7), test sigmaStep (1.5-2.5s), apparentDecel (4.2-4.5), VISSIM-fixed W99, and SB/NB directional decoupling (r13_dir_clean_v1/v2)",
+      "failure": "sigmaStep>=1.5 caused severe oscillation/collisions (P2 MAE 19.4-36.3s); VISSIM-fixed W99 had 1 collision in P2; decel<=3.4 with accel<=2.60 dropped boundary vehicle p1_1438 (depart_s=1019.9s on S_up_1). J4_S_in_0 RTOR + SB/NB decoupling regressed P2 3-seed global ALL MAE (7.92->7.99/8.03s) and J4_SE (18.12->21.70/22.21s)",
+      "rule": "Avoid J4_S_in_0 full-red RTOR and directional vType splitting; keep strict vClass global parameterization"
+    },
+    {
+      "id": "POS-04",
+      "round": "R14 (r14_glob_dec35_nortor, 12/12 verified)",
+      "change": "Pure vClass-global coupled refinement on top of r9_sdv04_sf106: speedFactor normc(1.055,0.04,0.93,1.18), decel=3.5, accel=2.65 (no J4 RTOR, no directional/per-vehicle overrides)",
+      "gain": "Passed 12/12 hard safety gate; outperformed all directional-split configs and beat r9_sdv04_sf106 on both periods in clean-verified 3-seed mean: P1 MAE 5.72->5.70s (L60 43.33->42.33), P2 MAE 7.91->7.80s (beating even structure baseline 7.81s, L60 86.33->83.33, J2 NE 17.02->16.79s, J4 SN 13.11->12.99s, pres 6.23->6.13, agg_TT_err -7.27%->-6.67%), total L60 across 19,375 crossings cut 389->372; P2 visual queues J2_S_out (1.39->1.33) and N_in (1.92->1.86) improved across all 3 seeds",
+      "rule": "After narrowing speedDev to 0.04, co-tuning speedFactor mean down slightly (1.06->1.055) while softening decel/accel to the safe insertion ridge (3.5/2.65) yields the strictly best global vClass upper bound"
+    },
+    {
+      "id": "NEG-12",
+      "round": "R15 (8 coupled global re-opt configs on top of r14_glob_dec35_nortor, seeds 42 & 44)",
+      "change": "Lower lcKeepRight (2.0->0.0/0.5), raise tau (0.95->1.03/1.08), lower minGap (3.5->2.9-3.2), and co-tune speedFactor=1.045 to fix S_in_0 right-lane packing, N_left_entry lane bias, and J2_S_out early discharge",
+      "failure": "0/8 beat r14_glob_dec35_nortor on both periods: lowering lcKeepRight alone degraded P2 ALL MAE (7.84->8.05/8.14s) and spiked P2 L60 (75.0->86.5/88.0); raising tau to 1.08 improved P2 Q3 (2.20->2.10), pres (6.20->5.64), and J2_SE (16.90->14.90s), but regressed P1 ALL MAE (6.01->6.13s, sc70_30=1.02) and P2 L60 (75.0->80.5); lowering minGap to 2.9 lost 1 insertion in seed 44 P1 (1210/1211) and worsened both periods (1.04/1.03)",
+      "rule": "Confirm lcKeepRight=2.0, tau=0.95, minGap=3.5 remain optimal even under narrow speedDev=0.04; do not re-open manual Krauss tuning beyond r14_glob_dec35_nortor (15 rounds, 125+ isolated trials)"
+    },
+    {
+      "id": "NEG-13",
+      "round": "R16 (N_in_0 RTOR + decel=3.6 with accel=2.65/2.70, 36 runs total)",
+      "change": "Enable J2 N_in_0 (linkIndex=0) RTOR ('s') on top of r14_glob_dec35_nortor, and test decel=3.6 with accel=2.65 or 2.70 to recover 12/12 full insertion",
+      "failure": "Bare N_in_0 RTOR under decel=3.5/accel=2.65 dropped boundary vehicle p1_1438 (1210/1211) in seed 44 P1 despite cutting P1 J2 NW MAE 10.80->5.13s; raising decel to 3.6 recovered 12/12 safety and kept P1 J2 NW at 5.14s, but degraded Period 2 across the board (ALL MAE 7.84->8.02/7.99s, L60 79.0->88.0/84.33, Q3 2.21->2.26/2.28, presence 6.13->6.22/6.27)",
+      "rule": "Keep r14_glob_dec35_nortor (only J2 S_in_0 RTOR + decel=3.5/accel=2.65) as the sealed manual calibration upper bound; do not open N_in_0 RTOR or raise decel to 3.6 in global calibration"
+    }
+  ]
+}

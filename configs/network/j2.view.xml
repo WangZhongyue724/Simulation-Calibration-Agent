@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<viewsettings>
+  <scheme name="real world" />
+  <viewport zoom="150" x="-5" y="150" />
+  <decal file="../../data/external/historical_geometry/J2_orthorectified.png" centerX="0" centerY="150" width="200" height="300" rotation="0" layer="-100" screenRelative="false" />
+</viewsettings>

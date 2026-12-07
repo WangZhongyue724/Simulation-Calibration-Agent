@@ -1,0 +1,214 @@
+{
+  "id": "j2-demand-validity-reference-20261127",
+  "observation_origin_unix_ms": 1118935800000,
+  "initial_flag_field": "initial_at_083000",
+  "arrival_bin_s": 60,
+  "arrival_window_s": [
+    0,
+    300
+  ],
+  "completion_horizon_s": 420,
+  "max_crossing_sample_gap_s": 0.100001,
+  "snapshot_tolerance_s": 1e-06,
+  "entry_sections": {
+    "S": [
+      "y",
+      35,
+      1,
+      4,
+      25
+    ],
+    "N": [
+      "y",
+      310,
+      -1,
+      -28.0,
+      -13.4
+    ],
+    "W": [
+      "x",
+      -25,
+      1,
+      112,
+      128
+    ],
+    "E": [
+      "x",
+      22,
+      -1,
+      129,
+      145
+    ]
+  },
+  "exit_sections": {
+    "S": [
+      "y",
+      100,
+      -1,
+      -17,
+      5
+    ],
+    "N": [
+      "y",
+      165,
+      1,
+      -1,
+      15
+    ],
+    "W": [
+      "x",
+      -25,
+      -1,
+      125,
+      145
+    ],
+    "E": [
+      "x",
+      20,
+      1,
+      110,
+      130
+    ]
+  },
+  "movement_exit_sections": {
+    "S->N": [
+      "y",
+      165.0,
+      1,
+      -1.0,
+      15.0
+    ],
+    "S->W": [
+      "x",
+      -27.0,
+      -1,
+      125.0,
+      145.0
+    ],
+    "S->E": [
+      "x",
+      25.0,
+      1,
+      110.0,
+      130.0
+    ]
+  },
+  "stoplines": {
+    "N": {
+      "line": [
+        [
+          -18.48,
+          147.39
+        ],
+        [
+          9.91,
+          147.4
+        ]
+      ],
+      "travel_direction": [
+        0,
+        -1
+      ]
+    },
+    "S": {
+      "line": [
+        [
+          2.22,
+          106.76
+        ],
+        [
+          15.06,
+          105.69
+        ]
+      ],
+      "travel_direction": [
+        0,
+        1
+      ]
+    },
+    "W": {
+      "line": [
+        [
+          -21.1,
+          115.4
+        ],
+        [
+          -23.2,
+          125.0
+        ]
+      ],
+      "travel_direction": [
+        1,
+        0
+      ]
+    },
+    "E": {
+      "line": [
+        [
+          19.64,
+          132.4
+        ],
+        [
+          20.32,
+          139.2
+        ]
+      ],
+      "travel_direction": [
+        -1,
+        0
+      ]
+    }
+  },
+  "approach_edges": {
+    "S": [
+      "S_in"
+    ],
+    "N": [
+      "N_in"
+    ],
+    "W": [
+      "W_in"
+    ],
+    "E": [
+      "E_in"
+    ]
+  },
+  "exit_edges": {
+    "S": [
+      "J2_S_out"
+    ],
+    "N": [
+      "J2_N_out"
+    ],
+    "W": [
+      "J2_W_out"
+    ],
+    "E": [
+      "J2_E_out"
+    ]
+  },
+  "route_id_prefix": "route_",
+  "type_id_prefix": "type_",
+  "observed_full_trajectory_file": "observed_trajectories.csv",
+  "raw_observation": {
+    "dataset_id": "NGSIM-J2-20050616-0830",
+    "path": "data/raw/trajectories.csv",
+    "coordinate_transform": "configs/network/coordinate_transform.json",
+    "frame_step_ms": 100,
+    "frame_clock_origin_unix_ms": 1118935679900
+  },
+  "section_evidence": "Archived source-window cordon and legacy exit sections used by the frozen v1 scenario",
+  "cohort_time_evidence": "Five-minute input collection window followed by a separately registered exit follow-up horizon",
+  "thresholds": {
+    "max_initial_overlaps": 0,
+    "min_initial_lane_match_rate": 0.95,
+    "max_insertion_delay_p95_s": 1.0,
+    "max_uninserted_vehicles": 0,
+    "max_collisions": 0,
+    "max_teleports": 0,
+    "max_vehicle_length_bias_m": 0.3,
+    "max_entry_speed_mae_mps": 1.0,
+    "min_completion_rate": 1.0,
+    "min_expected_exit_match_rate": 1.0
+  }
+}

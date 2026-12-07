@@ -1,0 +1,14 @@
+Warning: Vehicle 'p2_585'; junction collision with vehicle 'p2_589', lane=':GAR_4_0', gap=-1.00, time=366.80, stage=move.
+Warning: Vehicle 'p2_920' performs emergency braking on lane 'N_left_entry_2' with decel=9.00, wished=4.50, severity=1.00, time=526.60.
+Warning: Vehicle 'p2_932'; junction collision with vehicle 'p2_920', lane=':GAR_4_0', gap=-1.00, time=552.20, stage=move.
+Warning: Vehicle 'p2_994'; junction collision with vehicle 'p2_920', lane=':GAR_4_0', gap=-1.00, time=555.00, stage=move.
+Warning: Vehicle 'p2_1009'; junction collision with vehicle 'p2_920', lane=':GAR_4_0', gap=-1.00, time=561.70, stage=move.
+Warning: Vehicle 'p2_1010'; junction collision with vehicle 'p2_920', lane=':GAR_4_0', gap=-1.00, time=563.20, stage=move.
+Warning: Vehicle 'p2_1132'; junction collision with vehicle 'p2_1154', lane=':GAR_4_0', gap=-1.00, time=659.50, stage=move.
+Warning: Vehicle 'p2_1218' performs emergency braking on lane 'N_left_entry_2' with decel=9.00, wished=4.50, severity=1.00, time=678.40.
+Warning: Vehicle 'p2_1221'; junction collision with vehicle 'p2_1218', lane=':GAR_4_0', gap=-1.00, time=681.00, stage=move.
+Warning: Vehicle 'p2_1237'; junction collision with vehicle 'p2_1218', lane=':GAR_4_0', gap=-1.00, time=683.40, stage=move.
+Warning: Vehicle 'p2_1232'; junction collision with vehicle 'p2_1218', lane=':GAR_4_0', gap=-1.00, time=686.20, stage=move.
+Warning: Vehicle 'p2_1234'; junction collision with vehicle 'p2_1218', lane=':GAR_4_0', gap=-1.00, time=688.40, stage=move.
+Warning: Vehicle 'p2_1257'; junction collision with vehicle 'p2_1250', lane=':GAR_4_0', gap=-1.00, time=701.30, stage=move.
+Warning: Vehicle 'p2_1470'; junction collision with vehicle 'p2_1342', lane=':GAR_4_0', gap=-1.00, time=841.40, stage=move.

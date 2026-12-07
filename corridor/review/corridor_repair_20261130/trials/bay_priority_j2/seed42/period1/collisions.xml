@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-30T09:29:36.515427+08:00 by Eclipse SUMO sumo 1.28.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="corridor.net.xml"/>
+        <route-files value="traffic.rou.xml"/>
+        <additional-files value="period1.add.xml"/>
+    </input>
+
+    <output>
+        <fcd-output value="simulation.fcd.xml.gz"/>
+        <fcd-output.attributes value="x,y,angle,speed,lane,pos"/>
+        <summary-output value="simulation_summary.xml.gz"/>
+        <summary-output.period value="1"/>
+        <tripinfo-output value="tripinfo.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+        <collision-output value="collisions.xml"/>
+    </output>
+
+    <time>
+        <end value="1020"/>
+        <step-length value="0.1"/>
+    </time>
+
+    <processing>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+        <time-to-teleport value="-1"/>
+    </processing>
+
+    <report>
+        <no-step-log value="true"/>
+    </report>
+
+    <fcd_device>
+        <device.fcd.period value="0.2"/>
+    </fcd_device>
+
+    <random_number>
+        <seed value="42"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<collisions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/collision_file.xsd">
+    <collision time="712.90" type="side" lane=":C23_BAY_0_0" pos="2.38" collider="p1_940" victim="p1_907" colliderType="type_p1_940" victimType="type_p1_907" colliderSpeed="7.62" victimSpeed="9.61" colliderFront="0.39,285.27" colliderBack="0.17,279.99" victimFront="-1.58,289.05" victimBack="-0.62,284.41"/>
+</collisions>

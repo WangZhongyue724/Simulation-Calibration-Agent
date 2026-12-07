@@ -1,0 +1,12 @@
+{
+  "trial": "bay_speed_j2_half",
+  "historical_baseline_seed": 42,
+  "candidate_seeds": [
+    42,
+    43,
+    44
+  ],
+  "safety_passed_all_trials": true,
+  "window_validation": "two inspected development recordings",
+  "crossing_comparison": "fixed same vehicle, junction and movement in each pair"
+}

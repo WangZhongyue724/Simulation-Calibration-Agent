@@ -1,0 +1,673 @@
+{
+  "baseline": {},
+  "j1_stop_yield": {
+    "j1_right_on_red": true
+  },
+  "class_only": {
+    "observed_classes": true
+  },
+  "j1_and_class": {
+    "j1_right_on_red": true,
+    "observed_classes": true
+  },
+  "body_clearance": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true
+  },
+  "gar_waiting_point": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_holdback_m": 5.5
+  },
+  "j3_yield_buffer": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_holdback_m": 5.5,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      }
+    ]
+  },
+  "safe_merges": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_holdback_m": 8.5,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ]
+  },
+  "safety_repair": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ]
+  },
+  "j2_left_later_15": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "j2_left_open_delay_s": 1.5
+  },
+  "j2_left_later_30": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "j2_left_open_delay_s": 3.0
+  },
+  "j4_advance_15": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "junction_shift_s": {
+      "J4": -1.5
+    }
+  },
+  "j4_delay_15": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "junction_shift_s": {
+      "J4": 1.5
+    }
+  },
+  "bay_speed": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 8.5
+  },
+  "bay_priority": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 8.5,
+    "bay_shared_fanout_conflicts": true
+  },
+  "bay_priority_j2": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 8.5,
+    "bay_shared_fanout_conflicts": true,
+    "j2_left_open_delay_s": 1.5
+  },
+  "bay_speed_j2": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 8.5,
+    "j2_left_open_delay_s": 1.5
+  },
+  "bay_speed_j2_half": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 8.5,
+    "j2_left_open_delay_s": 0.5
+  },
+  "bay_speed_j2_75": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 7.5,
+    "j2_left_open_delay_s": 1.5
+  },
+  "j2_all_advance_1": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 8.5,
+    "j2_left_open_delay_s": 0.5,
+    "junction_shift_s": {
+      "J2": -1
+    }
+  },
+  "j2_all_delay_1": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 8.5,
+    "j2_left_open_delay_s": 0.5,
+    "junction_shift_s": {
+      "J2": 1
+    }
+  }
+}

@@ -1,0 +1,603 @@
+{
+  "tl_id": "J2",
+  "analysis_horizon_s": 420,
+  "onset_sync_bias_threshold_s": 1.0,
+  "discharge_window_coverage_threshold": 0.95,
+  "allow_non_right_rlr_sim": 0,
+  "max_crossing_sample_gap_s": 0.5,
+  "clearance_sample_tolerance_s": 0.051,
+  "rtor_rules": [],
+  "rtor_rule_fields": [
+    "from",
+    "to",
+    "fromLane",
+    "toLane",
+    "linkIndex"
+  ],
+  "rtor_evidence": {
+    "status": "unverified",
+    "rationale": "No documented lane-specific allowance has been registered. Right-on-red candidates are counted separately."
+  },
+  "phase_reference": {
+    "program_phases": {
+      "evidence_source": "trajectory_inferred",
+      "uncertainty": {
+        "phase_boundary_interval_s": null,
+        "direct_lamp_observation": false,
+        "note": "Phase states and durations are replayed from the trajectory-inferred program; per-phase boundary uncertainty is not estimable without direct lamp observations."
+      }
+    },
+    "cycle": {
+      "evidence_source": "official_signal_timing_plan",
+      "nominal_cycle_s": 100,
+      "source": "RSM088-061605.txt and int088.pdf",
+      "uncertainty": {
+        "note": "100 s is the nominal controller cycle; the finite replay is not a repeating 900 s controller cycle."
+      }
+    },
+    "clearance": {
+      "evidence_source": "official_signal_timing_plan",
+      "source": "outputs/experiments/signal_evidence/eval/historical_phase_facts.csv",
+      "uncertainty": {
+        "note": "Clearance durations are archived; starts on the trajectory clock remain unverified."
+      }
+    }
+  },
+  "stop_lines": {
+    "E_in": [
+      [
+        19.64,
+        132.4
+      ],
+      [
+        20.32,
+        139.2
+      ]
+    ],
+    "N_in": [
+      [
+        -18.48,
+        147.39
+      ],
+      [
+        9.91,
+        147.4
+      ]
+    ],
+    "S_in": [
+      [
+        2.22,
+        106.76
+      ],
+      [
+        15.06,
+        105.69
+      ]
+    ],
+    "W_in": [
+      [
+        -21.1,
+        115.4
+      ],
+      [
+        -23.2,
+        125.0
+      ]
+    ]
+  },
+  "stop_line_source": "v1 evaluation stop lines on the current development baseline",
+  "movement_labels": {
+    "E_in->J2_N_out": "E_to_N",
+    "E_in->J2_W_out": "E_to_W",
+    "E_in->J2_S_out": "E_to_S",
+    "N_in->J2_W_out": "N_to_W",
+    "N_in->J2_S_out": "N_to_S",
+    "N_in->J2_E_out": "N_to_E",
+    "S_in->J2_N_out": "S_to_N",
+    "S_in->J2_W_out": "S_to_W",
+    "S_in->J2_E_out": "S_to_E",
+    "W_in->J2_N_out": "W_to_N",
+    "W_in->J2_S_out": "W_to_S",
+    "W_in->J2_E_out": "W_to_E"
+  },
+  "expected_links": [
+    {
+      "from": "E_in",
+      "to": "J2_N_out",
+      "fromLane": "0",
+      "toLane": "0",
+      "linkIndex": 6
+    },
+    {
+      "from": "E_in",
+      "to": "J2_W_out",
+      "fromLane": "1",
+      "toLane": "1",
+      "linkIndex": 7
+    },
+    {
+      "from": "E_in",
+      "to": "J2_S_out",
+      "fromLane": "2",
+      "toLane": "2",
+      "linkIndex": 8
+    },
+    {
+      "from": "N_in",
+      "to": "J2_W_out",
+      "fromLane": "0",
+      "toLane": "0",
+      "linkIndex": 0
+    },
+    {
+      "from": "N_in",
+      "to": "J2_S_out",
+      "fromLane": "1",
+      "toLane": "0",
+      "linkIndex": 1
+    },
+    {
+      "from": "N_in",
+      "to": "J2_S_out",
+      "fromLane": "2",
+      "toLane": "1",
+      "linkIndex": 2
+    },
+    {
+      "from": "N_in",
+      "to": "J2_S_out",
+      "fromLane": "3",
+      "toLane": "2",
+      "linkIndex": 3
+    },
+    {
+      "from": "N_in",
+      "to": "J2_E_out",
+      "fromLane": "4",
+      "toLane": "1",
+      "linkIndex": 4
+    },
+    {
+      "from": "N_in",
+      "to": "J2_E_out",
+      "fromLane": "5",
+      "toLane": "2",
+      "linkIndex": 5
+    },
+    {
+      "from": "S_in",
+      "to": "J2_E_out",
+      "fromLane": "0",
+      "toLane": "0",
+      "linkIndex": 9
+    },
+    {
+      "from": "S_in",
+      "to": "J2_E_out",
+      "fromLane": "1",
+      "toLane": "0",
+      "linkIndex": 10
+    },
+    {
+      "from": "S_in",
+      "to": "J2_N_out",
+      "fromLane": "1",
+      "toLane": "0",
+      "linkIndex": 11
+    },
+    {
+      "from": "S_in",
+      "to": "J2_N_out",
+      "fromLane": "2",
+      "toLane": "1",
+      "linkIndex": 12
+    },
+    {
+      "from": "S_in",
+      "to": "J2_N_out",
+      "fromLane": "3",
+      "toLane": "2",
+      "linkIndex": 13
+    },
+    {
+      "from": "S_in",
+      "to": "J2_W_out",
+      "fromLane": "4",
+      "toLane": "1",
+      "linkIndex": 14
+    },
+    {
+      "from": "S_in",
+      "to": "J2_W_out",
+      "fromLane": "4",
+      "toLane": "2",
+      "linkIndex": 15
+    },
+    {
+      "from": "W_in",
+      "to": "J2_S_out",
+      "fromLane": "0",
+      "toLane": "0",
+      "linkIndex": 16
+    },
+    {
+      "from": "W_in",
+      "to": "J2_E_out",
+      "fromLane": "0",
+      "toLane": "0",
+      "linkIndex": 17
+    },
+    {
+      "from": "W_in",
+      "to": "J2_E_out",
+      "fromLane": "1",
+      "toLane": "1",
+      "linkIndex": 18
+    },
+    {
+      "from": "W_in",
+      "to": "J2_N_out",
+      "fromLane": "2",
+      "toLane": "2",
+      "linkIndex": 19
+    }
+  ],
+  "plan": {
+    "program_kind": "finite_replay",
+    "program_period_s": 900.0,
+    "evidence_source": "trajectory_inferred",
+    "snapshot_run": "outputs/evaluation_validation/j2_gar00_keepclear_20261127/candidate/seed42/simulation",
+    "snapshot_program_id": "RSM_MINUS30_EAST_WEST_RELEASE_TRIAL",
+    "uncertainty": {
+      "controller_to_trajectory_clock_search_range_s": [
+        -35,
+        -21
+      ],
+      "range_kind": "exploratory_search_bounds_not_a_confidence_interval",
+      "phase_boundary_interval_s": null,
+      "direct_lamp_observation": false,
+      "note": "The earlier -30 s alignment and later per-approach release edits do not establish a confidence interval for each replay phase."
+    },
+    "cycle_reference": {
+      "cycle_s": 100,
+      "evidence_source": "official_signal_timing_plan",
+      "source": "RSM088-061605.txt and int088.pdf",
+      "note": "100 s is nominal controller cycle; the finite replay is not a 900 s controller cycle."
+    },
+    "clearance_reference": {
+      "evidence_source": "official_signal_timing_plan",
+      "source": "outputs/experiments/signal_evidence/eval/historical_phase_facts.csv",
+      "note": "Phase clearance durations were archived; starts on the trajectory clock remain unverified."
+    },
+    "phases": [
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 1.8
+      },
+      {
+        "state": "rrrrrrgGGggrrrrrrrrr",
+        "duration_s": 4.6666667
+      },
+      {
+        "state": "rrrrrryyyyyrrrrrrrrr",
+        "duration_s": 3.5
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 3.9
+      },
+      {
+        "state": "rrrrrrrrrrrrrrGGrrrr",
+        "duration_s": 0.9333333
+      },
+      {
+        "state": "rrrrGGgrrrrrrrGGrrrr",
+        "duration_s": 7.3833333
+      },
+      {
+        "state": "rrrrGGgrrrrrrryyrrrr",
+        "duration_s": 3.0
+      },
+      {
+        "state": "rrrrGGgrrrrrrrrrrrrr",
+        "duration_s": 2.5
+      },
+      {
+        "state": "gGGGGGgrrrrrrrrrrrrr",
+        "duration_s": 9.0
+      },
+      {
+        "state": "gGGGyyyrrrrrrrrrrrrr",
+        "duration_s": 3.0
+      },
+      {
+        "state": "gGGGrrrrrrrrrrrrrrrr",
+        "duration_s": 1.0
+      },
+      {
+        "state": "gGGGrrrrrggrrrrrrrrr",
+        "duration_s": 1.7166667
+      },
+      {
+        "state": "gGGGrrrrrggGGGrrrrrr",
+        "duration_s": 52.6
+      },
+      {
+        "state": "gGGGrrrrryyyyyrrrrrr",
+        "duration_s": 1.0
+      },
+      {
+        "state": "yyyyrrrrryyyyyrrrrrr",
+        "duration_s": 2.9
+      },
+      {
+        "state": "yyyyrrrrrrrrrrrrrrrr",
+        "duration_s": 1.0
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 2.0
+      },
+      {
+        "state": "rrrrrrgGGggrrrrrrrrr",
+        "duration_s": 9.38
+      },
+      {
+        "state": "rrrrrryyyyyrrrrrrrrr",
+        "duration_s": 3.5
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 2.72
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrgGGG",
+        "duration_s": 16.56
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrryyyy",
+        "duration_s": 3.5
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 3.9
+      },
+      {
+        "state": "rrrrrrrrrrrrrrGGrrrr",
+        "duration_s": 0.54
+      },
+      {
+        "state": "rrrrGGgrrrrrrrGGrrrr",
+        "duration_s": 16.98
+      },
+      {
+        "state": "rrrrGGgrrrrrrryyrrrr",
+        "duration_s": 1.5
+      },
+      {
+        "state": "rrrryyyrrrrrrryyrrrr",
+        "duration_s": 1.5
+      },
+      {
+        "state": "rrrryyyrrrrrrrrrrrrr",
+        "duration_s": 1.5
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 1.0
+      },
+      {
+        "state": "rrrrrrrrrggrrrrrrrrr",
+        "duration_s": 0.82
+      },
+      {
+        "state": "gGGGrrrrrggrrrrrrrrr",
+        "duration_s": 1.8
+      },
+      {
+        "state": "gGGGrrrrrggGGGrrrrrr",
+        "duration_s": 27.9
+      },
+      {
+        "state": "yyyyrrrrryyyyyrrrrrr",
+        "duration_s": 3.9
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 3.0
+      },
+      {
+        "state": "rrrrrrgGGggrrrrrrrrr",
+        "duration_s": 6.48
+      },
+      {
+        "state": "rrrrrryyyyyrrrrrrrrr",
+        "duration_s": 3.5
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 3.9
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrgGGG",
+        "duration_s": 21.48
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrryyyy",
+        "duration_s": 3.5
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 2.4
+      },
+      {
+        "state": "rrrrrrrrrrrrrrGGrrrr",
+        "duration_s": 1.5
+      },
+      {
+        "state": "rrrrGGgrrrrrrrGGrrrr",
+        "duration_s": 7.42
+      },
+      {
+        "state": "rrrrGGgrrrrrrryyrrrr",
+        "duration_s": 3.0
+      },
+      {
+        "state": "rrrrGGgrrrrrrrrrrrrr",
+        "duration_s": 3.32
+      },
+      {
+        "state": "gGGGGGgrrrrrrrrrrrrr",
+        "duration_s": 2.68
+      },
+      {
+        "state": "gGGGyyyrrrrrrrrrrrrr",
+        "duration_s": 3.0
+      },
+      {
+        "state": "gGGGrrrrrrrrrrrrrrrr",
+        "duration_s": 1.0
+      },
+      {
+        "state": "gGGGrrrrrggrrrrrrrrr",
+        "duration_s": 1.62
+      },
+      {
+        "state": "gGGGrrrrrggGGGrrrrrr",
+        "duration_s": 28.3
+      },
+      {
+        "state": "yyyyrrrrryyyyyrrrrrr",
+        "duration_s": 3.9
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 1.5
+      },
+      {
+        "state": "rrrrrrgGGggrrrrrrrrr",
+        "duration_s": 6.08
+      },
+      {
+        "state": "rrrrrryyyyyrrrrrrrrr",
+        "duration_s": 3.5
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 2.4
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrgGGG",
+        "duration_s": 16.08
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrryyyy",
+        "duration_s": 3.5
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 2.4
+      },
+      {
+        "state": "rrrrrrrrrrrrrrGGrrrr",
+        "duration_s": 1.5
+      },
+      {
+        "state": "rrrrGGgrrrrrrrGGrrrr",
+        "duration_s": 6.32
+      },
+      {
+        "state": "rrrrGGgrrrrrrryyrrrr",
+        "duration_s": 3.0
+      },
+      {
+        "state": "rrrrGGgrrrrrrrrrrrrr",
+        "duration_s": 2.5
+      },
+      {
+        "state": "gGGGGGgrrrrrrrrrrrrr",
+        "duration_s": 9.0
+      },
+      {
+        "state": "gGGGyyyrrrrrrrrrrrrr",
+        "duration_s": 3.0
+      },
+      {
+        "state": "gGGGrrrrrrrrrrrrrrrr",
+        "duration_s": 1.0
+      },
+      {
+        "state": "gGGGrrrrrggrrrrrrrrr",
+        "duration_s": 1.5
+      },
+      {
+        "state": "gGGGrrrrrggGGGrrrrrr",
+        "duration_s": 32.82
+      },
+      {
+        "state": "yyyyrrrrryyyyyrrrrrr",
+        "duration_s": 3.9
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 1.5
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrgGGG",
+        "duration_s": 26.9
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrryyyy",
+        "duration_s": 3.5
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 2.4
+      },
+      {
+        "state": "rrrrrrrrrrrrrrGGrrrr",
+        "duration_s": 1.5
+      },
+      {
+        "state": "rrrrGGgrrrrrrrGGrrrr",
+        "duration_s": 5.4
+      },
+      {
+        "state": "rrrrGGgrrrrrrryyrrrr",
+        "duration_s": 3.0
+      },
+      {
+        "state": "rrrrGGgrrrrrrrrrrrrr",
+        "duration_s": 2.5
+      },
+      {
+        "state": "gGGGGGgrrrrrrrrrrrrr",
+        "duration_s": 10.5
+      },
+      {
+        "state": "gGGGyyyrrrrrrrrrrrrr",
+        "duration_s": 3.0
+      },
+      {
+        "state": "gGGGrrrrrrrrrrrrrrrr",
+        "duration_s": 1.0
+      },
+      {
+        "state": "gGGGrrrrrggrrrrrrrrr",
+        "duration_s": 1.5
+      },
+      {
+        "state": "gGGGrrrrrggGGGrrrrrr",
+        "duration_s": 33.4
+      },
+      {
+        "state": "yyyyrrrrryyyyyrrrrrr",
+        "duration_s": 3.9
+      },
+      {
+        "state": "rrrrrrrrrrrrrrrrrrrr",
+        "duration_s": 401.1
+      }
+    ]
+  }
+}

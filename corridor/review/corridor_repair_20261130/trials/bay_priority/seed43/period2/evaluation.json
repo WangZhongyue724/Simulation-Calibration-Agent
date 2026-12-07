@@ -1,0 +1,47 @@
+{
+  "period": 2,
+  "safety": {
+    "inserted": 1230,
+    "demand": 1230,
+    "completed": 1192,
+    "collisions": 0,
+    "teleports": 0,
+    "sumo_errors": 0
+  },
+  "j1_ramp_depart_delay_p95_s": 0.0,
+  "j1_ramp_depart_delay_max_s": 2.300000000000012,
+  "presence_mean": {
+    "observed": 95.6528888888889,
+    "sim_all": 98.85511111111111,
+    "sim_within_observed_lifetime": 84.56488888888889,
+    "sim_only_before_first": 2.0966666666666667,
+    "sim_only_after_last": 12.187111111111111,
+    "matched_same_time": 84.56488888888889
+  },
+  "presence_absolute_error": {
+    "all": 6.700888888888889,
+    "within_observed_lifetime": 11.088
+  },
+  "crossings": {
+    "J1": {
+      "observed": 465,
+      "paired": 460,
+      "mae_s": 9.68023119764492
+    },
+    "J2": {
+      "observed": 1001,
+      "paired": 991,
+      "mae_s": 12.397273387943619
+    },
+    "J3": {
+      "observed": 948,
+      "paired": 937,
+      "mae_s": 5.817721198526844
+    },
+    "J4": {
+      "observed": 907,
+      "paired": 901,
+      "mae_s": 5.618610363913423
+    }
+  }
+}

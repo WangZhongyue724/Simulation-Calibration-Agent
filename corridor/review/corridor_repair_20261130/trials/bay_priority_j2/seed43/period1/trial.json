@@ -1,0 +1,51 @@
+{
+  "name": "bay_priority_j2",
+  "settings": {
+    "j1_right_on_red": true,
+    "observed_classes": true,
+    "clear_vehicle_rear": true,
+    "gar_yield_before_turn": true,
+    "j3_east_clearance_s": 3.0,
+    "j4_merge_priority": true,
+    "junction_model_by_turn": [
+      {
+        "edges": [
+          "N_left_entry",
+          "G_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 3.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J3_E_in",
+          "N_top"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 2,
+          "jmAdvance": 0
+        }
+      },
+      {
+        "edges": [
+          "J4_S_in",
+          "J4_E_out"
+        ],
+        "parameters": {
+          "jmTimegapMinor": 2.5,
+          "jmExtraGap": 3,
+          "jmAdvance": 0
+        }
+      }
+    ],
+    "bay_connector_speed_mps": 8.5,
+    "bay_shared_fanout_conflicts": true,
+    "j2_left_open_delay_s": 1.5
+  },
+  "seed": 43,
+  "period": 1
+}

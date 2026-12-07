@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodes>
+  <node id="S" x="12" y="35" type="dead_end" shape="-30,35 30,35 30,34.99 -30,34.99" />
+  <node id="S_BAY" x="10" y="65" type="priority" radius="0.1" />
+  <node id="N" x="-18" y="280" type="dead_end" shape="-35,280 30,280 30,280.01 -35,280.01" />
+  <node id="N_BAY" x="-10" y="174" type="priority" radius="0.1" />
+  <node id="GAR" x="-5" y="225" type="priority" />
+  <node id="J2" x="0" y="126" type="traffic_light" tl="J2" radius="0" shape="-24.5,110 0.7162,106.8799 16.6204,105.5623 19.4,130 20.5,141 9.9075,147.4014 -18.4787,147.3905 -25,128" />
+  <node id="W" x="-80" y="128" type="dead_end" shape="-80,105 -80,155 -80.01,155 -80.01,105" />
+  <node id="E" x="60" y="129" type="dead_end" shape="60,105 60,155 60.01,155 60.01,105" />
+  <node id="GAR_END" x="35" y="226" type="dead_end" />
+</nodes>

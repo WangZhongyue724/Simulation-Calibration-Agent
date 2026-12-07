@@ -1,0 +1,218 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.20" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+  <edge id="E_in" from="E" to="J2" name="Universal Hollywood Drive" priority="3" numLanes="3" speed="13.89" shape="60.00,135.80 40.00,135.80 20.00,135.80 0.00,135.80" spreadType="center" width="3.20" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="60.00,139.20 40.00,139.20 20.32,139.20" />
+    <lane index="1" shape="60.00,135.80 40.00,135.80 19.98,135.80" />
+    <lane index="2" shape="60.00,132.40 40.00,132.40 20.00,132.40 19.64,132.40" />
+  </edge>
+  <edge id="G_in" from="GAR_END" to="GAR" name="Office garage access" priority="1" numLanes="1" speed="5.56" shape="35.00,228.00 20.00,226.80 5.00,225.60 -8.14,228.00" spreadType="center" width="3.00" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="34.84,227.99 20.00,226.80 9.99,226.00" />
+  </edge>
+  <edge id="G_out" from="GAR" to="GAR_END" name="Office garage access" priority="1" numLanes="1" speed="5.56" shape="-8.01,224.93 5.00,223.00 20.00,223.50 35.00,224.99" spreadType="center" width="3.00" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="9.71,223.16 20.00,223.50 35.10,225.01" />
+  </edge>
+  <edge id="J2_E_out" from="J2" to="E" name="Universal Hollywood Drive" priority="3" numLanes="3" speed="13.89" shape="0.00,121.40 20.00,121.40 40.00,121.40 60.00,121.40" spreadType="center" width="3.20" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="18.04,118.00 20.00,118.00 40.00,118.00 60.00,118.00" />
+    <lane index="1" shape="18.42,121.40 20.00,121.40 40.00,121.40 60.00,121.40" />
+    <lane index="2" shape="18.81,124.80 20.00,124.80 40.00,124.80 60.00,124.80" />
+  </edge>
+  <edge id="J2_N_out" from="J2" to="GAR" name="Lankershim Boulevard" priority="3" numLanes="3" speed="13.89" shape="5.23,126.00 4.92,152.00 3.45,180.00 2.14,205.00 1.05,225.04" spreadType="center" width="3.10" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="8.08,147.40 8.03,152.00 6.48,180.00 5.17,205.00 4.29,217.44" />
+    <lane index="1" shape="4.97,147.40 4.92,152.00 3.45,180.00 2.14,205.00 1.15,217.25" />
+    <lane index="2" shape="2.06,147.40 2.04,152.00 0.51,180.00 -0.91,205.00 -1.82,217.08" />
+  </edge>
+  <edge id="J2_S_out" from="J2" to="S" name="Lankershim Boulevard" priority="3" numLanes="3" speed="13.89" shape="-7.04,126.00 -7.04,103.00 -5.33,85.00 -3.02,65.00 -1.17,50.00 0.72,35.00" spreadType="center" width="3.10" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-10.13,108.22 -10.13,103.00 -8.36,85.00 -6.00,65.00 -4.14,50.00 -2.47,35.00" />
+    <lane index="1" shape="-7.04,107.84 -7.04,103.00 -5.33,85.00 -3.02,65.00 -1.17,50.00 0.72,35.00" />
+    <lane index="2" shape="-3.63,107.42 -3.63,103.00 -1.94,85.00 0.25,65.00 2.24,50.00 4.04,35.00" />
+  </edge>
+  <edge id="J2_W_out" from="J2" to="W" name="Campo de Cahuenga Way" priority="3" numLanes="3" speed="13.89" shape="0.00,134.80 -25.00,134.80 -40.00,134.80 -60.00,134.80 -80.00,134.80" spreadType="center" width="3.20" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-21.64,138.00 -25.00,138.00 -40.00,138.00 -60.00,138.00 -80.00,138.00" />
+    <lane index="1" shape="-22.71,134.80 -25.00,134.80 -40.00,134.80 -60.00,134.80 -80.00,134.80" />
+    <lane index="2" shape="-23.79,131.60 -25.00,131.60 -40.00,131.60 -60.00,131.60 -80.00,131.60" />
+  </edge>
+  <edge id="N_in" from="N_BAY" to="J2" name="Lankershim Boulevard" priority="3" numLanes="6" speed="13.89" shape="-8.49,174.00 -7.49,160.00 -7.02,150.00 -8.76,126.00" spreadType="center" width="3.10" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-17.59,173.38 -16.86,160.00 -16.13,150.00 -16.13,147.39" />
+    <lane index="1" shape="-14.31,173.41 -14.03,160.00 -13.10,150.00 -13.10,147.39" />
+    <lane index="2" shape="-11.39,173.44 -10.66,160.00 -10.15,150.00 -10.15,147.39" />
+    <lane index="3" shape="-8.45,173.46 -7.49,160.00 -7.02,150.00 -7.02,147.39" />
+    <lane index="4" shape="-5.19,173.49 -4.46,160.00 -3.86,150.00 -3.86,147.40" changeLeft="authority" />
+    <lane index="5" shape="-2.09,173.52 -1.36,160.00 -0.82,150.00 -0.82,147.40" changeRight="authority" />
+  </edge>
+  <edge id="N_left_entry" from="C23_SB_SPLIT" to="GAR" name="Lankershim Boulevard" priority="3" numLanes="5" speed="13.89" shape="-13.040,253.000 -12.500,240.000 -11.710,229.950" spreadType="center" width="3.10" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-19.519,253.000 -18.310,240.000 -17.500,230.000 -17.470,229.540" />
+    <lane index="1" shape="-16.558,253.000 -15.330,240.000 -14.500,230.000 -14.480,229.750" />
+    <lane index="2" shape="-13.040,253.000 -12.500,240.000 -11.710,229.950" />
+    <lane index="3" shape="-11.370,253.000 -9.900,240.000 -8.330,230.180" changeLeft="authority" />
+    <lane index="4" shape="-7.960,245.000 -6.500,240.000 -5.250,230.400" changeRight="authority" />
+  </edge>
+  <edge id="N_mid" from="GAR" to="N_BAY" name="Lankershim Boulevard" priority="3" numLanes="5" speed="13.89" shape="-11.37,225.00 -9.77,200.00 -8.92,180.00 -8.49,174.00" spreadType="center" width="3.10" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-16.63,216.22 -15.68,200.00 -14.86,180.00 -14.36,174.48" />
+    <lane index="1" shape="-13.62,216.39 -12.59,200.00 -11.86,180.00 -11.46,174.53" />
+    <lane index="2" shape="-10.83,216.55 -9.77,200.00 -8.92,180.00 -8.53,174.58" />
+    <lane index="3" shape="-7.44,216.75 -6.39,200.00 -5.66,180.00 -5.27,174.63" changeLeft="authority" />
+    <lane index="4" shape="-4.35,216.93 -3.29,200.00 -2.56,180.00 -2.17,174.68" changeRight="authority" />
+  </edge>
+  <edge id="N_out" from="GAR" to="N" name="Lankershim Boulevard" priority="3" numLanes="3" speed="13.89" shape="0.53,225.00 -0.64,240.00 -2.62,260.00 -4.45,280.00" spreadType="center" width="3.10" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="3.34,231.00 2.71,240.00 1.15,260.00 0.17,280.00" />
+    <lane index="1" shape="0.08,230.77 -0.64,240.00 -2.62,260.00 -4.45,280.00" />
+    <lane index="2" shape="-2.91,230.56 -3.74,240.00 -5.78,260.00 -7.64,280.00" />
+  </edge>
+  <edge id="N_top" from="J3" to="N_LEFT_ENTRY" name="Lankershim Boulevard" priority="3" numLanes="3" speed="13.89" shape="-20.86,310.00 -19.83,300.00 -19.50,290.00 -18.94,280.00 -18.51,275.00" spreadType="center" width="3.10" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-23.90,310.00 -22.91,300.00 -22.44,290.00 -21.94,280.00 -21.52,275.18" />
+    <lane index="1" shape="-20.86,310.00 -19.83,300.00 -19.50,290.00 -18.94,280.00 -18.53,275.27" />
+    <lane index="2" shape="-17.68,310.00 -16.58,300.00 -16.24,290.00 -15.59,280.00 -15.07,275.38" />
+  </edge>
+  <edge id="S_in" from="S_BAY" to="J2" name="Lankershim Boulevard" priority="3" numLanes="5" speed="13.89" shape="10.39,65.00 9.60,80.00 8.85,95.00 8.32,104.00 8.32,126.00" spreadType="center" width="3.10" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="16.76,65.43 16.03,80.00 15.38,95.00 15.06,104.00 15.06,105.69" />
+    <lane index="1" shape="13.45,65.39 12.70,80.00 11.88,95.00 11.69,104.00 11.69,105.97" />
+    <lane index="2" shape="10.37,65.36 9.60,80.00 8.85,95.00 8.32,104.00 8.32,106.25" />
+    <lane index="3" shape="7.24,65.33 6.71,80.00 5.71,95.00 5.24,104.00 5.24,106.50" />
+    <lane index="4" shape="4.17,65.30 3.40,80.00 2.65,95.00 2.22,104.00 2.22,106.76" />
+  </edge>
+  <edge id="S_up" from="S" to="S_BAY" name="Lankershim Boulevard" priority="3" numLanes="4" speed="13.89" shape="12.24,35.00 11.33,50.00 10.39,65.00" spreadType="center" width="3.10" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="18.08,35.00 17.35,50.00 16.79,64.71" />
+    <lane index="1" shape="15.27,35.00 14.39,50.00 13.49,64.68" />
+    <lane index="2" shape="12.24,35.00 11.33,50.00 10.41,64.64" />
+    <lane index="3" shape="9.04,35.00 8.07,50.00 7.27,64.60" />
+  </edge>
+  <edge id="W_in" from="W" to="J2" name="Campo de Cahuenga Way" priority="3" numLanes="3" speed="13.89" shape="-80.00,120.60 -60.00,120.60 -40.00,120.60 -25.00,120.60 0.00,120.60" spreadType="center" width="3.20" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-80.00,117.20 -60.00,117.20 -40.00,117.20 -25.00,117.20 -21.49,117.20" />
+    <lane index="1" shape="-80.00,120.60 -60.00,120.60 -40.00,120.60 -25.00,120.60 -22.24,120.60" />
+    <lane index="2" shape="-80.00,124.00 -60.00,124.00 -40.00,124.00 -25.00,124.00 -22.98,124.00" />
+  </edge>
+  <edge id="C23_SB_TAPER" from="N_LEFT_ENTRY" to="C23_SB_SPLIT" numLanes="4" priority="3" speed="13.89" spreadType="center" shape="-14.970,274.500 -13.040,253.000" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-21.440,274.500 -19.519,253.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-18.460,274.500 -16.558,253.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-14.970,274.500 -13.040,253.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-12.350,267.000 -11.370,253.000" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="C12_NB" from="J1" to="S" numLanes="4" priority="3" speed="13.89" spreadType="center" shape="12.300,29.600 12.240,35.000" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="18.300,29.600 18.080,35.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="15.100,29.600 15.270,35.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="12.300,29.600 12.240,35.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="9.300,29.600 9.040,35.000" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="C21_SB" from="S" to="J1" numLanes="3" priority="3" speed="13.89" spreadType="center" shape="0.720,35.000 1.300,29.600" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-2.470,35.000 -2.000,29.600" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="0.720,35.000 1.300,29.600" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="4.040,35.000 4.700,29.600" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J1_S_in" from="X1_S" to="J1" numLanes="2" priority="3" speed="13.89" spreadType="center" shape="10.800,-31.000 10.400,6.400" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="14.000,-31.000 13.600,6.400" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="10.800,-31.000 10.400,6.400" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J1_S_out" from="J1" to="X1_S" numLanes="3" priority="3" speed="13.89" spreadType="center" shape="3.500,6.400 3.300,-30.000" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="0.200,6.400 0.000,-30.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="3.500,6.400 3.300,-30.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="6.800,6.400 6.600,-30.000" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J1_E_in" from="X1_E" to="J1" numLanes="3" priority="2" speed="8.33" spreadType="center" shape="48.000,0.000 22.100,15.100" name="US 101 off-ramp" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="51.000,3.000 24.500,19.700" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="48.000,0.000 22.100,15.100" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="45.000,-3.000 20.100,11.100" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="C23_NB" from="N" to="C23_BAY" numLanes="3" priority="3" speed="13.89" spreadType="center" shape="-4.450,280.000 -4.640,282.000" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="0.170,280.000 -0.120,282.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-4.450,280.000 -4.640,282.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-7.640,280.000 -7.810,282.000" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J3_S_in" from="C23_BAY" to="J3" numLanes="5" priority="3" speed="13.89" spreadType="center" shape="-4.640,282.000 -5.682,296.000 -6.020,302.000 -6.258,307.000 -6.800,311.500" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="1.230,289.000 0.922,296.000 0.487,302.000 0.061,307.000 -0.300,312.500" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-0.120,282.000 -3.021,296.000 -3.046,302.000 -3.394,307.000 -3.700,312.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-4.640,282.000 -5.682,296.000 -6.020,302.000 -6.258,307.000 -6.800,311.500" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-7.810,282.000 -8.805,296.000 -9.107,302.000 -9.333,307.000 -10.400,311.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="4" shape="-10.800,284.500 -12.079,296.000 -12.727,302.000 -13.592,307.000 -13.800,310.200" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J3_W_in" from="X3_W" to="J3" numLanes="2" priority="2" speed="8.33" spreadType="center" shape="-73.000,318.300 -37.000,319.200" name="MTA Driveway" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-73.000,315.100 -37.000,316.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-73.000,318.300 -37.000,319.200" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J3_W_out" from="J3" to="X3_W" numLanes="2" priority="2" speed="8.33" spreadType="center" shape="-37.000,323.800 -73.000,321.700" name="MTA Driveway" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-37.000,327.100 -73.000,325.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-37.000,323.800 -73.000,321.700" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J3_E_in" from="X3_E" to="J3" numLanes="2" priority="2" speed="8.33" spreadType="center" shape="41.000,345.200 5.000,327.100" name="Main Street" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="41.000,348.800 5.000,330.600" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="41.000,345.200 5.000,327.100" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J3_E_out" from="J3" to="X3_E" numLanes="2" priority="2" speed="8.33" spreadType="center" shape="5.000,324.000 41.000,341.300" name="Main Street" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="5.000,320.400 41.000,337.700" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="5.000,324.000 41.000,341.300" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="C34_NB_S" from="J3" to="C34_S" numLanes="4" priority="3" speed="13.89" spreadType="center" shape="-8.700,341.500 -10.023,363.000" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-2.300,342.300 -4.204,363.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-5.500,341.900 -7.046,363.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-8.700,341.500 -10.023,363.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-11.900,341.100 -13.208,363.000" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="C43_SB_N" from="J4" to="C34_N" numLanes="4" priority="3" speed="13.89" spreadType="center" shape="-54.550,440.900 -45.479,423.000" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-60.800,437.990 -52.858,423.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-57.760,439.310 -49.061,423.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-54.550,440.900 -45.479,423.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-51.530,442.330 -42.016,423.000" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="C34_NB_M" from="C34_S" to="C34_N" numLanes="4" priority="3" speed="13.89" spreadType="center" shape="-10.023,363.000 -10.778,369.000 -11.916,375.000 -13.187,381.000 -14.792,387.000 -16.498,393.000 -18.552,399.000 -21.042,405.000 -23.718,411.000 -26.688,417.000 -29.749,423.000" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-4.204,363.000 -4.886,369.000 -5.961,375.000 -7.387,381.000 -8.901,387.000 -10.367,393.000 -12.098,399.000 -14.284,405.000 -16.865,411.000 -19.668,417.000 -22.679,423.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-7.046,363.000 -7.880,369.000 -8.989,375.000 -10.251,381.000 -11.702,387.000 -13.398,393.000 -15.286,399.000 -17.342,405.000 -20.144,411.000 -22.672,417.000 -25.642,423.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-10.023,363.000 -10.778,369.000 -11.916,375.000 -13.187,381.000 -14.792,387.000 -16.498,393.000 -18.552,399.000 -21.042,405.000 -23.718,411.000 -26.688,417.000 -29.749,423.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-13.208,363.000 -14.017,369.000 -15.017,375.000 -16.404,381.000 -17.980,387.000 -19.755,393.000 -21.712,399.000 -24.265,405.000 -27.028,411.000 -29.877,417.000 -32.995,423.000" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="C43_SB_M" from="C34_N" to="C34_S" numLanes="4" priority="3" speed="13.89" spreadType="center" shape="-45.479,423.000 -42.518,417.000 -39.485,411.000 -36.567,405.000 -33.919,399.000 -31.609,393.000 -29.545,387.000 -27.847,381.000 -26.420,375.000 -25.271,369.000 -24.400,363.000" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-52.858,423.000 -48.997,417.000 -45.806,411.000 -42.918,405.000 -40.329,399.000 -37.913,393.000 -35.800,387.000 -34.007,381.000 -32.390,375.000 -31.117,369.000 -30.131,363.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-49.061,423.000 -45.964,417.000 -42.898,411.000 -39.999,405.000 -37.350,399.000 -34.953,393.000 -32.870,387.000 -31.064,381.000 -29.558,375.000 -28.413,369.000 -27.562,363.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-45.479,423.000 -42.518,417.000 -39.485,411.000 -36.567,405.000 -33.919,399.000 -31.609,393.000 -29.545,387.000 -27.847,381.000 -26.420,375.000 -25.271,369.000 -24.400,363.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-42.016,423.000 -38.986,417.000 -35.935,411.000 -33.130,405.000 -30.499,399.000 -28.169,393.000 -26.165,387.000 -24.460,381.000 -23.043,375.000 -21.931,369.000 -21.165,363.000" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J4_S_in" from="C34_N" to="J4" numLanes="5" priority="3" speed="13.89" spreadType="center" shape="-29.749,423.000 -33.284,429.000 -35.981,435.000 -38.814,441.000 -41.120,447.300" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-22.679,423.000 -25.760,429.000 -29.022,435.000 -31.989,441.000 -34.770,450.420" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-25.642,423.000 -29.238,429.000 -32.386,435.000 -35.628,441.000 -38.060,448.850" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-29.749,423.000 -33.284,429.000 -35.981,435.000 -38.814,441.000 -41.120,447.300" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-32.995,423.000 -36.052,429.000 -38.824,435.000 -42.061,441.000 -43.930,445.880" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="4" shape="-36.395,423.000 -39.288,429.000 -42.181,435.000 -45.275,441.000 -46.930,444.850" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J3_N_in" from="C34_S" to="J3" numLanes="5" priority="3" speed="13.89" spreadType="center" shape="-24.400,363.000 -22.400,340.500" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-30.131,363.000 -28.800,338.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-27.562,363.000 -25.600,339.200" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-24.400,363.000 -22.400,340.500" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-21.165,363.000 -19.400,341.500" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="4" shape="-17.765,363.000 -15.800,342.400" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J4_N_out" from="J4" to="X4_N" numLanes="4" priority="3" speed="13.89" spreadType="center" shape="-60.546,475.404 -62.667,477.387 -64.799,479.359 -66.942,481.318 -69.098,483.264 -71.325,485.133 -73.656,486.892 -76.058,488.574 -78.500,490.212 -80.951,491.841 -83.380,493.493 -85.756,495.203 -88.048,497.004 -90.306,498.839 -92.576,500.663 -94.858,502.474 -97.151,504.272 -99.456,506.059 -101.772,507.832 -104.099,509.594 -106.438,511.343 -108.789,513.080 -111.151,514.805 -113.524,516.517 -115.909,518.217 -118.306,519.905 -120.714,521.580" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-55.673,480.636 -57.793,482.619 -59.925,484.591 -62.069,486.550 -64.224,488.496 -66.470,490.346 -68.844,492.057 -71.308,493.673 -73.820,495.236 -76.340,496.791 -78.829,498.380 -81.245,500.047 -83.549,501.833 -85.808,503.669 -88.078,505.492 -90.359,507.303 -92.652,509.102 -94.957,510.888 -97.273,512.662 -99.601,514.423 -101.940,516.173 -104.290,517.910 -106.652,519.634 -109.026,521.346 -111.411,523.046 -113.807,524.734 -116.215,526.409" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-58.229,477.892 -60.349,479.875 -62.481,481.847 -64.625,483.806 -66.780,485.752 -69.011,487.618 -71.350,489.368 -73.763,491.037 -76.218,492.662 -78.682,494.277 -81.121,495.918 -83.504,497.621 -85.798,499.418 -88.057,501.254 -90.327,503.077 -92.609,504.888 -94.902,506.687 -97.206,508.473 -99.522,510.247 -101.850,512.009 -104.189,513.758 -106.539,515.495 -108.902,517.220 -111.275,518.932 -113.660,520.632 -116.057,522.319 -118.465,523.994" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-60.546,475.404 -62.667,477.387 -64.799,479.359 -66.942,481.318 -69.098,483.264 -71.325,485.133 -73.656,486.892 -76.058,488.574 -78.500,490.212 -80.951,491.841 -83.380,493.493 -85.756,495.203 -88.048,497.004 -90.306,498.839 -92.576,500.663 -94.858,502.474 -97.151,504.272 -99.456,506.059 -101.772,507.832 -104.099,509.594 -106.438,511.343 -108.789,513.080 -111.151,514.805 -113.524,516.517 -115.909,518.217 -118.306,519.905 -120.714,521.580" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-62.761,473.026 -64.882,475.009 -67.014,476.981 -69.158,478.940 -71.313,480.886 -73.542,482.754 -75.877,484.508 -78.284,486.183 -80.733,487.815 -83.190,489.437 -85.625,491.084 -88.004,492.790 -90.297,494.589 -92.555,496.425 -94.826,498.248 -97.107,500.059 -99.400,501.858 -101.705,503.644 -104.021,505.418 -106.348,507.179 -108.688,508.929 -111.038,510.666 -113.400,512.390 -115.774,514.102 -118.159,515.802 -120.555,517.490 -122.963,519.165" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J4_N_feeder" from="X4_N" to="C4_N_BAY" numLanes="4" priority="3" speed="13.89" spreadType="center" shape="-129.643,511.994 -127.404,510.437 -125.174,508.869 -122.955,507.291 -120.745,505.701 -118.546,504.101 -116.356,502.491 -114.176,500.870 -112.006,499.238 -109.846,497.595 -107.697,495.942" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-134.142,507.165 -131.902,505.608 -129.673,504.040 -127.453,502.461 -125.244,500.872 -123.044,499.272 -120.854,497.661 -118.675,496.040 -116.505,494.408 -114.345,492.766 -112.195,491.113" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-131.892,509.580 -129.653,508.022 -127.424,506.454 -125.204,504.876 -122.994,503.287 -120.795,501.687 -118.605,500.076 -116.425,498.455 -114.256,496.823 -112.096,495.180 -109.946,493.527" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-129.643,511.994 -127.404,510.437 -125.174,508.869 -122.955,507.291 -120.745,505.701 -118.546,504.101 -116.356,502.491 -114.176,500.870 -112.006,499.238 -109.846,497.595 -107.697,495.942" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-127.394,514.409 -125.154,512.852 -122.925,511.284 -120.705,509.705 -118.496,508.116 -116.296,506.516 -114.107,504.906 -111.927,503.284 -109.757,501.652 -107.597,500.010 -105.447,498.357" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J4_N_in" from="C4_N_BAY" to="J4" numLanes="5" priority="3" speed="13.89" spreadType="center" shape="-107.697,495.942 -105.357,494.122 -103.029,492.289 -100.713,490.443 -98.409,488.585 -96.116,486.715 -93.815,484.853 -91.506,483.000 -89.196,481.149 -86.893,479.289 -84.604,477.414 -82.338,475.515 -80.102,473.584 -77.901,471.615 -75.716,469.629 -73.543,467.630" name="Lankershim Boulevard" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-112.195,491.113 -109.928,489.350 -107.673,487.575 -105.429,485.788 -103.196,483.989 -100.973,482.178 -98.754,480.365 -96.534,478.552 -94.318,476.735 -92.109,474.909 -89.912,473.072 -87.730,471.218 -85.568,469.343 -83.428,467.443 -81.307,465.525 -79.196,463.594" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-109.946,493.527 -107.643,491.736 -105.351,489.932 -103.071,488.116 -100.802,486.287 -98.545,484.446 -96.283,482.610 -94.015,480.782 -91.746,478.953 -89.484,477.117 -87.235,475.268 -85.005,473.397 -82.802,471.499 -80.630,469.566 -78.477,467.614 -76.335,465.649" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-107.697,495.942 -105.357,494.122 -103.029,492.289 -100.713,490.443 -98.409,488.585 -96.116,486.715 -93.815,484.853 -91.506,483.000 -89.196,481.149 -86.893,479.289 -84.604,477.414 -82.338,475.515 -80.102,473.584 -77.901,471.615 -75.716,469.629 -73.543,467.630" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="3" shape="-105.447,498.357 -103.071,496.508 -100.707,494.646 -98.355,492.771 -96.016,490.883 -93.687,488.983 -91.350,487.093 -89.004,485.212 -86.658,483.331 -84.320,481.441 -81.999,479.534 -79.702,477.600 -77.437,475.631 -75.206,473.627 -72.990,471.607 -70.785,469.574" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="4" shape="-99.311,497.608 -97.030,495.797 -94.760,493.974 -92.501,492.138 -90.239,490.307 -87.955,488.498 -85.661,486.701 -83.366,484.903 -81.083,483.094 -78.821,481.262 -76.592,479.395 -74.405,477.482 -72.251,475.535 -70.107,473.576 -67.975,471.604" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J4_W_in" from="X4_W" to="J4" numLanes="2" priority="2" speed="8.33" spreadType="center" shape="-112.000,427.000 -80.000,446.400" name="Valley Heart Drive" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-110.000,424.000 -78.000,443.500" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-112.000,427.000 -80.000,446.400" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J4_W_out" from="J4" to="X4_W" numLanes="2" priority="2" speed="8.33" spreadType="center" shape="-82.000,452.200 -115.000,434.000" name="Valley Heart Drive" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-83.800,455.000 -117.000,437.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-82.000,452.200 -115.000,434.000" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J4_E_in" from="X4_E" to="J4" numLanes="3" priority="2" speed="8.33" spreadType="center" shape="6.000,493.000 -39.500,472.400" name="James Stewart Avenue" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="4.000,496.000 -41.500,475.500" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="6.000,493.000 -39.500,472.400" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="8.000,490.000 -37.500,469.300" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J4_E_out" from="J4" to="X4_E" numLanes="3" priority="2" speed="8.33" spreadType="center" shape="-33.500,463.100 12.000,484.000" name="James Stewart Avenue" allow="passenger bus truck motorcycle">
+    <lane index="0" shape="-35.500,466.200 10.000,487.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="1" shape="-33.500,463.100 12.000,484.000" width="3.2" allow="passenger bus truck motorcycle" />
+    <lane index="2" shape="-31.500,460.000 14.000,481.000" width="3.2" allow="passenger bus truck motorcycle" />
+  </edge>
+</edges>

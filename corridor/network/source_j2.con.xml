@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-29T23:27:15.580970+08:00 by Eclipse SUMO netconvert 1.28.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="C:\Users\wzy\Desktop\input\input\outputs\evaluation_validation\j2_gar00_keepclear_20261127\candidate\seed42\simulation\diagnostic.net.xml"/>
+    </input>
+
+    <output>
+        <plain-output-prefix value="corridor\verification\trajectory_revision_j3_bay\network\source_j2"/>
+        <output.street-names value="true"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="8"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<connections version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/connections_file.xsd">
+    <connection from="E_in" to="J2_N_out" fromLane="0" toLane="0"/>
+    <connection from="E_in" to="J2_W_out" fromLane="1" toLane="1"/>
+    <connection from="E_in" to="J2_S_out" fromLane="2" toLane="2"/>
+
+    <connection from="G_in" to="N_out" fromLane="0" toLane="0"/>
+    <connection from="G_in" to="N_mid" fromLane="0" toLane="4"/>
+
+    <connection from="G_out"/>
+
+    <connection from="J2_E_out"/>
+
+    <connection from="J2_N_out" to="G_out" fromLane="0" toLane="0"/>
+    <connection from="J2_N_out" to="N_out" fromLane="0" toLane="0"/>
+    <connection from="J2_N_out" to="N_out" fromLane="1" toLane="1"/>
+    <connection from="J2_N_out" to="N_out" fromLane="2" toLane="2"/>
+
+    <connection from="J2_S_out"/>
+
+    <connection from="J2_W_out"/>
+
+    <connection from="N_in" to="J2_W_out" fromLane="0" toLane="0"/>
+    <connection from="N_in" to="J2_S_out" fromLane="1" toLane="0"/>
+    <connection from="N_in" to="J2_S_out" fromLane="2" toLane="1"/>
+    <connection from="N_in" to="J2_S_out" fromLane="3" toLane="2"/>
+    <connection from="N_in" to="J2_E_out" fromLane="4" toLane="1"/>
+    <connection from="N_in" to="J2_E_out" fromLane="5" toLane="2"/>
+
+    <connection from="N_left_entry" to="N_mid" fromLane="0" toLane="0" keepClear="0"/>
+    <connection from="N_left_entry" to="N_mid" fromLane="1" toLane="1"/>
+    <connection from="N_left_entry" to="N_mid" fromLane="2" toLane="2"/>
+    <connection from="N_left_entry" to="G_out" fromLane="2" toLane="0"/>
+    <connection from="N_left_entry" to="N_mid" fromLane="3" toLane="3" keepClear="0"/>
+    <connection from="N_left_entry" to="N_mid" fromLane="4" toLane="4"/>
+
+    <connection from="N_mid" to="N_in" fromLane="0" toLane="1"/>
+    <connection from="N_mid" to="N_in" fromLane="1" toLane="2"/>
+    <connection from="N_mid" to="N_in" fromLane="2" toLane="3"/>
+    <connection from="N_mid" to="N_in" fromLane="3" toLane="4"/>
+    <connection from="N_mid" to="N_in" fromLane="4" toLane="5"/>
+
+    <connection from="N_top" to="N_left_entry" fromLane="0" toLane="0"/>
+    <connection from="N_top" to="N_left_entry" fromLane="1" toLane="1"/>
+    <connection from="N_top" to="N_left_entry" fromLane="2" toLane="2"/>
+    <connection from="N_top" to="N_left_entry" fromLane="2" toLane="3"/>
+    <connection from="N_top" to="N_left_entry" fromLane="2" toLane="4"/>
+
+    <connection from="S_in" to="J2_E_out" fromLane="0" toLane="0"/>
+    <connection from="S_in" to="J2_E_out" fromLane="1" toLane="0"/>
+    <connection from="S_in" to="J2_N_out" fromLane="1" toLane="0"/>
+    <connection from="S_in" to="J2_N_out" fromLane="2" toLane="1"/>
+    <connection from="S_in" to="J2_N_out" fromLane="3" toLane="2"/>
+    <connection from="S_in" to="J2_W_out" fromLane="4" toLane="1"/>
+    <connection from="S_in" to="J2_W_out" fromLane="4" toLane="2"/>
+
+    <connection from="S_up" to="S_in" fromLane="0" toLane="0"/>
+    <connection from="S_up" to="S_in" fromLane="1" toLane="1"/>
+    <connection from="S_up" to="S_in" fromLane="2" toLane="2"/>
+    <connection from="S_up" to="S_in" fromLane="3" toLane="3"/>
+
+    <connection from="W_in" to="J2_S_out" fromLane="0" toLane="0"/>
+    <connection from="W_in" to="J2_E_out" fromLane="0" toLane="0"/>
+    <connection from="W_in" to="J2_E_out" fromLane="1" toLane="1"/>
+    <connection from="W_in" to="J2_N_out" fromLane="2" toLane="2"/>
+
+</connections>

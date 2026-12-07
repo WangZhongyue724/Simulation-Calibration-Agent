@@ -1,0 +1,43 @@
+{
+  "fixed_source_observations": {
+    "cycle_s": 100,
+    "OFS_recorded": 25,
+    "raw_RSM_unchanged": true,
+    "historical_phase_assignment_and_yellow_all_red_fixed": true
+  },
+  "unknowns": [
+    {
+      "name": "controller_to_trajectory_clock_s",
+      "chosen_candidate": -28,
+      "exploratory_search_bounds": [
+        -35,
+        -21
+      ],
+      "bounds_are_confidence_interval": false,
+      "reason": "controller-specific historical study; no direct lamp verification"
+    },
+    {
+      "name": "TIME_reference",
+      "chosen_candidate": "end of phase2/6 green, same-row durations",
+      "verified": false
+    },
+    {
+      "name": "integer_green_reporting",
+      "chosen_candidate": "nearest integer, nonzero true green within recorded value +/-0.5s; zero fixed",
+      "max_derived_change_s": 0.4800000000000004,
+      "verified": false
+    },
+    {
+      "name": "right_turn_control",
+      "chosen_candidate": "own green or documented overlap parent; minor green; no turn on red",
+      "alternatives_requiring_evidence": [
+        "lane-specific overlap mapping",
+        "turn on red with stop/yield and pedestrian conditions"
+      ],
+      "verified": false
+    }
+  ],
+  "pedestrian_agents_included": false,
+  "optimization_of_traffic_error_or_delay": false,
+  "true_signal_reconstruction_accepted": false
+}

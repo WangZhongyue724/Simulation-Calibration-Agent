@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "updated_date": "2026-12-02",
+  "scope": "NGSIM Lankershim 4-Intersection Signalized Arterial (SUMO Krauss + LC2013)",
+  "active_structural_rules": [
+    {
+      "parameter": "right_on_red_lanes_by_junction",
+      "value": {"J2": ["S_in_0"]},
+      "layer": "pre_calibration_structural",
+      "physical_role": "Allows stop-and-yield right-turn-on-red (RTOR) exclusively on J2 dedicated right-turn lane S_in_0 during stable red windows",
+      "impact": "Cuts J2 SE MAE from 13.83/22.13s to 8.22/14.00s and eliminates J2 SE >=60s large errors (3.67 -> 0.00)"
+    },
+    {
+      "parameter": "restrict_internal_lanes",
+      "value": [":J2_9_1"],
+      "layer": "pre_calibration_structural",
+      "physical_role": "Disables minor-priority merging internal lane :J2_9_1 from shared lane S_in_1",
+      "impact": "Eliminates S_in_1 stopline yield deadlock; cuts P2 total >=60s large errors from 85.33 to 79.67"
+    },
+    {
+      "parameter": "bay_connector_speed_mps",
+      "value": 8.5,
+      "layer": "pre_calibration_structural",
+      "physical_role": "Speed cap on internal bay connector :C23_BAY_0 (length 4.96m) between J2_N_out and N_out",
+      "warning": "Raising to 11.5 or 13.89 m/s amplifies P2 J3 SN early bias (-2.6s -> -3.9s) and degrades P2 total MAE (7.93 -> 8.39s)"
+    },
+    {
+      "parameter": "lane_guard (J3_S_guard)",
+      "value": "6.5m guard edge upstream of J3_S_in",
+      "layer": "pre_calibration_structural",
+      "physical_role": "Prevents late-lane-change junction conflicts at J3 south approach",
+      "impact": "Required for 0 collisions across native + stress suites"
+    }
+  ],
+  "calibrated_behavior_parameters": [
+    {
+      "name": "speedFactor",
+      "final_value": "normc(1.055, 0.04, 0.93, 1.18)",
+      "previous_value": "normc(1.06, 0.04, 0.94, 1.18)",
+      "safe_range": ["mean in [1.045, 1.07]", "speedDev in [0.03, 0.05]"],
+      "physical_meaning": "Truncated normal multiplier on edge speed limits controlling free-flow cruising speed and inter-vehicle speed variance",
+      "primary_effect": "Narrowing speedDev from 0.10 to 0.04 and co-tuning mean to 1.055 removes uncorrelated slow-tail bottlenecks (<0.93) and offsets harmonic speed rise, cutting clean MAE to 5.70s (P1) and 7.80s (P2) and total L60 from 410 to 372",
+      "failure_boundary": "speedDev=0.06 lost 1 insertion in seed 44 P1; speedDev=0.04 with mean=1.08 caused 1 collision in P2; removing slow tails increases effective harmonic platoon speed so mean must be lowered accordingly to avoid early-arrival bias"
+    },
+    {
+      "name": "tau",
+      "final_value": 0.95,
+      "safe_range": [0.94, 1.04],
+      "physical_meaning": "Driver desired minimum time headway (s) in Krauss model",
+      "primary_effect": "Controls saturation discharge rate at signalized stop lines; directly sets J2 N_in / S_in queue clearance rhythm",
+      "failure_boundary": ">=1.25 collapses P2 capacity (L60 jumps 80 -> 93.7); <0.90 risks rear-end/junction collisions under stress"
+    },
+    {
+      "name": "accel",
+      "final_value": 2.65,
+      "safe_range": [2.55, 2.75],
+      "physical_meaning": "Maximum longitudinal acceleration (m/s^2)",
+      "primary_effect": "Controls start-up wave speed from stopped queues and duration vehicles spend in the orange slow-moving band (0.5-3.0 m/s)",
+      "failure_boundary": "<=2.40 under narrow speedDev=0.04 drops boundary insertion (p1_1438) and rebounds P2 N_in queue; too high with low sigma causes rigid blue departure platoons"
+    },
+    {
+      "name": "decel",
+      "final_value": 3.5,
+      "safe_range": [3.4, 4.0],
+      "physical_meaning": "Comfortable deceleration (m/s^2)",
+      "primary_effect": "Controls braking smoothness approaching red lights, yellow-light stopping decisions, and Krauss safe-entry gap",
+      "failure_boundary": "<=3.40 with accel<=2.60 drops boundary vehicle p1_1438 (depart_s=1019.9s on S_up_1); 3.50 with accel=2.65 sits cleanly on the 12/12 safe insertion ridge"
+    },
+    {
+      "name": "sigma",
+      "final_value": 0.5,
+      "safe_range": [0.44, 0.52],
+      "physical_meaning": "Krauss driver imperfection (random dawdling probability/intensity)",
+      "primary_effect": "Preserves realistic micro-fluctuations and slow-moving queue texture; acts as natural damper against overly fast discharge",
+      "failure_boundary": "<=0.35 (Round 2 cal_r2_05) creates rigid 'train-like' blue platoons, worsens P1 MAE and rebounds P2 J2 SE"
+    },
+    {
+      "name": "minGap",
+      "final_value": 3.5,
+      "safe_range": [3.0, 3.6],
+      "physical_meaning": "Minimum bumper-to-bumper gap at standstill (m)",
+      "primary_effect": "Stretches physical queue length to match aerial observations (especially J4_S_in); cuts P2 Q3 MAE by ~13% (2.67 -> 2.33) and J4_S_in Q_MAE to 0.88/1.03",
+      "failure_boundary": "Default 2.5m packs queues too tightly at stop lines; >4.0m risks upstream spillback into short bays"
+    },
+    {
+      "name": "lcKeepRight",
+      "final_value": 2.0,
+      "safe_range": [1.4, 2.2],
+      "physical_meaning": "LC2013 eagerness to keep right on multi-lane arterials",
+      "primary_effect": "Shifts queue distribution toward right lanes (J4_S_in right-2 lanes observed 57.9% vs default 49.4%) and stabilizes multi-lane queue alignment",
+      "failure_boundary": "Works synergistically with minGap; verified via pure ablation cal_r3_01 vs cal_j2se_01"
+    }
+  ],
+  "parameter_couplings": [
+    {
+      "pair": ["speedFactor", "tau"],
+      "type": "strong_tradeoff",
+      "mechanism": "Both govern corridor throughput and crossing timing. High speedFactor + low tau (cal_j2se_01) minimizes P1 MAE and gray cars but causes P2 early-arrival overshoot; balancing tau=0.95 with sigma=0.50 + minGap=3.5 (cal_r3_06) stabilizes both periods."
+    },
+    {
+      "pair": ["sigma", "accel"],
+      "type": "visual_and_wave_coupling",
+      "mechanism": "High accel paired with low sigma (<0.35) produces unrealistic rigid blue platoons and shrinks the 0.5-3.0 m/s orange crawl band. Keeping sigma=0.50 offsets accel=2.70 to maintain natural queue dissipation."
+    },
+    {
+      "pair": ["minGap", "lcKeepRight"],
+      "type": "spatial_queue_synergy",
+      "mechanism": "Pure ablation (cal_r3_01) proved adding minGap + lcKeepRight on top of 5D Krauss immediately improves P2 MAE (-0.22s), P2 Q3 MAE (-0.20), and presence error (-0.37) without sacrificing P1."
+    },
+    {
+      "pair": ["edge_speed_limits (S_in / J2_E_out)", "J2_SE vs J2_NE"],
+      "type": "cross_movement_conflict",
+      "mechanism": "Lowering S_up/S_in/J2_E_out speed limits cuts P2 J2 SE MAE by 3-4.6s, but because J2_E_out is shared by J2 NE (north left-turn), slowing it under high P2 saturation degrades J2 NE (+1.7s) and spikes L60 (81 -> 97)."
+    },
+    {
+      "pair": ["J2_NE forced lane split", "upstream spillback (J4_N_in insertion)"],
+      "type": "bottleneck_spillback",
+      "mechanism": "Forcing 20-30% of J2 NE vehicles into N_left_entry_4 upstream of the single-lane C23_SB_TAPER_3 funnel causes continuous southbound queue spillback across N_top -> J3_N_in -> C43_SB_M, blocking 58 vehicles from inserting at J4_N_in."
+    }
+  ],
+  "excluded_parameters_and_models": [
+    {"name": "carFollowModel=IDM", "reason": "Severe capacity collapse on short-block urban arterials (P2 MAE 12.6-29.6s, up to 37 uninserted, P1 collisions)"},
+    {"name": "startupDelay (0.4-0.7s)", "reason": "0.4s caused side collision at :GAR_0_2 (P1); 0.7s spiked P2 L60 from 81 to 100"},
+    {"name": "J1/J3 signal offset micro-shifts (+-1s)", "reason": "Cross-period regression and P2 J2 SE rebound (+3.7s)"}
+  ]
+}

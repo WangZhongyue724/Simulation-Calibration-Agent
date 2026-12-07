@@ -1,0 +1,460 @@
+{
+  "workspace": "C:\\Users\\wzy\\Desktop\\input",
+  "date": "2026-10-31",
+  "deleted_bytes": 23989216,
+  "deleted_files": 47,
+  "operations": [
+    {
+      "action": "move",
+      "source": "J2_network_modeling_data_content_and_sources.md",
+      "target": "报告\\路网与资料\\J2_network_modeling_data_content_and_sources.md",
+      "bytes": 7671,
+      "sha256": "a60b8002048af58f22147a6bb3a94ecbc42ac5e4463c7256d916ad3414e671f7"
+    },
+    {
+      "action": "move",
+      "source": "stageA_J2_selection_notes.md",
+      "target": "报告\\阶段A\\stageA_J2_selection_notes.md",
+      "bytes": 6407,
+      "sha256": "859d0502853b3516f7d24ce2047ee768cf7a08d6b341d48a671267c277a5cb2e"
+    },
+    {
+      "action": "move",
+      "source": "stageA_section_and_crossing_statistics_notes.md",
+      "target": "报告\\阶段A\\stageA_section_and_crossing_statistics_notes.md",
+      "bytes": 7801,
+      "sha256": "872c8f2ea1f871e1c09725f68c1bb83d0dce4e18c394d69fa5a632919386472c"
+    },
+    {
+      "action": "move",
+      "source": "stageA_materials_inventory.md",
+      "target": "报告\\阶段A\\stageA_materials_inventory.md",
+      "bytes": 7716,
+      "sha256": "5d841f3b804bb5df9f8302238c3f81c0c997ac7de308bad4532101932522e677"
+    },
+    {
+      "action": "move",
+      "source": "stageB_01_J2_extent_and_boundary.md",
+      "target": "报告\\阶段B\\stageB_01_J2_extent_and_boundary.md",
+      "bytes": 10028,
+      "sha256": "5e9f666115541a0a3a1b78f50367b8e8eb2543b301d66d23f016505e61200068"
+    },
+    {
+      "action": "move",
+      "source": "stageB_02_J2_east_west_branch_data_completeness_check.md",
+      "target": "报告\\阶段B\\stageB_02_J2_east_west_branch_data_completeness_check.md",
+      "bytes": 11200,
+      "sha256": "9a398ef70ca8876f2079f2126ca4d7b26b7a1f65a3eb2872a5e90349d37afad5"
+    },
+    {
+      "action": "move",
+      "source": "stageB_03_J2_moving_section_feasibility_check.md",
+      "target": "报告\\阶段B\\stageB_03_J2_moving_section_feasibility_check.md",
+      "bytes": 10079,
+      "sha256": "53c1bfab21b63d810f3ede477a253eef495d70420c6f2afa76880c723c923cd4"
+    },
+    {
+      "action": "move",
+      "source": "stageB_04_J2_five_minute_period_selection.md",
+      "target": "报告\\阶段B\\stageB_04_J2_five_minute_period_selection.md",
+      "bytes": 9062,
+      "sha256": "933729e382aa5ac34b1c803567905187d9863b13d7ca6e4f6c2867c7c1008f13"
+    },
+    {
+      "action": "move",
+      "source": "stageB_05_J2_sumo_network_mapping.md",
+      "target": "报告\\阶段B\\stageB_05_J2_sumo_network_mapping.md",
+      "bytes": 6936,
+      "sha256": "362482b31ac87b3155e5bf22e3775bedefb7f5a2a314807f1ecb94046492e110"
+    },
+    {
+      "action": "move",
+      "source": "stageB_06_J2_lane_and_connection_check.md",
+      "target": "报告\\阶段B\\stageB_06_J2_lane_and_connection_check.md",
+      "bytes": 8887,
+      "sha256": "bdf593146d545f989b2903687538531ede8fffda1676495c396263853a4f128a"
+    },
+    {
+      "action": "move",
+      "source": "stageB_07_J2_historical_signal_import_and_validation.md",
+      "target": "报告\\阶段B\\stageB_07_J2_historical_signal_import_and_validation.md",
+      "bytes": 7608,
+      "sha256": "e6ec59d0449921f2a1c9ce3ba254a66e13717eaa172f5627a63bcb85beec7a6d"
+    },
+    {
+      "action": "move",
+      "source": "stageB_08_J2_historical_network_build_report.md",
+      "target": "报告\\阶段B\\stageB_08_J2_historical_network_build_report.md",
+      "bytes": 9526,
+      "sha256": "1ef6b109dcb54165e71be1074dbb644e9ffdb4cd2b93c9a4765aee2fec32f44a"
+    },
+    {
+      "action": "move",
+      "source": "stageB_09_J2_network_eight_parameter_check.md",
+      "target": "报告\\阶段B\\stageB_09_J2_network_eight_parameter_check.md",
+      "bytes": 7814,
+      "sha256": "ab7c6e306bde3b8aeee0668c0a2845c8289c7dc209ae9583493c0e5fba2d2c1c"
+    },
+    {
+      "action": "move",
+      "source": "stageB_10_traffic_error_evaluation_and_literature_recommendations.md",
+      "target": "报告\\阶段B\\stageB_10_traffic_error_evaluation_and_literature_recommendations.md",
+      "bytes": 16822,
+      "sha256": "106dc0dabbb965dbb3c93c09da8c36c0efd100fef0be372f2cece7f59c60620c"
+    },
+    {
+      "action": "move",
+      "source": "stageB_11_J2_real_signal_material_selection_and_recovery_check.md",
+      "target": "报告\\阶段B\\stageB_11_J2_real_signal_material_selection_and_recovery_check.md",
+      "bytes": 8270,
+      "sha256": "135477439813acfcff6a515ced2ea8248eda3c18f0f2e696f7113871b7feb28b"
+    },
+    {
+      "action": "move",
+      "source": "stageB_12_J2_signal_timing_reference_evidence.md",
+      "target": "报告\\阶段B\\stageB_12_J2_signal_timing_reference_evidence.md",
+      "bytes": 7514,
+      "sha256": "a76dd9eaf448f740a22c8be32a0dcd64198f2f7a9b7d06a9df9fedf94a81dbc7"
+    },
+    {
+      "action": "move",
+      "source": "stageB_13_signal_constraint_validation_and_versioned_videos.md",
+      "target": "报告\\阶段B\\stageB_13_signal_constraint_validation_and_versioned_videos.md",
+      "bytes": 9605,
+      "sha256": "4aae24190a981dc22672e787099d0bc1cc0c044e69893affabbca1cc22cf8147"
+    },
+    {
+      "action": "move",
+      "source": "comparison_video\\signal_versions\\before_signal_change\\J2_before_signal_change_90s.mp4",
+      "target": "视频\\01_before_90s_assumed_signal.mp4",
+      "bytes": 2823883,
+      "sha256": "c9912df0feb462b74490ef0ca9b41d2acc8a1d2f8826d0de168cb9643ba61165"
+    },
+    {
+      "action": "move",
+      "source": "comparison_video\\signal_versions\\after_signal_change\\J2_after_signal_change_RSM_candidate_UNVERIFIED.mp4",
+      "target": "视频\\02_after_rsm_candidate_unverified.mp4",
+      "bytes": 2868627,
+      "sha256": "b550c21408ff0748862ba9be51715f02cd5115aef78e6b5dce8649f2da090a46"
+    },
+    {
+      "action": "delete",
+      "path": "comparison_video\\J2_south_complete_comparison_aligned.mp4",
+      "reason": "字节一致的重复修改前视频，保留顶层视频文件",
+      "files": [
+        {
+          "path": "comparison_video\\J2_south_complete_comparison_aligned.mp4",
+          "bytes": 2823883,
+          "sha256": "c9912df0feb462b74490ef0ca9b41d2acc8a1d2f8826d0de168cb9643ba61165"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "signal_reconstruction\\evidence_search\\prefix_lankershim-camera2-0830am-0845am.avi",
+      "reason": "完全包含于扩展原录像中的重复短前缀",
+      "files": [
+        {
+          "path": "signal_reconstruction\\evidence_search\\prefix_lankershim-camera2-0830am-0845am.avi",
+          "bytes": 3152639,
+          "sha256": "7ec01f1092065473cb21eede72f65cd85cd4a1cacc5e9f21ae9d9f4d1ffbdcfc"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "signal_reconstruction\\evidence_search\\camera2_frames",
+      "reason": "可由保留的扩展录像和脚本重新生成的临时抽帧",
+      "files": [
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_001.png",
+          "bytes": 535462,
+          "sha256": "0f49b4f98ffdb22a6a9f112bb9afe39916f6e5fa5e16edcf43c732570379ce15"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_002.png",
+          "bytes": 516124,
+          "sha256": "45a3bcfb7dad332cbea312ccf5f126b7e86db2ddb055a5b316a5261a567f98bd"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_003.png",
+          "bytes": 511027,
+          "sha256": "cb32a3a1e452f1db8bcd0f3fb839d53371a246e0cab47ae479dcb13acb71bdf2"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_004.png",
+          "bytes": 510843,
+          "sha256": "ca5a7fa336abb3039b30b0c20a86ceb6f426c273ff82e4a3e50c72d6724b21c2"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_005.png",
+          "bytes": 508805,
+          "sha256": "d076748a6666fa8d4f6d14010ac8d5df6db55e5717503f9b4209c3ea63f19cfe"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_006.png",
+          "bytes": 512001,
+          "sha256": "a0adde752a60ca586cac6be0196bcc4695ac7793bd0ab4508fadaa889ad23200"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_007.png",
+          "bytes": 534221,
+          "sha256": "ee592827676e420ab8237164fb0fef712683e6b2c5fd05ad4897e1daf59f5d80"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_008.png",
+          "bytes": 531434,
+          "sha256": "d489927afe2616a53ac371e6623f992bdcd9098f79e85c9a9868925260c09300"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_009.png",
+          "bytes": 515353,
+          "sha256": "cdf60129729ae67fdd2e6b44867c9b28ac801f26989971c1e4b5462eab7a3c87"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_010.png",
+          "bytes": 532795,
+          "sha256": "033ce49e19ac29c0ef5209d9f7c7f20098e1a65e4c950f7944cabb571bf1b9c9"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_011.png",
+          "bytes": 512153,
+          "sha256": "dc803cdf0860b246a695b6836eb1f2fba63c9a6237f982980767e27335b91fac"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_012.png",
+          "bytes": 517573,
+          "sha256": "e04e62a707613749a5efef64b6265a2fd9147913f82bd9a444ff3c900ea3acc4"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_013.png",
+          "bytes": 512790,
+          "sha256": "c09ef06e024cfac1fb3f38de42592bfa21e3a18923875afc83aba3eb03151876"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_014.png",
+          "bytes": 545240,
+          "sha256": "8b01e08d3d57cc41a9b4df5688f713d877e833a37d86eea6cd0c52d5d23950b8"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_015.png",
+          "bytes": 516589,
+          "sha256": "94fbe749a026962f0bb288844ece2f0965eebbbc63a19eeb200b18afdee64780"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_016.png",
+          "bytes": 512814,
+          "sha256": "f004900969427ff08b3091600aabf70423392ddd1b22187ba1663c9cddea2cea"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_017.png",
+          "bytes": 511398,
+          "sha256": "a0189933f14de71e1fe31642144183fa93acca68d7848407bec884c522e811b1"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_018.png",
+          "bytes": 515009,
+          "sha256": "c3b9c90f70b2c4bb7ff196a4873e99db8abaa202bb8ee18bbee3215228c9d5c9"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_019.png",
+          "bytes": 516868,
+          "sha256": "196b2cd055d1a29ed5df7073053d5a0b6745e3805ccdfc31a6e65b20fc8d83cd"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_020.png",
+          "bytes": 508055,
+          "sha256": "6856abdcb65fa3b2a70ad558846f5656d348499b01b9cfb757f9fbe438e14a1e"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_021.png",
+          "bytes": 528693,
+          "sha256": "d151cb4daefefe804927b7062ef43cc724714399898c82e78bff38317f1596bf"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_022.png",
+          "bytes": 521493,
+          "sha256": "18966cca6bd54720eed16e5a6ae48380dbc36c5e2308ae8895e63a53a03b84ff"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_023.png",
+          "bytes": 528903,
+          "sha256": "b51a161d6013d64c6c97546a00b43367d62ad3dde65bd03efe8770ae93a0c234"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_024.png",
+          "bytes": 518654,
+          "sha256": "010df219cc5aa574ae0e5a478887af971d14f4dbacfd87bf5b3daeae76e098b5"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_025.png",
+          "bytes": 512977,
+          "sha256": "1c9fbf59dce84a8b9986952de12614f0abc75de2af6290decd55abdd54bc361a"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_026.png",
+          "bytes": 535849,
+          "sha256": "da924e357adc6e4c041316ad1d9e17087844a31df2acb543e9f88b85f7eed125"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_027.png",
+          "bytes": 539151,
+          "sha256": "41060204666390601c8210e4b61b210d704414b4614c993d750853f699e2bb6f"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_028.png",
+          "bytes": 540723,
+          "sha256": "fbf06f8bee2bd8c8c5c26da594452192d8d58aef96a454e415ba76ef1ec4913d"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_029.png",
+          "bytes": 514452,
+          "sha256": "313e53af4ece4193e9df511047ae6169ec8fa60f7fa9f2355ad1f27e2c1f820d"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_030.png",
+          "bytes": 531683,
+          "sha256": "ab06f1105570619671a320c572419ca67f6edf9f6538a48fe1ea0abc24246880"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_031.png",
+          "bytes": 534479,
+          "sha256": "467fb4c91b82d3402a1fad76e86dd8181fa452a3ea486bb5e8b31f4bc8c19e0a"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_032.png",
+          "bytes": 535380,
+          "sha256": "d92da33c5222eec464358715371586494ebf7a5ba99c1549ca1f42e40fc6e43b"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_033.png",
+          "bytes": 512474,
+          "sha256": "cfd2779560a01b6488c0b90e4587cc830c2f70e1faee932bd60d07b1b9961977"
+        },
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_frames\\sample_034.png",
+          "bytes": 525963,
+          "sha256": "b8ace3a8c7979b43c06514d68bb1d191c93e6993e6ab5e15a7a0a8b5c5888f6d"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "comparison_video\\__pycache__",
+      "reason": "Python自动生成的缓存",
+      "files": [
+        {
+          "path": "comparison_video\\__pycache__\\initialize_observed.cpython-312.pyc",
+          "bytes": 18013,
+          "sha256": "24b3e94d18bcba1d72ac276d057164ed492121d6fc864db53e0743efbc81ace0"
+        },
+        {
+          "path": "comparison_video\\__pycache__\\make_comparison.cpython-312.pyc",
+          "bytes": 36307,
+          "sha256": "a17388d5d1350cc391d121b1948b0340b846e9a3f57c7dd6c4383861b44a7c6b"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "signal_reconstruction\\__pycache__",
+      "reason": "Python自动生成的缓存",
+      "files": [
+        {
+          "path": "signal_reconstruction\\__pycache__\\audit_coordinated_reference.cpython-312.pyc",
+          "bytes": 7497,
+          "sha256": "acdca534673efecde4c51c78f792bb3350803ccce986db998ae96b79bc45b9c8"
+        },
+        {
+          "path": "signal_reconstruction\\__pycache__\\audit_signal.cpython-312.pyc",
+          "bytes": 9395,
+          "sha256": "35c3c6fcb28c3ac5784785daac251d9f94fae62ef717b889fafc04c66cb01b7e"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "signal_reconstruction\\evidence_search\\video_zip_tail.bin",
+      "reason": "中间探查文件；保留已解析目录及正式核查图",
+      "files": [
+        {
+          "path": "signal_reconstruction\\evidence_search\\video_zip_tail.bin",
+          "bytes": 65536,
+          "sha256": "973fa71dfb5f49242b1193158ed4dc9e1af7442c1a75502d3df8eee7d2d54e14"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "signal_reconstruction\\evidence_search\\camera2_lamp_search_first.png",
+      "reason": "中间探查文件；保留已解析目录及正式核查图",
+      "files": [
+        {
+          "path": "signal_reconstruction\\evidence_search\\camera2_lamp_search_first.png",
+          "bytes": 109903,
+          "sha256": "b24ee083ac201d0525910fc1100f9b374a276dfdafe90cc4d2b32f69356065cb"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "signal_reconstruction\\evidence_search\\lankershim-camera2-0830am-0845am-processed.avi.decode.log",
+      "reason": "单张PNG输出命名提示，不是录像核验日志",
+      "files": [
+        {
+          "path": "signal_reconstruction\\evidence_search\\lankershim-camera2-0830am-0845am-processed.avi.decode.log",
+          "bytes": 398,
+          "sha256": "d37c8072755d9154a3b5ad281bc8aa5b55cd59733ff7feb8f1eb3188e594dded"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "signal_reconstruction\\evidence_search\\lankershim-camera2-0830am-0845am.avi.decode.log",
+      "reason": "单张PNG输出命名提示，不是录像核验日志",
+      "files": [
+        {
+          "path": "signal_reconstruction\\evidence_search\\lankershim-camera2-0830am-0845am.avi.decode.log",
+          "bytes": 388,
+          "sha256": "171c135255df81a7ed989fa17955adf7412670921f2ab6603e8bd15b11f880d6"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "signal_reconstruction\\evidence_search\\lankershim-camera3-0830am-0845am.avi.decode.log",
+      "reason": "单张PNG输出命名提示，不是录像核验日志",
+      "files": [
+        {
+          "path": "signal_reconstruction\\evidence_search\\lankershim-camera3-0830am-0845am.avi.decode.log",
+          "bytes": 388,
+          "sha256": "680120b184ca33e1d86973e710a4d076458e70aa03432b537560ce3788551535"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "comparison_video\\signal_versions\\after_signal_change\\full_decode_check.log",
+      "reason": "空解码日志；完整解码通过已记录于manifest",
+      "files": [
+        {
+          "path": "comparison_video\\signal_versions\\after_signal_change\\full_decode_check.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "action": "delete",
+      "path": "organize_workspace.py",
+      "reason": "Temporary cleanup script; every operation preserved in this audit log",
+      "files": [
+        {
+          "path": "organize_workspace.py",
+          "bytes": 7441,
+          "sha256": "5a2c6f78f2ad43ba02d66f3a991fac1002ed65438796601f40370e5fcba23695"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.20" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+  <location netOffset="0.00,0.00" convBoundary="-80.00,35.00,60.00,310.00" origBoundary="-80.01,34.99,60.01,310.01" projParameter="!" />
+  <node id="E" x="60.00" y="129.00" type="dead_end" shape="60.00,105.00 60.00,155.00 60.01,155.00 60.01,105.00" />
+  <node id="GAR" x="-5.00" y="225.00" type="priority" />
+  <node id="GAR_END" x="35.00" y="226.00" type="dead_end" />
+  <node id="J2" x="0.00" y="126.00" type="traffic_light" tl="J2" shape="-24.50,110.00 0.72,106.88 16.62,105.56 19.40,130.00 20.50,141.00 9.91,147.40 -18.48,147.39 -25.00,128.00 -23.20,125.00 -21.10,115.40" radius="0.00" />
+  <node id="N" x="-18.00" y="280.00" type="priority" shape="-35.00,280.00 30.00,280.00 30.00,280.01 -35.00,280.01" radius="0" />
+  <node id="N_BAY" x="-10.00" y="174.00" type="priority" radius="0.10" />
+  <node id="N_LEFT_ENTRY" x="-15.03" y="275.00" type="priority" radius="0" />
+  <node id="S" x="12.00" y="35.00" type="priority" shape="-30.00,35.00 30.00,35.00 30.00,34.99 -30.00,34.99" radius="0" />
+  <node id="S_BAY" x="10.00" y="65.00" type="priority" radius="0.10" />
+  <node id="W" x="-80.00" y="128.00" type="dead_end" shape="-80.00,105.00 -80.00,155.00 -80.01,155.00 -80.01,105.00" />
+  <node id="C23_SB_SPLIT" x="-14.5" y="253.0" type="priority" radius="0" />
+  <node id="J1" x="12.3" y="19.0" type="traffic_light" radius="0" tl="J1" shape="-3.000,29.500 21.000,29.500 25.500,21.800 19.300,9.600 16.000,6.000 6.000,6.000 -3.000,9.000" />
+  <node id="J3" x="-15.0" y="325.5" type="traffic_light" radius="0" tl="J3" shape="-37.000,311.000 -37.000,332.000 -30.000,338.000 -16.000,342.000 -1.000,342.000 6.000,331.000 6.000,316.000 1.000,312.000 -26.000,309.000" />
+  <node id="J4" x="-57.1" y="458.0" type="traffic_light" radius="0" tl="J4" shape="-69.000,438.000 -54.000,442.000 -30.000,451.000 -34.000,473.000 -53.600,481.800 -66.000,472.900 -81.600,462.500 -86.000,455.000 -80.000,444.000" />
+  <node id="C34_S" x="-18.0" y="363.0" type="priority" radius=".10" />
+  <node id="C34_N" x="-37.5" y="423.0" type="priority" radius=".10" />
+  <node id="X1_S" x="14" y="-31" type="dead_end" radius=".10" />
+  <node id="X1_E" x="51" y="-3" type="dead_end" radius=".10" />
+  <node id="X3_W" x="-73" y="320" type="dead_end" radius=".10" />
+  <node id="X3_E" x="41" y="343" type="dead_end" radius=".10" />
+  <node id="X4_W" x="-111" y="432" type="dead_end" radius=".10" />
+  <node id="X4_E" x="5" y="491" type="dead_end" radius=".10" />
+  <node id="X4_N" x="-123" y="523" type="dead_end" radius=".10" />
+  <node id="C23_BAY" x="-7.1" y="282" type="priority" radius=".10" />
+  <node id="C4_N_BAY" x="-106.57188935468898" y="497.14925507971503" type="priority" radius=".10" />
+</nodes>

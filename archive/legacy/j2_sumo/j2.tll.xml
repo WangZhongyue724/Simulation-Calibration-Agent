@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tlLogics>
+  <tlLogic id="J2" type="static" programID="0" offset="0">
+    <phase duration="300" state="rrrrrrrrrrrrrrrrrrrr" name="GEOMETRY_ONLY_ALL_RED_NOT_REAL_TIMING" />
+  </tlLogic>
+</tlLogics>

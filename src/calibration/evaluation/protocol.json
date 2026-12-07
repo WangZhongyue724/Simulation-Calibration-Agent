@@ -1,0 +1,395 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "step_s": 0.1,
+  "exit_horizon_s": 420,
+  "dynamic_window_s": [
+    1,
+    360
+  ],
+  "dynamic_sample_s": 1,
+  "entry_sections": {
+    "N": [
+      "y",
+      280,
+      -1,
+      -30,
+      -11
+    ],
+    "S": [
+      "y",
+      45,
+      1,
+      4,
+      25
+    ]
+  },
+  "travel_groups": {
+    "N_to_E": [
+      "N",
+      "E"
+    ],
+    "N_to_S": [
+      "N",
+      "S"
+    ],
+    "S_to_N": [
+      "S",
+      "N"
+    ]
+  },
+  "north_discharge_section": [
+    "y",
+    147.4,
+    -1,
+    -25,
+    1
+  ],
+  "discharge_internal_lanes": {
+    ":J2_4_0": 12,
+    ":J2_4_1": 11
+  },
+  "queue": {
+    "north_range_y_m": [
+      147.4,
+      216.7
+    ],
+    "stopped_speed_m_s": 0.5,
+    "stopped_min_s": 1,
+    "max_head_distance_m": 12,
+    "max_net_gap_m": 8,
+    "simulated_lane_codes": {
+      "N_mid_3": 12,
+      ":N_BAY_0_3": 12,
+      "N_in_4": 12,
+      "N_mid_4": 11,
+      ":N_BAY_0_4": 11,
+      "N_in_5": 11
+    }
+  },
+  "objectives": {
+    "travel_time_mae_s": {
+      "weight": 0.4,
+      "scale": 10
+    },
+    "queue_length_mae_veh": {
+      "weight": 0.3,
+      "scale": 3
+    },
+    "cumulative_discharge_mae_veh": {
+      "weight": 0.3,
+      "scale": 3
+    }
+  },
+  "id": "J2-six-stage-v1",
+  "observation": {
+    "dataset_id": "NGSIM-J2-20050616-0830",
+    "role": "development",
+    "source": "outputs/experiments/j2_west_stopbar/sim/w42",
+    "origin_unix_ms": 1118935800000,
+    "time_window_s": [
+      0,
+      420
+    ],
+    "sha256": {
+      "complete_cohort.csv": "9ca6d4e1cd52f29bacf3b13735c29c4fe3ebc0fa9ca203430e13b9e5c718b417",
+      "post_entry_observed_trajectories.csv": "dd195a549fabe4cade5030cc5e0a1a3ab2617e118960141b5ea5ddeb0f37354c"
+    }
+  },
+  "sections": {
+    "S": {
+      "entry": [
+        "y",
+        35,
+        1,
+        4,
+        25
+      ],
+      "exit": [
+        "y",
+        100,
+        -1,
+        -17,
+        5
+      ]
+    },
+    "N": {
+      "entry": [
+        "y",
+        310,
+        -1,
+        -28.0,
+        -13.4
+      ],
+      "exit": [
+        "y",
+        165,
+        1,
+        -1,
+        15
+      ]
+    },
+    "W": {
+      "entry": [
+        "x",
+        -25,
+        1,
+        112,
+        128
+      ],
+      "exit": [
+        "x",
+        -25,
+        -1,
+        125,
+        145
+      ]
+    },
+    "E": {
+      "entry": [
+        "x",
+        22,
+        -1,
+        129,
+        145
+      ],
+      "exit": [
+        "x",
+        20,
+        1,
+        110,
+        130
+      ]
+    }
+  },
+  "legacy_south_exit_gates": [
+    [
+      "N",
+      "y",
+      165.0,
+      1,
+      -1.0,
+      15.0
+    ],
+    [
+      "W",
+      "x",
+      -27.0,
+      -1,
+      125.0,
+      145.0
+    ],
+    [
+      "E",
+      "x",
+      25.0,
+      1,
+      110.0,
+      130.0
+    ]
+  ],
+  "truncation": "report_exclude_incomplete",
+  "hard_gates": {
+    "min_route_coverage": 1,
+    "min_identity_coverage": 1,
+    "min_exit_coverage": 1,
+    "min_observed_sample_coverage": 0.9,
+    "max_initial_overlaps": 0,
+    "max_stopbar_offset_m": 0.25,
+    "max_protected_conflict_ticks": 0,
+    "require_teleport_audit": true,
+    "min_objective_travel_pair_coverage": 1,
+    "max_gar_gap_excess_m": 14.0,
+    "min_gar_gap_excess_duration_s": 2.0
+  },
+  "diagnostics": {
+    "cross_cycle_s": 70,
+    "gap_window_s": [
+      80,
+      140
+    ],
+    "gap_range_y_m": [
+      202,
+      241
+    ],
+    "gap_section_y_m": [
+      216.75,
+      230.18
+    ],
+    "gap_lane": 12,
+    "gap_stop_speed_m_s": 0.5,
+    "gap_lanes": {
+      "N_left_entry_3": 12,
+      "N_left_entry_4": 11,
+      ":GAR_4_0": 12,
+      ":GAR_4_1": 11
+    },
+    "stoplines": {
+      "N": [
+        [
+          -18.48,
+          147.39
+        ],
+        [
+          9.91,
+          147.4
+        ]
+      ],
+      "S": [
+        [
+          2.22,
+          106.76
+        ],
+        [
+          15.06,
+          105.69
+        ]
+      ],
+      "W": [
+        [
+          -21.1,
+          115.4
+        ],
+        [
+          -23.2,
+          125.0
+        ]
+      ],
+      "E": [
+        [
+          19.64,
+          132.4
+        ],
+        [
+          20.32,
+          139.2
+        ]
+      ]
+    },
+    "stopline_evidence": {
+      "W": "registered_historical_aerial",
+      "N": "model_geometry_proxy",
+      "S": "model_geometry_proxy",
+      "E": "model_geometry_proxy"
+    },
+    "stopline_sections": {
+      "N": [
+        "y",
+        147.4,
+        -1,
+        -25,
+        1
+      ],
+      "S": [
+        "y",
+        106.25,
+        1,
+        0,
+        18
+      ],
+      "W": [
+        "x",
+        -22.24,
+        1,
+        114,
+        126
+      ],
+      "E": [
+        "x",
+        19.98,
+        -1,
+        130,
+        141
+      ]
+    },
+    "checkpoint_sections": {
+      "GAR": [
+        "y",
+        225,
+        -1,
+        -25,
+        1
+      ],
+      "BAY": [
+        "y",
+        174,
+        -1,
+        -25,
+        1
+      ],
+      "stop": [
+        "y",
+        147.4,
+        -1,
+        -25,
+        1
+      ]
+    },
+    "saturation_skip_headways": 2,
+    "max_saturation_headway_s": 4,
+    "start_speed_m_s": 1,
+    "min_queued_before_start_s": 1,
+    "red_tolerance_s": 0.2,
+    "top_k": 2,
+    "frame_offsets_s": [
+      -0.4,
+      0,
+      0.4
+    ],
+    "garage_evidence_time_s": 108.8
+  },
+  "verification": {
+    "required_seeds": [
+      42,
+      43,
+      44
+    ],
+    "min_score_improvement": 0,
+    "max_exit_mae_regression_s": 1.0,
+    "max_group_regression_s": 1.5,
+    "max_coverage_drop": 0.01,
+    "protected_groups": [
+      "N_to_E",
+      "N_to_S",
+      "W_to_N"
+    ],
+    "require_independent_holdout": true
+  },
+  "search": {
+    "reference": "outputs/experiments/j2_west_stopbar/sim/w42",
+    "pilot_seed": 42,
+    "parameters": {
+      "tau": {
+        "default": 1.0,
+        "bounds": [
+          0.8,
+          1.4
+        ]
+      },
+      "accel": {
+        "default": 2.6,
+        "bounds": [
+          2,
+          3
+        ]
+      },
+      "decel": {
+        "default": 4.5,
+        "bounds": [
+          3.5,
+          5
+        ]
+      },
+      "sigma": {
+        "default": 0.5,
+        "bounds": [
+          0.3,
+          0.6
+        ]
+      }
+    }
+  }
+}

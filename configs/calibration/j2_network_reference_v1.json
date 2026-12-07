@@ -1,0 +1,477 @@
+{
+  "id": "J2-historical-network-reference-v1",
+  "sources": [
+    "docs/reports/stage_b/stageB_06_J2_lane_and_connection_check.md",
+    "data/external/references/data-analysis-report-0830-0845.pdf",
+    "src/calibration/evaluation/protocol.json (registered west stopline and model proxies)"
+  ],
+  "observation_origin_unix_ms": 1118935800000,
+  "step_s": 0.1,
+  "half_lane_width_m": 1.75,
+  "gap_excess_threshold_s": 2.0,
+  "gap_excess_threshold_m": 14.0,
+  "expected_lane_counts": {
+    "N_in": {
+      "edge": "N_in",
+      "count": 6,
+      "section": [
+        "y",
+        156,
+        -1,
+        -23,
+        5
+      ],
+      "cohort_field": "approach",
+      "side": "N",
+      "evidence_source": "historical_lane_numbering_and_trajectory_audit"
+    },
+    "N_out": {
+      "edge": "J2_N_out",
+      "count": 3,
+      "section": [
+        "y",
+        160,
+        1,
+        -2,
+        12
+      ],
+      "cohort_field": "exit_side",
+      "side": "N",
+      "evidence_source": "historical_lane_numbering_and_trajectory_audit"
+    },
+    "S_in": {
+      "edge": "S_in",
+      "count": 5,
+      "section": [
+        "y",
+        100,
+        1,
+        0,
+        21
+      ],
+      "cohort_field": "approach",
+      "side": "S",
+      "evidence_source": "historical_lane_numbering_and_trajectory_audit"
+    },
+    "S_out": {
+      "edge": "J2_S_out",
+      "count": 3,
+      "section": [
+        "y",
+        100,
+        -1,
+        -14,
+        0
+      ],
+      "cohort_field": "exit_side",
+      "side": "S",
+      "evidence_source": "historical_lane_numbering_and_trajectory_audit"
+    },
+    "E_in": {
+      "edge": "E_in",
+      "count": 3,
+      "section": [
+        "x",
+        25,
+        -1,
+        130,
+        142
+      ],
+      "cohort_field": "approach",
+      "side": "E",
+      "evidence_source": "historical_lane_numbering_and_trajectory_audit"
+    },
+    "E_out": {
+      "edge": "J2_E_out",
+      "count": 3,
+      "section": [
+        "x",
+        26,
+        1,
+        115,
+        128
+      ],
+      "cohort_field": "exit_side",
+      "side": "E",
+      "evidence_source": "historical_lane_numbering_and_trajectory_audit"
+    },
+    "W_in": {
+      "edge": "W_in",
+      "count": 3,
+      "section": [
+        "x",
+        -27,
+        1,
+        114,
+        127
+      ],
+      "cohort_field": "approach",
+      "side": "W",
+      "evidence_source": "historical_lane_numbering_and_trajectory_audit"
+    },
+    "W_out": {
+      "edge": "J2_W_out",
+      "count": 3,
+      "section": [
+        "x",
+        -27,
+        -1,
+        128,
+        141
+      ],
+      "cohort_field": "exit_side",
+      "side": "W",
+      "evidence_source": "historical_lane_numbering_and_trajectory_audit"
+    }
+  },
+  "stopline_references": {
+    "N": {
+      "edge": "N_in",
+      "line": [
+        [
+          -18.48,
+          147.39
+        ],
+        [
+          9.91,
+          147.4
+        ]
+      ],
+      "evaluation_line": [
+        [
+          -25,
+          147.4
+        ],
+        [
+          1,
+          147.4
+        ]
+      ],
+      "evidence_source": "model_geometry_proxy"
+    },
+    "S": {
+      "edge": "S_in",
+      "line": [
+        [
+          2.22,
+          106.76
+        ],
+        [
+          15.06,
+          105.69
+        ]
+      ],
+      "evaluation_line": [
+        [
+          0,
+          106.25
+        ],
+        [
+          18,
+          106.25
+        ]
+      ],
+      "evidence_source": "model_geometry_proxy"
+    },
+    "E": {
+      "edge": "E_in",
+      "line": [
+        [
+          19.64,
+          132.4
+        ],
+        [
+          20.32,
+          139.2
+        ]
+      ],
+      "evaluation_line": [
+        [
+          19.98,
+          130
+        ],
+        [
+          19.98,
+          141
+        ]
+      ],
+      "evidence_source": "model_geometry_proxy"
+    },
+    "W": {
+      "edge": "W_in",
+      "line": [
+        [
+          -21.1,
+          115.4
+        ],
+        [
+          -23.2,
+          125.0
+        ]
+      ],
+      "evaluation_line": [
+        [
+          -22.24,
+          114
+        ],
+        [
+          -22.24,
+          126
+        ]
+      ],
+      "evidence_source": "registered_historical_aerial"
+    }
+  },
+  "turn_bay_references": {
+    "north_left_added_lane": {
+      "lanes": [
+        "N_left_entry_3",
+        ":GAR_4_0",
+        "N_mid_3",
+        ":N_BAY_0_3",
+        "N_in_4"
+      ],
+      "ref_length_m": null,
+      "evidence_source": "unverified_missing_reference"
+    },
+    "south_left": {
+      "lanes": [
+        "S_in_4"
+      ],
+      "ref_length_m": null,
+      "evidence_source": "unverified_missing_reference"
+    },
+    "north_right": {
+      "lanes": [
+        "N_in_0"
+      ],
+      "ref_length_m": null,
+      "evidence_source": "unverified_missing_reference"
+    }
+  },
+  "movement_routes": {
+    "N_to_S": [
+      "N_top",
+      "N_left_entry",
+      "N_mid",
+      "N_in",
+      "J2_S_out"
+    ],
+    "N_to_E": [
+      "N_top",
+      "N_left_entry",
+      "N_mid",
+      "N_in",
+      "J2_E_out"
+    ],
+    "N_to_W": [
+      "N_top",
+      "N_left_entry",
+      "N_mid",
+      "N_in",
+      "J2_W_out"
+    ],
+    "S_to_N": [
+      "S_up",
+      "S_in",
+      "J2_N_out"
+    ],
+    "S_to_E": [
+      "S_up",
+      "S_in",
+      "J2_E_out"
+    ],
+    "S_to_W": [
+      "S_up",
+      "S_in",
+      "J2_W_out"
+    ],
+    "E_to_N": [
+      "E_in",
+      "J2_N_out"
+    ],
+    "E_to_S": [
+      "E_in",
+      "J2_S_out"
+    ],
+    "E_to_W": [
+      "E_in",
+      "J2_W_out"
+    ],
+    "W_to_N": [
+      "W_in",
+      "J2_N_out"
+    ],
+    "W_to_S": [
+      "W_in",
+      "J2_S_out"
+    ],
+    "W_to_E": [
+      "W_in",
+      "J2_E_out"
+    ]
+  },
+  "split_direct_checks": {
+    "north_dual_left": [
+      [
+        "N_top_2",
+        "N_left_entry_3",
+        "N_mid_3",
+        "N_in_4",
+        "J2_E_out_1"
+      ],
+      [
+        "N_top_2",
+        "N_left_entry_4",
+        "N_mid_4",
+        "N_in_5",
+        "J2_E_out_2"
+      ]
+    ]
+  },
+  "parallel_queue_movements": {
+    "N_to_S": [
+      "N_in",
+      "J2_S_out"
+    ],
+    "N_to_E": [
+      "N_in",
+      "J2_E_out"
+    ],
+    "N_to_W": [
+      "N_in",
+      "J2_W_out"
+    ],
+    "S_to_N": [
+      "S_in",
+      "J2_N_out"
+    ],
+    "S_to_E": [
+      "S_in",
+      "J2_E_out"
+    ],
+    "S_to_W": [
+      "S_in",
+      "J2_W_out"
+    ],
+    "E_to_N": [
+      "E_in",
+      "J2_N_out"
+    ],
+    "E_to_S": [
+      "E_in",
+      "J2_S_out"
+    ],
+    "E_to_W": [
+      "E_in",
+      "J2_W_out"
+    ],
+    "W_to_N": [
+      "W_in",
+      "J2_N_out"
+    ],
+    "W_to_S": [
+      "W_in",
+      "J2_S_out"
+    ],
+    "W_to_E": [
+      "W_in",
+      "J2_E_out"
+    ]
+  },
+  "lateral_scopes": {
+    "N": {
+      "roi": [
+        -30,
+        2,
+        147.4,
+        310
+      ],
+      "edges": [
+        "N_top",
+        "N_left_entry",
+        "N_mid",
+        "N_in"
+      ]
+    },
+    "S": {
+      "roi": [
+        0,
+        22,
+        35,
+        105.5
+      ],
+      "edges": [
+        "S_up",
+        "S_in"
+      ]
+    },
+    "E": {
+      "roi": [
+        20.5,
+        60,
+        129,
+        143
+      ],
+      "edges": [
+        "E_in"
+      ]
+    },
+    "W": {
+      "roi": [
+        -80,
+        -23,
+        113,
+        128
+      ],
+      "edges": [
+        "W_in"
+      ]
+    }
+  },
+  "observed_queue_lane_codes": {
+    "N_to_E": [
+      11,
+      12
+    ],
+    "N_to_S": [
+      1,
+      2,
+      3
+    ],
+    "N_to_W": [
+      31
+    ],
+    "S_to_E": [
+      3,
+      4
+    ],
+    "S_to_N": [
+      1,
+      2,
+      3
+    ],
+    "S_to_W": [
+      11
+    ],
+    "E_to_N": [
+      3
+    ],
+    "E_to_S": [
+      1
+    ],
+    "E_to_W": [
+      2
+    ],
+    "W_to_E": [
+      2,
+      3
+    ],
+    "W_to_N": [
+      1
+    ],
+    "W_to_S": [
+      3
+    ]
+  }
+}

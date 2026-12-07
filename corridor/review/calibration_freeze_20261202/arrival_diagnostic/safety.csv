@@ -1,0 +1,7 @@
+trial,period,seed,inserted,demand,completed,collisions,teleports,sumo_errors,safe
+freeze_j2_south_arrival_only,1,42,1211,1211,1156,0,0,0,True
+freeze_j2_south_arrival_only,2,42,1230,1230,1177,0,0,0,True
+freeze_j2_south_arrival_only,1,43,1211,1211,1157,0,0,0,True
+freeze_j2_south_arrival_only,2,43,1230,1230,1186,0,0,0,True
+freeze_j2_south_arrival_only,1,44,1211,1211,1161,0,0,0,True
+freeze_j2_south_arrival_only,2,44,1230,1230,1182,0,0,0,True

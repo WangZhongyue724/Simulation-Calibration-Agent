@@ -1,0 +1,40 @@
+{
+  "source_url": "https://data.transportation.gov/api/views/8ect-6jqj/files/f67b7b30-9bc7-4944-b9e2-3b8aa2f881bc?download=true",
+  "tiff": "aerial-ortho-photos/LA-UniversalCity.tif",
+  "worldfile": [
+    0.5,
+    0.0,
+    0.0,
+    -0.5,
+    6448541.880999999,
+    1877048.179
+  ],
+  "source_size_px": [
+    17288,
+    16292
+  ],
+  "source_window_px": [
+    5697,
+    4856,
+    8862,
+    8953
+  ],
+  "sumo_extent_m": [
+    -147,
+    77.0,
+    -40.960000000000036,
+    548
+  ],
+  "resolution_m_per_pixel": 0.16,
+  "capture_date": "not stated in source TIFF metadata",
+  "junctions": [
+    "J1",
+    "J2",
+    "J3",
+    "J4"
+  ],
+  "lane_centerlines": 191,
+  "internal_lanes": 93,
+  "model_stopline_segments": 54,
+  "network_sha256": "68be549cf206e46596909c9e587e961cecd5b06a904cbecd7695a742ca868be0"
+}

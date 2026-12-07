@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges>
+  <edge id="S_up" from="S" to="S_BAY" numLanes="4" speed="13.89" priority="3" spreadType="center" shape="8.000,35.000 8.000,50.000">
+    <lane index="0" width="3.0" shape="12.304,35.000 12.734,45.000 13.198,50.000" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="9.304,35.000 9.734,45.000 10.198,50.000" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="6.304,35.000 6.734,45.000 7.198,50.000" allow="passenger bus truck motorcycle" />
+    <lane index="3" width="3.0" shape="3.304,35.000 3.734,45.000 4.198,50.000" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="S_in" from="S_BAY" to="J2" numLanes="5" speed="13.89" priority="3" spreadType="center" shape="8.000,50.000 8.000,126.000">
+    <lane index="0" width="3.0" shape="13.198,50.000 13.828,65.000 14.776,85.000 14.758,104.000 15.170,126.000" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="10.198,50.000 10.828,65.000 11.776,85.000 11.758,104.000 11.720,126.000" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="7.198,50.000 7.828,65.000 8.776,85.000 8.758,104.000 8.710,126.000" allow="passenger bus truck motorcycle" />
+    <lane index="3" width="3.0" shape="4.198,50.000 4.828,65.000 5.776,85.000 5.758,104.000 5.780,126.000" allow="passenger bus truck motorcycle" />
+    <lane index="4" width="3.0" shape="1.198,50.000 1.828,65.000 2.776,85.000 2.758,104.000 2.960,126.000" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="N_top" from="N" to="N_LTBAY" numLanes="4" speed="13.89" priority="3" spreadType="center" shape="-8.000,280.000 -8.000,240.000">
+    <lane index="0" width="3.0" shape="-8.966,280.000 -10.637,260.000 -12.883,240.000" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="-5.966,280.000 -7.637,260.000 -9.883,240.000" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="-2.966,280.000 -4.637,260.000 -6.883,240.000" allow="passenger bus truck motorcycle" />
+    <lane index="3" width="3.0" shape="0.034,280.000 -0.137,260.000 -0.883,240.000" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="N_up" from="N_LTBAY" to="N_BAY" numLanes="5" speed="13.89" priority="3" spreadType="center" shape="-8.000,240.000 -8.000,174.000">
+    <lane index="0" width="3.0" shape="-12.883,240.000 -13.260,200.000 -13.587,174.000" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="-9.883,240.000 -10.260,200.000 -10.587,174.000" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="-6.883,240.000 -7.260,200.000 -7.587,174.000" allow="passenger bus truck motorcycle" />
+    <lane index="3" width="3.0" shape="-3.883,240.000 -4.260,200.000 -4.587,174.000" allow="passenger bus truck motorcycle" />
+    <lane index="4" width="3.0" shape="-0.883,240.000 -1.260,200.000 -1.587,174.000" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="N_in" from="N_BAY" to="J2" numLanes="6" speed="13.89" priority="3" spreadType="center" shape="-8.000,174.000 -8.000,126.000">
+    <lane index="0" width="3.0" shape="-16.587,174.000 -16.556,165.000 -16.555,150.000 -16.470,126.000" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="-13.587,174.000 -13.556,165.000 -13.555,150.000 -13.440,126.000" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="-10.587,174.000 -10.556,165.000 -10.555,150.000 -10.490,126.000" allow="passenger bus truck motorcycle" />
+    <lane index="3" width="3.0" shape="-7.587,174.000 -7.556,165.000 -7.555,150.000 -7.490,126.000" allow="passenger bus truck motorcycle" />
+    <lane index="4" width="3.0" shape="-4.587,174.000 -4.556,165.000 -4.555,150.000 -4.490,126.000" allow="passenger bus truck motorcycle" />
+    <lane index="5" width="3.0" shape="-1.587,174.000 -1.556,165.000 -1.555,150.000 -1.400,126.000" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J2_N_out" from="J2" to="N" numLanes="3" speed="13.89" priority="3" spreadType="center" shape="4.500,126.000 4.500,280.000">
+    <lane index="0" width="3.0" shape="7.580,126.000 7.522,155.000 7.593,180.000 7.460,220.000 9.465,250.000 13.176,280.000" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="4.540,126.000 4.486,155.000 4.557,180.000 4.307,220.000 5.954,250.000 8.574,280.000" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="1.620,126.000 1.604,155.000 1.617,180.000 1.402,220.000 2.811,250.000 5.360,280.000" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J2_S_out" from="J2" to="S" numLanes="3" speed="13.89" priority="3" spreadType="center" shape="-5.500,126.000 -5.500,35.000">
+    <lane index="0" width="3.0" shape="-8.600,126.000 -9.367,100.000 -8.648,80.000 -8.526,60.000 -8.318,35.000" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="-5.610,126.000 -6.287,100.000 -5.591,80.000 -5.457,60.000 -5.065,35.000" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="-2.280,126.000 -2.909,100.000 -2.217,80.000 -2.200,60.000 -1.946,35.000" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="W_in" from="W" to="J2" numLanes="3" speed="13.89" priority="1" spreadType="center" shape="-20.000,120.300 0.000,122.800">
+    <lane index="0" width="3.0" shape="-20.000,117.300 0.000,119.800" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="-20.000,120.300 0.000,122.800" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="-20.000,123.300 0.000,125.800" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="E_in" from="E" to="J2" numLanes="3" speed="13.89" priority="1" spreadType="center" shape="22.000,135.800 0.000,133.500">
+    <lane index="0" width="3.0" shape="22.000,138.800 0.000,136.500" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="22.000,135.800 0.000,133.500" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="22.000,132.800 0.000,130.500" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J2_E_out" from="J2" to="E" numLanes="3" speed="13.89" priority="1" spreadType="center" shape="0.000,120.200 22.000,122.800">
+    <lane index="0" width="3.0" shape="0,114.804 22,117.400" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="0,118.404 22,121.000" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="0,122.204 22,124.800" allow="passenger bus truck motorcycle" />
+  </edge>
+  <edge id="J2_W_out" from="J2" to="W" numLanes="3" speed="13.89" priority="1" spreadType="center" shape="0.000,134.300 -20.000,137.000">
+    <lane index="0" width="3.0" shape="0,136.400 -20,134.400" allow="passenger bus truck motorcycle" />
+    <lane index="1" width="3.0" shape="0,133.400 -20,131.400" allow="passenger bus truck motorcycle" />
+    <lane index="2" width="3.0" shape="0,130.400 -20,128.400" allow="passenger bus truck motorcycle" />
+  </edge>
+</edges>

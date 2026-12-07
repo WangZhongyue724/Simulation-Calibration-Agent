@@ -1,0 +1,40 @@
+{
+  "active_parameters": ["accel", "tau"],
+  "bounds": {"accel": [2.0, 2.6], "tau": [1.0, 1.4]},
+  "development_baseline": {
+    "id": "v23_full_dual_left",
+    "status": "approved_for_development",
+    "root": "outputs/evaluation_validation/j2_v23_full_dual_left_20261126",
+    "protocol_sha256": "4c346e8b3a23979276d24a43ce938e628911e5c6ecc25c1b1a7fc196a46448bf",
+    "network_sha256": "d7c3b3468cdfff938995fa480a105af20d3783220c89baf112682b6df8dbf402",
+    "summary_sha256_by_seed": {
+      "42": "8ce4a2913840e31d4bca790c912e8dda49f412f39252d4be8bbf39634eb2c897",
+      "43": "2732720adf0cfa6a5b5ffb660e5cc3aac978644c0bdb016117074662e8c6f771",
+      "44": "d80bad1b9baceadd197746cc54c0e64efb8d93cba0c0943393fa2f603f68d289"
+    },
+    "arrival_lane_sha256_by_seed": {
+      "42": "0684b922dd42761f9c49f094c44438419a43093d07460de5cfdf01ba8d8909ab",
+      "43": "003e03e91f61a3f7b21682f9fd3313ce028a637175ff0671c4337fe282886521",
+      "44": "6a1e474955fa9c0b4f208cda43b935ff4d57b5090e52e715803804a1155b149e"
+    },
+    "independent_holdout": "reserved"
+  },
+  "simulation": {
+    "signal_mode": "absolute_timeline",
+    "simulation_end_s": 900,
+    "require_complete": false,
+    "queue_checked_north": true,
+    "queue_checked_west": true,
+    "initial_lane_anchors": {"S1-174": "S_in_4", "S1-172": "E_in_2"},
+    "connector_entries": ["S1-292"],
+    "arrival_lane_map": "restored_arrival_lanes.json"
+  },
+  "sweep_fractions": [0, 1],
+  "sweep_seeds": [42, 43, 44],
+  "bo_steps": 5,
+  "warm_start_root": "outputs/evaluation_validation/j2_v23_behavior_20261126",
+  "warm_start_points": ["baseline", "accel_low", "tau_high"],
+  "minimum_valid_training_runs": 3,
+  "candidate_pool_size": 512,
+  "proposal_seed": 20261126
+}

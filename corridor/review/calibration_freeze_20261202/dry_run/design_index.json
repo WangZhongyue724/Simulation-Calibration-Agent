@@ -1,0 +1,106 @@
+{
+  "1": {
+    "parameters": {
+      "speedFactor_mean": 1.0787,
+      "tau": 0.942,
+      "accel": 2.7908,
+      "decel": 3.7979,
+      "sigma": 0.4413
+    },
+    "trials": {
+      "native": "freeze_behavior_01_native",
+      "pressure": "freeze_behavior_01_pressure"
+    }
+  },
+  "2": {
+    "parameters": {
+      "speedFactor_mean": 1.0034,
+      "tau": 1.0846,
+      "accel": 2.5946,
+      "decel": 4.4245,
+      "sigma": 0.4152
+    },
+    "trials": {
+      "native": "freeze_behavior_02_native",
+      "pressure": "freeze_behavior_02_pressure"
+    }
+  },
+  "3": {
+    "parameters": {
+      "speedFactor_mean": 1.0205,
+      "tau": 0.9631,
+      "accel": 2.3809,
+      "decel": 3.9731,
+      "sigma": 0.2893
+    },
+    "trials": {
+      "native": "freeze_behavior_03_native",
+      "pressure": "freeze_behavior_03_pressure"
+    }
+  },
+  "4": {
+    "parameters": {
+      "speedFactor_mean": 1.0626,
+      "tau": 1.179,
+      "accel": 2.0027,
+      "decel": 3.6691,
+      "sigma": 0.4881
+    },
+    "trials": {
+      "native": "freeze_behavior_04_native",
+      "pressure": "freeze_behavior_04_pressure"
+    }
+  },
+  "5": {
+    "parameters": {
+      "speedFactor_mean": 1.049,
+      "tau": 1.0409,
+      "accel": 1.8215,
+      "decel": 3.5244,
+      "sigma": 0.2218
+    },
+    "trials": {
+      "native": "freeze_behavior_05_native",
+      "pressure": "freeze_behavior_05_pressure"
+    }
+  },
+  "6": {
+    "parameters": {
+      "speedFactor_mean": 1.0583,
+      "tau": 1.2792,
+      "accel": 2.1982,
+      "decel": 4.2109,
+      "sigma": 0.3376
+    },
+    "trials": {
+      "native": "freeze_behavior_06_native",
+      "pressure": "freeze_behavior_06_pressure"
+    }
+  },
+  "7": {
+    "parameters": {
+      "speedFactor_mean": 1.0111,
+      "tau": 1.2413,
+      "accel": 2.46,
+      "decel": 4.0812,
+      "sigma": 0.3727
+    },
+    "trials": {
+      "native": "freeze_behavior_07_native",
+      "pressure": "freeze_behavior_07_pressure"
+    }
+  },
+  "8": {
+    "parameters": {
+      "speedFactor_mean": 1.0313,
+      "tau": 1.1031,
+      "accel": 2.173,
+      "decel": 4.28,
+      "sigma": 0.2603
+    },
+    "trials": {
+      "native": "freeze_behavior_08_native",
+      "pressure": "freeze_behavior_08_pressure"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "J2-shared-310-v2",
+  "reference": "outputs/archive/j2_repairs/sim/released",
+  "reference_sha256": {
+    "complete_cohort.csv": "9ca6d4e1cd52f29bacf3b13735c29c4fe3ebc0fa9ca203430e13b9e5c718b417",
+    "observed_trajectories.csv": "c14fced37c9977880a24c169325d122e212a4f770c611ae9eda9598171a2e51d",
+    "post_entry_observed_trajectories.csv": "dd195a549fabe4cade5030cc5e0a1a3ab2617e118960141b5ea5ddeb0f37354c",
+    "diagnostic.net.xml": "cfba0f63607ae6abaf917ce6494e614e183664b86b54369198dc03956160df34",
+    "candidate_tls_timeline.csv": "f1d1be81f967870eec4bddc9ed3fc82dfe9a3be817861485d5cfa561934ef159",
+    "complete_cohort.rou.xml": "feab1204280aace933603a055166b226a07d9f2ca914bea55cd961dad0393735",
+    "comparison.sumocfg": "6c04588a6b13f8f4a98adfdcf432be67a19ab0f61b0b53e5fa7b5526496e0609",
+    "actual_signal_states.csv": "4d99a2b6ab5d2e1bed3b15a71603fd5a19891443a3ec2d1c5ad6ae1ad4c088bc",
+    "input_states.csv": "aba99279d33f2c6f7de565a0891413b99e6bfcbf8ac89639394101a296dba1bd",
+    "manifest.json": "3d01ef884aef69e99d4e9d6578852a62d0e8f8398a96ca8dfe34930dc8d9210f"
+  },
+  "seeds": [42, 43, 44],
+  "pilot_seed": 42,
+  "step_s": 0.1,
+  "exit_horizon_s": 420,
+  "dynamic_window_s": [1, 360],
+  "dynamic_sample_s": 1,
+  "entry_sections": {
+    "N": ["y", 280, -1, -30, -11],
+    "S": ["y", 45, 1, 4, 25]
+  },
+  "travel_groups": {"N_to_E": ["N", "E"], "N_to_S": ["N", "S"], "S_to_N": ["S", "N"]},
+  "north_discharge_section": ["y", 147.4, -1, -25, 1],
+  "discharge_internal_lanes": {":J2_4_0": 12, ":J2_4_1": 11},
+  "queue": {
+    "north_range_y_m": [147.4, 216.7],
+    "stopped_speed_m_s": 0.5,
+    "stopped_min_s": 1,
+    "max_head_distance_m": 12,
+    "max_net_gap_m": 8,
+    "simulated_lane_codes": {
+      "N_mid_3": 12, ":N_BAY_0_3": 12, "N_in_4": 12,
+      "N_mid_4": 11, ":N_BAY_0_4": 11, "N_in_5": 11
+    }
+  },
+  "objectives": {
+    "travel_time_mae_s": {"weight": 0.4, "scale": 10},
+    "queue_length_mae_veh": {"weight": 0.3, "scale": 3},
+    "cumulative_discharge_mae_veh": {"weight": 0.3, "scale": 3}
+  },
+  "parameters": {
+    "minGap": {"default": 2.5, "bounds": [1.5, 3.0], "scope": "passenger", "fixed_ids": ["S1-157", "S1-160", "S1-171", "S1-180", "S1-193", "S1-206"]},
+    "tau": {"default": 1.0, "bounds": [0.8, 1.4], "scope": "passenger"},
+    "accel": {"default": 2.6, "bounds": [1.6, 3.0], "scope": "passenger"},
+    "lcStrategic": {"default": 1.0, "bounds": [0.5, 2.0], "scope": "north_passenger"},
+    "lcAssertive": {"default": 1.0, "bounds": [0.8, 1.5], "scope": "north_passenger"}
+  }
+}

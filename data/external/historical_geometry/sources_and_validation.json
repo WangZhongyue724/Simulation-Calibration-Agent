@@ -1,0 +1,46 @@
+{
+  "source": "https://data.transportation.gov/api/views/8ect-6jqj/files/0bfd5672-08e8-4a89-929f-10ecf25bad22?download=true",
+  "acquired": "2026-10-31",
+  "cad_gis_zip_crc": "passed",
+  "aerial_zip_crc": "passed",
+  "aerial_original_bytes": 845098820,
+  "aerial_capture_date": "not stated in TIFF metadata; historical NGSIM support image, not proved same day as trajectories",
+  "retained_files": {
+    "J2_original_ortho_crop.pgw": {
+      "bytes": 49,
+      "sha256": "16a3b66d8961be846c653ba541b8b37581fcd4f45baac010ca14b5355a1bad91"
+    },
+    "J2_original_ortho_crop.png": {
+      "bytes": 5386837,
+      "sha256": "e9a08ab7bcf7be3257ac10dcba3400ac558df29ad153758f9d3fa59ca17633f8"
+    },
+    "J2_orthorectified.png": {
+      "bytes": 5592594,
+      "sha256": "94cab9c3838291b8e99764058ff0a89b157fa6716dbfe71f33a1551f0f8477b5"
+    },
+    "LA-UniversalCity-legend.jpg": {
+      "bytes": 2052416,
+      "sha256": "31c2dea5358652fd97754d4fa6c670d9cad8ee4dc5570276593f3d55a78b00cf"
+    },
+    "LA-UniversalCity.dbf": {
+      "bytes": 345042,
+      "sha256": "ded9bd6325e37563b4edc5dec36e72b05833e6970a5cb94989c5cb9b99a3b5bf"
+    },
+    "LA-UniversalCity.DWG": {
+      "bytes": 224498,
+      "sha256": "5b0ac9a61a752760e476cd1e6335d26b60a05f4e8ec38ad32ed729c49ad72601"
+    },
+    "LA-UniversalCity.dxf": {
+      "bytes": 1102473,
+      "sha256": "0dd9e534c69436f4502dc62d51af0ae9c9de34c0c7272f95a5d2c4d4a109e3eb"
+    },
+    "LA-UniversalCity.shp": {
+      "bytes": 373684,
+      "sha256": "8fd9af7456b1bc67269a33139d01beeacc26e41acdbb20df266440c1da35ceb5"
+    },
+    "LA-UniversalCity.shx": {
+      "bytes": 27964,
+      "sha256": "29f16115f913ed93967add4e29b650067ce66ea367af9f10ec81bdf5b7f8bd27"
+    }
+  }
+}

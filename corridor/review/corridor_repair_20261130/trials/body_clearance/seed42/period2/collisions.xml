@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-30T01:00:20.682975+08:00 by Eclipse SUMO sumo 1.28.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="../../../../../../network/corridor.net.xml"/>
+        <route-files value="traffic.rou.xml"/>
+        <additional-files value="period2.add.xml"/>
+    </input>
+
+    <output>
+        <fcd-output value="simulation.fcd.xml.gz"/>
+        <fcd-output.attributes value="x,y,angle,speed,lane,pos"/>
+        <summary-output value="simulation_summary.xml.gz"/>
+        <summary-output.period value="1"/>
+        <tripinfo-output value="tripinfo.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+        <collision-output value="collisions.xml"/>
+    </output>
+
+    <time>
+        <end value="900"/>
+        <step-length value="0.1"/>
+    </time>
+
+    <processing>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+        <time-to-teleport value="-1"/>
+    </processing>
+
+    <report>
+        <no-step-log value="true"/>
+    </report>
+
+    <fcd_device>
+        <device.fcd.period value="0.2"/>
+    </fcd_device>
+
+    <random_number>
+        <seed value="42"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<collisions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/collision_file.xsd">
+    <collision time="366.80" type="junction" lane=":GAR_4_0" pos="4.18" collider="p2_585" victim="p2_589" colliderType="type_p2_585" victimType="type_p2_589" colliderSpeed="16.79" victimSpeed="7.40" colliderFront="-7.79,226.04" colliderBack="-8.29,229.91" victimFront="-6.46,224.72" victimBack="-9.81,226.54"/>
+    <collision time="552.20" type="junction" lane=":GAR_4_0" pos="4.14" collider="p2_932" victim="p2_920" colliderType="type_p2_932" victimType="type_p2_920" colliderSpeed="8.62" victimSpeed="0.00" colliderFront="-7.79,226.08" colliderBack="-8.27,229.70" victimFront="-5.14,224.34" victimBack="-8.67,225.92"/>
+    <collision time="555.00" type="junction" lane=":GAR_4_0" pos="3.94" collider="p2_994" victim="p2_920" colliderType="type_p2_994" victimType="type_p2_920" colliderSpeed="9.33" victimSpeed="0.00" colliderFront="-7.81,226.28" colliderBack="-8.31,230.02" victimFront="-5.14,224.34" victimBack="-8.67,225.92"/>
+    <collision time="561.70" type="junction" lane=":GAR_4_0" pos="4.44" collider="p2_1009" victim="p2_920" colliderType="type_p2_1009" victimType="type_p2_920" colliderSpeed="11.38" victimSpeed="0.00" colliderFront="-7.78,225.78" colliderBack="-8.23,229.41" victimFront="-5.14,224.34" victimBack="-8.67,225.92"/>
+    <collision time="563.20" type="junction" lane=":GAR_4_0" pos="3.78" collider="p2_1010" victim="p2_920" colliderType="type_p2_1010" victimType="type_p2_920" colliderSpeed="11.46" victimSpeed="1.46" colliderFront="-7.83,226.44" colliderBack="-8.47,231.03" victimFront="-4.62,224.24" victimBack="-8.20,225.67"/>
+    <collision time="659.50" type="junction" lane=":GAR_4_0" pos="3.46" collider="p2_1132" victim="p2_1154" colliderType="type_p2_1132" victimType="type_p2_1154" colliderSpeed="10.23" victimSpeed="7.13" colliderFront="-7.87,226.75" colliderBack="-8.40,230.63" victimFront="-5.68,224.44" victimBack="-9.45,226.34"/>
+    <collision time="681.00" type="junction" lane=":GAR_4_0" pos="3.25" collider="p2_1221" victim="p2_1218" colliderType="type_p2_1221" victimType="type_p2_1218" colliderSpeed="7.17" victimSpeed="3.13" colliderFront="-7.90,226.97" colliderBack="-8.45,230.90" victimFront="-7.96,225.54" victimBack="-10.92,228.32"/>
+    <collision time="683.40" type="junction" lane=":GAR_4_0" pos="3.40" collider="p2_1237" victim="p2_1218" colliderType="type_p2_1237" victimType="type_p2_1218" colliderSpeed="9.10" victimSpeed="0.00" colliderFront="-7.88,226.81" colliderBack="-8.41,230.71" victimFront="-5.14,224.34" victimBack="-8.99,226.09"/>
+    <collision time="686.20" type="junction" lane=":GAR_4_0" pos="3.82" collider="p2_1232" victim="p2_1218" colliderType="type_p2_1232" victimType="type_p2_1218" colliderSpeed="6.18" victimSpeed="0.00" colliderFront="-7.82,226.40" colliderBack="-8.55,231.54" victimFront="-5.14,224.34" victimBack="-8.99,226.09"/>
+    <collision time="688.40" type="junction" lane=":GAR_4_0" pos="4.00" collider="p2_1234" victim="p2_1218" colliderType="type_p2_1234" victimType="type_p2_1218" colliderSpeed="7.16" victimSpeed="0.00" colliderFront="-7.80,226.22" colliderBack="-8.34,230.23" victimFront="-5.14,224.34" victimBack="-8.99,226.09"/>
+    <collision time="701.30" type="junction" lane=":GAR_4_0" pos="3.62" collider="p2_1257" victim="p2_1250" colliderType="type_p2_1257" victimType="type_p2_1250" colliderSpeed="7.64" victimSpeed="0.00" colliderFront="-7.85,226.60" colliderBack="-8.36,230.35" victimFront="-5.14,224.34" victimBack="-8.80,225.99"/>
+    <collision time="841.40" type="junction" lane=":GAR_4_0" pos="3.64" collider="p2_1470" victim="p2_1342" colliderType="type_p2_1470" victimType="type_p2_1342" colliderSpeed="10.70" victimSpeed="0.00" colliderFront="-7.85,226.58" colliderBack="-8.58,231.73" victimFront="-5.14,224.34" victimBack="-8.70,225.93"/>
+</collisions>

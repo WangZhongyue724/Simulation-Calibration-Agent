@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-29T23:27:15.579022+08:00 by Eclipse SUMO netconvert 1.28.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="C:\Users\wzy\Desktop\input\input\outputs\evaluation_validation\j2_gar00_keepclear_20261127\candidate\seed42\simulation\diagnostic.net.xml"/>
+    </input>
+
+    <output>
+        <plain-output-prefix value="corridor\verification\trajectory_revision_j3_bay\network\source_j2"/>
+        <output.street-names value="true"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="8"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<nodes version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <location netOffset="0.00,0.00" convBoundary="-80.00,35.00,60.00,310.00" origBoundary="-80.01,34.99,60.01,310.01" projParameter="!"/>
+
+    <node id="E" x="60.00" y="129.00" type="dead_end" shape="60.00,105.00 60.00,155.00 60.01,155.00 60.01,105.00"/>
+    <node id="GAR" x="-5.00" y="225.00" type="priority"/>
+    <node id="GAR_END" x="35.00" y="226.00" type="dead_end"/>
+    <node id="J2" x="0.00" y="126.00" type="traffic_light" tl="J2" shape="-24.50,110.00 0.72,106.88 16.62,105.56 19.40,130.00 20.50,141.00 9.91,147.40 -18.48,147.39 -25.00,128.00 -23.20,125.00 -21.10,115.40" radius="0.00"/>
+    <node id="N" x="-18.00" y="280.00" type="dead_end" shape="-35.00,280.00 30.00,280.00 30.00,280.01 -35.00,280.01"/>
+    <node id="N_BAY" x="-10.00" y="174.00" type="priority" radius="0.10"/>
+    <node id="N_LEFT_ENTRY" x="-15.03" y="275.00" type="priority" radius="0.10"/>
+    <node id="N_UPSTREAM" x="-20.86" y="310.00" type="dead_end" shape="-39.00,310.00 0.00,310.00 0.00,310.01 -39.00,310.01"/>
+    <node id="S" x="12.00" y="35.00" type="dead_end" shape="-30.00,35.00 30.00,35.00 30.00,34.99 -30.00,34.99"/>
+    <node id="S_BAY" x="10.00" y="65.00" type="priority" radius="0.10"/>
+    <node id="W" x="-80.00" y="128.00" type="dead_end" shape="-80.00,105.00 -80.00,155.00 -80.01,155.00 -80.01,105.00"/>
+</nodes>

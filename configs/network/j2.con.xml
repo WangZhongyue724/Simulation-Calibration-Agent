@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<connections>
+  <connection from="S_up" to="S_in" fromLane="0" toLane="0" />
+  <connection from="S_up" to="S_in" fromLane="1" toLane="1" />
+  <connection from="S_up" to="S_in" fromLane="2" toLane="2" />
+  <connection from="S_up" to="S_in" fromLane="3" toLane="3" />
+  <connection from="N_mid" to="N_in" fromLane="0" toLane="1" />
+  <connection from="N_mid" to="N_in" fromLane="1" toLane="2" />
+  <connection from="N_mid" to="N_in" fromLane="2" toLane="3" />
+  <connection from="N_mid" to="N_in" fromLane="3" toLane="4" />
+  <connection from="N_mid" to="N_in" fromLane="4" toLane="5" />
+  <connection from="N_top" to="N_mid" fromLane="0" toLane="0" />
+  <connection from="J2_N_out" to="N_out" fromLane="0" toLane="0" />
+  <connection from="N_top" to="N_mid" fromLane="1" toLane="1" />
+  <connection from="J2_N_out" to="N_out" fromLane="1" toLane="1" />
+  <connection from="N_top" to="N_mid" fromLane="2" toLane="2" />
+  <connection from="J2_N_out" to="N_out" fromLane="2" toLane="2" />
+  <connection from="N_top" to="N_mid" fromLane="2" toLane="3" />
+  <connection from="N_top" to="G_out" fromLane="2" toLane="0" />
+  <connection from="J2_N_out" to="G_out" fromLane="0" toLane="0" />
+  <connection from="G_in" to="N_mid" fromLane="0" toLane="4" />
+  <connection from="G_in" to="N_out" fromLane="0" toLane="0" />
+  <connection from="S_in" to="J2_W_out" fromLane="4" toLane="1" tl="J2" linkIndex="0" />
+  <connection from="S_in" to="J2_N_out" fromLane="3" toLane="2" tl="J2" linkIndex="1" />
+  <connection from="S_in" to="J2_N_out" fromLane="2" toLane="1" tl="J2" linkIndex="2" />
+  <connection from="S_in" to="J2_N_out" fromLane="1" toLane="0" tl="J2" linkIndex="3" />
+  <connection from="S_in" to="J2_E_out" fromLane="1" toLane="0" tl="J2" linkIndex="4" />
+  <connection from="S_in" to="J2_E_out" fromLane="0" toLane="0" tl="J2" linkIndex="5" />
+  <connection from="N_in" to="J2_E_out" fromLane="5" toLane="2" tl="J2" linkIndex="6" />
+  <connection from="N_in" to="J2_E_out" fromLane="4" toLane="1" tl="J2" linkIndex="7" />
+  <connection from="N_in" to="J2_S_out" fromLane="3" toLane="2" tl="J2" linkIndex="8" />
+  <connection from="N_in" to="J2_S_out" fromLane="2" toLane="1" tl="J2" linkIndex="9" />
+  <connection from="N_in" to="J2_S_out" fromLane="1" toLane="0" tl="J2" linkIndex="10" />
+  <connection from="N_in" to="J2_W_out" fromLane="0" toLane="0" tl="J2" linkIndex="11" />
+  <connection from="W_in" to="J2_N_out" fromLane="2" toLane="2" tl="J2" linkIndex="12" />
+  <connection from="W_in" to="J2_E_out" fromLane="1" toLane="1" tl="J2" linkIndex="13" />
+  <connection from="W_in" to="J2_E_out" fromLane="0" toLane="0" tl="J2" linkIndex="14" />
+  <connection from="W_in" to="J2_S_out" fromLane="0" toLane="0" tl="J2" linkIndex="15" />
+  <connection from="E_in" to="J2_S_out" fromLane="2" toLane="2" tl="J2" linkIndex="16" />
+  <connection from="E_in" to="J2_W_out" fromLane="1" toLane="1" tl="J2" linkIndex="17" />
+  <connection from="E_in" to="J2_N_out" fromLane="0" toLane="0" tl="J2" linkIndex="18" />
+  <connection from="S_in" to="J2_W_out" fromLane="4" toLane="2" tl="J2" linkIndex="19" />
+</connections>

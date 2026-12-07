@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-29T23:27:15.582138+08:00 by Eclipse SUMO netconvert 1.28.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="C:\Users\wzy\Desktop\input\input\outputs\evaluation_validation\j2_gar00_keepclear_20261127\candidate\seed42\simulation\diagnostic.net.xml"/>
+    </input>
+
+    <output>
+        <plain-output-prefix value="corridor\verification\trajectory_revision_j3_bay\network\source_j2"/>
+        <output.street-names value="true"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="8"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<tlLogics version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tllogic_file.xsd">
+    <tlLogic id="J2" type="static" programID="RSM_MINUS30_EAST_WEST_RELEASE_TRIAL" offset="0">
+        <phase duration="1.80"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="4.67"  state="rrrrrrgGGggrrrrrrrrr"/>
+        <phase duration="3.50"  state="rrrrrryyyyyrrrrrrrrr"/>
+        <phase duration="3.90"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="0.93"  state="rrrrrrrrrrrrrrGGrrrr"/>
+        <phase duration="7.38"  state="rrrrGGgrrrrrrrGGrrrr"/>
+        <phase duration="3"  state="rrrrGGgrrrrrrryyrrrr"/>
+        <phase duration="2.50"  state="rrrrGGgrrrrrrrrrrrrr"/>
+        <phase duration="9"  state="gGGGGGgrrrrrrrrrrrrr"/>
+        <phase duration="3"  state="gGGGyyyrrrrrrrrrrrrr"/>
+        <phase duration="1"  state="gGGGrrrrrrrrrrrrrrrr"/>
+        <phase duration="1.72"  state="gGGGrrrrrggrrrrrrrrr"/>
+        <phase duration="52.60" state="gGGGrrrrrggGGGrrrrrr"/>
+        <phase duration="1"  state="gGGGrrrrryyyyyrrrrrr"/>
+        <phase duration="2.90"  state="yyyyrrrrryyyyyrrrrrr"/>
+        <phase duration="1"  state="yyyyrrrrrrrrrrrrrrrr"/>
+        <phase duration="2"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="9.38"  state="rrrrrrgGGggrrrrrrrrr"/>
+        <phase duration="3.50"  state="rrrrrryyyyyrrrrrrrrr"/>
+        <phase duration="2.72"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="16.56" state="rrrrrrrrrrrrrrrrgGGG"/>
+        <phase duration="3.50"  state="rrrrrrrrrrrrrrrryyyy"/>
+        <phase duration="3.90"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="0.54"  state="rrrrrrrrrrrrrrGGrrrr"/>
+        <phase duration="16.98" state="rrrrGGgrrrrrrrGGrrrr"/>
+        <phase duration="1.50"  state="rrrrGGgrrrrrrryyrrrr"/>
+        <phase duration="1.50"  state="rrrryyyrrrrrrryyrrrr"/>
+        <phase duration="1.50"  state="rrrryyyrrrrrrrrrrrrr"/>
+        <phase duration="1"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="0.82"  state="rrrrrrrrrggrrrrrrrrr"/>
+        <phase duration="1.80"  state="gGGGrrrrrggrrrrrrrrr"/>
+        <phase duration="27.90" state="gGGGrrrrrggGGGrrrrrr"/>
+        <phase duration="3.90"  state="yyyyrrrrryyyyyrrrrrr"/>
+        <phase duration="3"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="6.48"  state="rrrrrrgGGggrrrrrrrrr"/>
+        <phase duration="3.50"  state="rrrrrryyyyyrrrrrrrrr"/>
+        <phase duration="3.90"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="21.48" state="rrrrrrrrrrrrrrrrgGGG"/>
+        <phase duration="3.50"  state="rrrrrrrrrrrrrrrryyyy"/>
+        <phase duration="2.40"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="1.50"  state="rrrrrrrrrrrrrrGGrrrr"/>
+        <phase duration="7.42"  state="rrrrGGgrrrrrrrGGrrrr"/>
+        <phase duration="3"  state="rrrrGGgrrrrrrryyrrrr"/>
+        <phase duration="3.32"  state="rrrrGGgrrrrrrrrrrrrr"/>
+        <phase duration="2.68"  state="gGGGGGgrrrrrrrrrrrrr"/>
+        <phase duration="3"  state="gGGGyyyrrrrrrrrrrrrr"/>
+        <phase duration="1"  state="gGGGrrrrrrrrrrrrrrrr"/>
+        <phase duration="1.62"  state="gGGGrrrrrggrrrrrrrrr"/>
+        <phase duration="28.30" state="gGGGrrrrrggGGGrrrrrr"/>
+        <phase duration="3.90"  state="yyyyrrrrryyyyyrrrrrr"/>
+        <phase duration="1.50"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="6.08"  state="rrrrrrgGGggrrrrrrrrr"/>
+        <phase duration="3.50"  state="rrrrrryyyyyrrrrrrrrr"/>
+        <phase duration="2.40"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="16.08" state="rrrrrrrrrrrrrrrrgGGG"/>
+        <phase duration="3.50"  state="rrrrrrrrrrrrrrrryyyy"/>
+        <phase duration="2.40"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="1.50"  state="rrrrrrrrrrrrrrGGrrrr"/>
+        <phase duration="6.32"  state="rrrrGGgrrrrrrrGGrrrr"/>
+        <phase duration="3"  state="rrrrGGgrrrrrrryyrrrr"/>
+        <phase duration="2.50"  state="rrrrGGgrrrrrrrrrrrrr"/>
+        <phase duration="9"  state="gGGGGGgrrrrrrrrrrrrr"/>
+        <phase duration="3"  state="gGGGyyyrrrrrrrrrrrrr"/>
+        <phase duration="1"  state="gGGGrrrrrrrrrrrrrrrr"/>
+        <phase duration="1.50"  state="gGGGrrrrrggrrrrrrrrr"/>
+        <phase duration="32.82" state="gGGGrrrrrggGGGrrrrrr"/>
+        <phase duration="3.90"  state="yyyyrrrrryyyyyrrrrrr"/>
+        <phase duration="1.50"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="26.90" state="rrrrrrrrrrrrrrrrgGGG"/>
+        <phase duration="3.50"  state="rrrrrrrrrrrrrrrryyyy"/>
+        <phase duration="2.40"  state="rrrrrrrrrrrrrrrrrrrr"/>
+        <phase duration="1.50"  state="rrrrrrrrrrrrrrGGrrrr"/>
+        <phase duration="5.40"  state="rrrrGGgrrrrrrrGGrrrr"/>
+        <phase duration="3"  state="rrrrGGgrrrrrrryyrrrr"/>
+        <phase duration="2.50"  state="rrrrGGgrrrrrrrrrrrrr"/>
+        <phase duration="10.50" state="gGGGGGgrrrrrrrrrrrrr"/>
+        <phase duration="3"  state="gGGGyyyrrrrrrrrrrrrr"/>
+        <phase duration="1"  state="gGGGrrrrrrrrrrrrrrrr"/>
+        <phase duration="1.50"  state="gGGGrrrrrggrrrrrrrrr"/>
+        <phase duration="33.40" state="gGGGrrrrrggGGGrrrrrr"/>
+        <phase duration="3.90"  state="yyyyrrrrryyyyyrrrrrr"/>
+        <phase duration="401.10" state="rrrrrrrrrrrrrrrrrrrr"/>
+    </tlLogic>
+
+    <connection from="E_in" to="J2_N_out" fromLane="0" toLane="0" tl="J2" linkIndex="6"/>
+    <connection from="E_in" to="J2_W_out" fromLane="1" toLane="1" tl="J2" linkIndex="7"/>
+    <connection from="E_in" to="J2_S_out" fromLane="2" toLane="2" tl="J2" linkIndex="8"/>
+    <connection from="N_in" to="J2_W_out" fromLane="0" toLane="0" tl="J2" linkIndex="0"/>
+    <connection from="N_in" to="J2_S_out" fromLane="1" toLane="0" tl="J2" linkIndex="1"/>
+    <connection from="N_in" to="J2_S_out" fromLane="2" toLane="1" tl="J2" linkIndex="2"/>
+    <connection from="N_in" to="J2_S_out" fromLane="3" toLane="2" tl="J2" linkIndex="3"/>
+    <connection from="N_in" to="J2_E_out" fromLane="4" toLane="1" tl="J2" linkIndex="4"/>
+    <connection from="N_in" to="J2_E_out" fromLane="5" toLane="2" tl="J2" linkIndex="5"/>
+    <connection from="S_in" to="J2_E_out" fromLane="0" toLane="0" tl="J2" linkIndex="9"/>
+    <connection from="S_in" to="J2_E_out" fromLane="1" toLane="0" tl="J2" linkIndex="10"/>
+    <connection from="S_in" to="J2_N_out" fromLane="1" toLane="0" tl="J2" linkIndex="11"/>
+    <connection from="S_in" to="J2_N_out" fromLane="2" toLane="1" tl="J2" linkIndex="12"/>
+    <connection from="S_in" to="J2_N_out" fromLane="3" toLane="2" tl="J2" linkIndex="13"/>
+    <connection from="S_in" to="J2_W_out" fromLane="4" toLane="1" tl="J2" linkIndex="14"/>
+    <connection from="S_in" to="J2_W_out" fromLane="4" toLane="2" tl="J2" linkIndex="15"/>
+    <connection from="W_in" to="J2_S_out" fromLane="0" toLane="0" tl="J2" linkIndex="16"/>
+    <connection from="W_in" to="J2_E_out" fromLane="0" toLane="0" tl="J2" linkIndex="17"/>
+    <connection from="W_in" to="J2_E_out" fromLane="1" toLane="1" tl="J2" linkIndex="18"/>
+    <connection from="W_in" to="J2_N_out" fromLane="2" toLane="2" tl="J2" linkIndex="19"/>
+</tlLogics>

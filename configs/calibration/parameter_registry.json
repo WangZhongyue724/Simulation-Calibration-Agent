@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "ngsim_lankershim_j2",
+  "protocol_sha256": "4c346e8b3a23979276d24a43ce938e628911e5c6ecc25c1b1a7fc196a46448bf",
+  "redlines": {
+    "frozen_artifacts": [
+      "src/calibration/evaluation/protocol.json",
+      "independent_holdout_window",
+      "observed_trajectories"
+    ],
+    "forbidden_actions": [
+      "per_vehicle_id_behavior_threshold",
+      "disable_collision_or_teleport_checks",
+      "modify_objective_weights_or_scales",
+      "overwrite_baseline_run_directory",
+      "tune_parameters_after_holdout_evaluation"
+    ]
+  },
+  "stage_precedence": [
+    "1_network_reconstruction",
+    "2_demand_and_initial_state",
+    "3_signal_timing_inference",
+    "4_safety_and_alignment",
+    "5_behavior_calibration"
+  ],
+  "parameters": [
+    {
+      "param_id": "gar_lane12_keep_clear",
+      "layer": "network",
+      "mutability": "single_factor_repair",
+      "stage_gate": [],
+      "target_stage": "1_network_reconstruction",
+      "scope": {
+        "connection_via": ":GAR_4_0"
+      },
+      "type": "boolean",
+      "default": true,
+      "allowed_values": [true, false],
+      "coupled_with": ["dual_left_lane_change_lock"],
+      "side_effects": [
+        "Eliminating artificial garage gaps can expose underlying lane-borrowing or fast discharge."
+      ],
+      "verification_metrics": [
+        "stages.1_network_reconstruction.longest_gar_gap_excess_s",
+        "stages.1_network_reconstruction.max_internal_queue_gap_m"
+      ]
+    },
+    {
+      "param_id": "dual_left_lane_change_lock",
+      "layer": "network",
+      "mutability": "single_factor_repair",
+      "stage_gate": ["1_network_reconstruction"],
+      "target_stage": "1_network_reconstruction",
+      "scope": {
+        "lanes": [
+          "N_left_entry_3",
+          "N_left_entry_4",
+          "N_mid_3",
+          "N_mid_4",
+          "N_in_4",
+          "N_in_5"
+        ]
+      },
+      "type": "enum",
+      "default": "free",
+      "allowed_values": ["free", "n_in_only", "full_approach_locked"],
+      "precondition": "static_turn_reachability == 1.0 && split_direct_reachability == true",
+      "coupled_with": ["gar_lane12_keep_clear", "cf_accel", "cf_tau"],
+      "side_effects": [
+        "n_in_only blocks final cut-back without removing upstream overtaking, degrading near-mouth lane match."
+      ],
+      "verification_metrics": [
+        "stages.5_behavior_calibration.sequence_inversions.stop.inversions",
+        "stages.5_behavior_calibration.near_stop_lane_match.rate",
+        "stages.5_behavior_calibration.groups.N_to_E.exit_error.mae"
+      ]
+    },
+    {
+      "param_id": "downstream_connector_initialization",
+      "layer": "demand_init",
+      "mutability": "single_factor_repair",
+      "stage_gate": ["1_network_reconstruction"],
+      "target_stage": "2_demand_and_initial_state",
+      "scope": {
+        "condition": "first_obs_downstream_of_stopline && dist_to_connector_m < 1.0"
+      },
+      "type": "boolean",
+      "default": false,
+      "allowed_values": [false, true],
+      "coupled_with": [],
+      "side_effects": [
+        "Must verify zero initial body overlap and unchanged observation timestamp/speed."
+      ],
+      "verification_metrics": [
+        "stages.2_demand_and_initial_state.initial_overlaps",
+        "stages.2_demand_and_initial_state.insertion_delay_max_s"
+      ]
+    },
+    {
+      "param_id": "cf_accel",
+      "layer": "car_following",
+      "sumo_attr": "accel",
+      "mutability": "bo_continuous",
+      "stage_gate": [
+        "1_network_reconstruction",
+        "2_demand_and_initial_state",
+        "3_signal_timing_inference",
+        "4_safety_and_alignment"
+      ],
+      "target_stage": "5_behavior_calibration",
+      "scope": {
+        "vClass": "passenger",
+        "target": "global_default_vtype"
+      },
+      "type": "float",
+      "default": 2.6,
+      "bounds": [2.0, 2.6],
+      "unit": "m/s^2",
+      "coupled_with": ["cf_tau"],
+      "side_effects": [
+        "Lower accel reduces excess cycle discharge but may slightly increase N_to_S exit MAE within tolerance."
+      ],
+      "verification_metrics": [
+        "verdict.total_score",
+        "stages.5_behavior_calibration.groups.N_to_E.exit_error.mae"
+      ]
+    },
+    {
+      "param_id": "cf_tau",
+      "layer": "car_following",
+      "sumo_attr": "tau",
+      "mutability": "bo_continuous",
+      "stage_gate": [
+        "1_network_reconstruction",
+        "2_demand_and_initial_state",
+        "3_signal_timing_inference",
+        "4_safety_and_alignment"
+      ],
+      "target_stage": "5_behavior_calibration",
+      "scope": {
+        "vClass": "passenger",
+        "target": "global_default_vtype"
+      },
+      "type": "float",
+      "default": 1.0,
+      "bounds": [1.0, 1.4],
+      "unit": "s",
+      "coupled_with": ["cf_accel"],
+      "side_effects": [
+        "High tau (>=1.39s) combined with low accel (~2.0) can push tail vehicles past the 420s exit window, failing coverage hard gates."
+      ],
+      "verification_metrics": [
+        "verdict.total_score",
+        "stages.4_safety_and_alignment.expected_exit_coverage"
+      ]
+    },
+    {
+      "param_id": "cf_decel",
+      "layer": "car_following",
+      "sumo_attr": "decel",
+      "mutability": "fixed_after_audit",
+      "stage_gate": [
+        "1_network_reconstruction",
+        "2_demand_and_initial_state",
+        "3_signal_timing_inference",
+        "4_safety_and_alignment"
+      ],
+      "target_stage": "5_behavior_calibration",
+      "scope": {
+        "vClass": "passenger"
+      },
+      "type": "float",
+      "default": 4.5,
+      "bounds": [3.5, 5.5],
+      "unit": "m/s^2",
+      "coupled_with": ["jm_drive_after_yellow_ns_through"],
+      "side_effects": [
+        "Insensitive in initial J2 sweep; keep fixed unless braking anomalies appear."
+      ],
+      "verification_metrics": ["verdict.total_score"]
+    },
+    {
+      "param_id": "cf_sigma",
+      "layer": "car_following",
+      "sumo_attr": "sigma",
+      "mutability": "fixed_after_audit",
+      "stage_gate": [
+        "1_network_reconstruction",
+        "2_demand_and_initial_state",
+        "3_signal_timing_inference",
+        "4_safety_and_alignment"
+      ],
+      "target_stage": "5_behavior_calibration",
+      "scope": {
+        "vClass": "passenger"
+      },
+      "type": "float",
+      "default": 0.5,
+      "bounds": [0.2, 0.8],
+      "unit": "dimensionless",
+      "coupled_with": ["cf_accel", "cf_tau"],
+      "side_effects": [
+        "Increases cross-seed variance without consistent mean improvement in J2 sweep."
+      ],
+      "verification_metrics": ["verdict.total_score"]
+    },
+    {
+      "param_id": "jm_drive_after_yellow_ns_through",
+      "layer": "junction_model",
+      "mutability": "conditional_group_rule",
+      "stage_gate": [
+        "1_network_reconstruction",
+        "2_demand_and_initial_state",
+        "3_signal_timing_inference",
+        "4_safety_and_alignment"
+      ],
+      "target_stage": "5_behavior_calibration",
+      "scope": {
+        "movements": ["N_to_S", "S_to_N"],
+        "vClass": "passenger",
+        "entry_speed_exclusion_m_s": [5.0, 8.0]
+      },
+      "type": "float",
+      "default": -1.0,
+      "bounds": [-1.0, 3.0],
+      "unit": "s",
+      "coupled_with": ["signal_yellow_interval"],
+      "side_effects": [
+        "Applying uniformly without entry-speed grouping can cause slower approaching vehicles (e.g. S1-336) to jump ahead by one cycle.",
+        "Extending to N_to_E inflates cycle-3 discharge and worsens total_score."
+      ],
+      "verification_metrics": [
+        "stages.3_signal_timing_inference.suspected_red_counts.simulated.non_right",
+        "stages.5_behavior_calibration.groups.N_to_S.exit_error.mae",
+        "stages.5_behavior_calibration.groups.S_to_N.exit_error.mae"
+      ]
+    },
+    {
+      "param_id": "north_lane3_low_speed_lc_suppression",
+      "layer": "lane_change",
+      "mutability": "conditional_group_rule",
+      "stage_gate": [
+        "1_network_reconstruction",
+        "2_demand_and_initial_state",
+        "3_signal_timing_inference",
+        "4_safety_and_alignment"
+      ],
+      "target_stage": "5_behavior_calibration",
+      "scope": {
+        "lanes": ["N_left_entry_0", ":GAR_0_0", "N_mid_0"],
+        "speed_threshold_m_s": 8.0,
+        "suppress_reason": "speedGain_only"
+      },
+      "type": "boolean",
+      "default": false,
+      "allowed_values": [false, true],
+      "coupled_with": ["cf_accel"],
+      "side_effects": [
+        "Must preserve strategic/cooperative/safety lane changes; permanent ban or global lcSpeedGain=0 causes regression."
+      ],
+      "verification_metrics": [
+        "stages.5_behavior_calibration.groups.N_to_S.exit_error.mae"
+      ]
+    }
+  ],
+  "relationships": {
+    "bo_coupling_groups": [
+      {
+        "group_id": "longitudinal_discharge_core",
+        "params": ["cf_accel", "cf_tau"],
+        "rule": "Optimize jointly in GP-BO once Stage 1-4 hard gates pass; keep decel and sigma fixed unless sensitivity sweep proves gain."
+      }
+    ],
+    "conflicts_and_exclusions": [
+      {
+        "action_id": "north_lane3_permanent_ban",
+        "conflict_with": "observed_continuous_lane_change_S1_504",
+        "policy": "disallow_permanent_ban_use_low_speed_suppression_instead"
+      },
+      {
+        "action_id": "global_lcSpeedGain_zero_north_through",
+        "conflict_with": "north_through_cycle_stability",
+        "policy": "rejected_known_regression"
+      },
+      {
+        "action_id": "jm_drive_after_yellow_north_left",
+        "conflict_with": "north_left_cycle3_discharge_cap",
+        "policy": "require_explicit_cycle_discharge_guard"
+      }
+    ]
+  }
+}

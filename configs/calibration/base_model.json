@@ -1,0 +1,21 @@
+{
+  "model_id": "J2-Krauss-LC2013-v1",
+  "car_follow_model": "Krauss",
+  "lane_change_model": "LC2013",
+  "parameter_sharing": "one common behavioral vector for the fixed 101-vehicle cohort; no per-vehicle fitting",
+  "parameters": {
+    "tau": {"value": 1.0, "unit": "s", "bounds": [0.6, 2.0], "active": true},
+    "minGap": {"value": 2.5, "unit": "m", "bounds": [1.0, 4.0], "active": true},
+    "accel": {"value": 2.6, "unit": "m/s2", "bounds": [0.8, 3.5], "active": true},
+    "speedFactor": {"value": 1.0, "unit": "ratio", "bounds": [0.8, 1.2], "active": false, "reason": "Road speed 13.89m/s remains a placeholder; lock until speed-limit basis is reviewed."},
+    "decel": {"value": 4.5, "unit": "m/s2", "active": false},
+    "sigma": {"value": 0.5, "unit": "ratio", "active": false},
+    "speedDev": {"value": 0.0, "unit": "ratio", "active": false}
+  },
+  "bounds_status": "Provisional engineering pilot bounds, not literature-derived true ranges or an optimized result; review after sensitivity analysis.",
+  "fixed_observations": ["cohort", "route", "entry time/state", "initial snapshot", "vehicle class/length/width", "network geometry/connections"],
+  "signal_scenarios": {"baseline": "90s hypothetical program", "rsm": "100s RSM-constrained candidate; not verified measured signal"},
+  "simulation_step_s": 0.1,
+  "default_seed": 42,
+  "no_automatic_search": true
+}
