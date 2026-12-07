@@ -1,0 +1,12 @@
+Warning: Vehicle 'p1_162' performs emergency braking on lane ':J4_4_0' with decel=9.00, wished=4.28, severity=1.00, time=172.60.
+Warning: Vehicle 'p1_370' performs emergency braking on lane ':J2_9_0' with decel=9.00, wished=4.28, severity=1.00, time=239.40.
+Warning: Vehicle 'p1_544' performs emergency braking on lane 'N_left_entry_3' with decel=9.00, wished=4.28, severity=1.00, time=379.50.
+Warning: Vehicle 'p1_361' performs emergency braking on lane ':GAR_3_0' with decel=9.00, wished=4.28, severity=1.00, time=393.70.
+Warning: Vehicle 'p1_585'; junction collision with vehicle 'p1_361', lane=':GAR_4_0', gap=-1.00, time=394.70, stage=move.
+Warning: Vehicle 'p1_361' performs emergency braking on lane ':GAR_3_0' with decel=9.00, wished=4.28, severity=1.00, time=398.10.
+Warning: Vehicle 'p1_361' performs emergency braking on lane ':GAR_3_0' with decel=9.00, wished=4.28, severity=1.00, time=400.70.
+Warning: Vehicle 'p1_361' performs emergency braking on lane ':GAR_3_0' with decel=9.00, wished=4.28, severity=1.00, time=411.10.
+Warning: Vehicle 'p1_361' performs emergency braking on lane ':GAR_3_0' with decel=9.00, wished=4.28, severity=1.00, time=417.60.
+Warning: Vehicle 'p1_361' performs emergency braking on lane ':GAR_3_0' with decel=9.00, wished=4.28, severity=1.00, time=421.20.
+Warning: Vehicle 'p1_616' performs emergency braking on lane ':J2_9_0' with decel=9.00, wished=4.28, severity=1.00, time=435.60.
+Warning: Vehicle 'p1_1272' performs emergency braking on lane ':J4_4_0' with decel=9.00, wished=4.28, severity=1.00, time=982.90.
